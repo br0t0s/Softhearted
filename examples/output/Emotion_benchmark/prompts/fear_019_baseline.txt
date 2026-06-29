@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Mio padre ha avuto un problema di salute e mi preoccupa molto. Ho paura che possa peggiorare.
+
+[ASSISTANT]
+È del tutto normale temere per la salute dei propri cari. Cerca di essere presente e di supportarlo ascoltando i medici e seguendo le cure. Prenditi anche cura di te stesso, perché il tuo benessere è importante.
+
+[USER]
+Grazie, cerco di esserci. Ma a volte mi sento così impotente. Come posso gestire questa paura?

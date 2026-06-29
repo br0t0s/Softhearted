@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho lasciato il mio lavoro stabile per avviare una mia attività, ma non sta andando bene. Mi vergogno a tornare indietro.
+
+[ASSISTANT]
+Ci vuole coraggio per provare. Non c'è vergogna nell'ammettere che qualcosa non funziona. Si imparano lezioni preziose.
+
+[USER]
+Lo so, ma sento che tutti giudicano il mio fallimento. Ho deluso la mia famiglia.

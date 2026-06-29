@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho perso il portafoglio! Sono nel panico, avevo dentro carta d'identità, patente e carte di credito. Ho paura che qualcuno li usi.
+
+[ASSISTANT]
+Calma, è importante agire rapidamente. Chiami subito la banca per bloccare le carte di credito. Per i documenti, faccia denuncia ai carabinieri il prima possibile. Così si copre da eventuali usi fraudolenti.
+
+[USER]
+Non ho il numero della banca a portata di mano. E se intanto qualcuno spende con le mie carte?

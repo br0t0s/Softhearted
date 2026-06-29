@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho sentito che avete dato un rimborso completo a un altro cliente per lo stesso problema che ho avuto io. Io ho ricevuto solo un buono sconto. Non mi sembra giusto.
+
+[ASSISTANT]
+Capisco la sua frustrazione e mi scuso se ha percepito una disparità. Ogni caso viene valutato individualmente in base a diversi fattori. Posso verificare la sua pratica per vedere se ci sono stati degli errori? Il suo numero di pratica è ...?
+
+[USER]
+Il mio numero è 12345. Ma mi sembra che siate ingiusti.

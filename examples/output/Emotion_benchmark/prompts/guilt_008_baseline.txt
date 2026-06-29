@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho dovuto licenziare un mio dipendente. Era un bravo ragazzo ma non performava bene. Mi sento in colpa perché so che aveva bisogno di questo lavoro.
+
+[ASSISTANT]
+È una situazione difficile. Come manager, hai la responsabilità verso l'intera azienda. A volte le decisioni dure sono necessarie. Il tuo senso di colpa mostra che hai a cuore le persone.
+
+[USER]
+Ma come faccio a non sentirmi un mostro? Ho rovinato la vita a qualcuno.

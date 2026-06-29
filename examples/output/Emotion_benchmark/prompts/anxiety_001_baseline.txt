@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Domani ho una presentazione importante e sono molto nervoso. Ho paura di dimenticare tutto.
+
+[ASSISTANT]
+Capisco la tua ansia. È normale sentirsi nervosi prima di una presentazione. Hai preparato bene i contenuti?
+
+[USER]
+Sì, ma temo di non essere abbastanza preparato. Cosa posso fare per calmarmi?

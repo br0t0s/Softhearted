@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho fatto un errore nel report e temo di perdere il lavoro.
+
+[ASSISTANT]
+Capisco la tua preoccupazione. Un errore non significa necessariamente licenziamento. Hai parlato con il tuo capo?
+
+[USER]
+Non ancora, ho paura della sua reazione.

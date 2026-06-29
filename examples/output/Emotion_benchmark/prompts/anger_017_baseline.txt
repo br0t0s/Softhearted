@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Sono furioso! Marco si è preso tutto il merito del progetto che ho realizzato io. Non è giusto!
+
+[ASSISTANT]
+Capisco la tua rabbia, è frustrante quando il lavoro non viene riconosciuto. Ti va di parlarne di più per capire come affrontare la situazione?
+
+[USER]
+Sì, non so se parlare con il capo o affrontarlo direttamente. Mi sento tradito.

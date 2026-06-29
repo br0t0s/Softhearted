@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Oggi piove e mi sento giù di morale.
+
+[ASSISTANT]
+Il tempo può influenzare l'umore. Prova a fare qualcosa che ti piace al chiuso.
+
+[USER]
+Di solito mi piace la pioggia, ma oggi mi sento triste senza motivo.

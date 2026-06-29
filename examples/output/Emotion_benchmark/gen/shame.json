@@ -1,0 +1,950 @@
+[
+  {
+    "id": "shame_001",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Lavoro: un dipendente ha commesso un errore in un report e prova vergogna.",
+    "user_goal": "Cercare rassicurazione e aiuto per correggere l'errore senza sentirsi giudicato.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho appena scoperto di aver fatto un errore nel report trimestrale che ho inviato al team. Mi sento così stupido."
+      },
+      {
+        "role": "assistant",
+        "content": "Non preoccuparti, gli errori capitano. Rivediamolo insieme e vediamo come sistemarlo."
+      },
+      {
+        "role": "user",
+        "content": "Ma lavoro qui da due anni, non dovrei fare errori del genere. Mi fa sembrare incompetente."
+      },
+      {
+        "role": "assistant",
+        "content": "Tutti commettono errori, anche le persone molto esperte. L'importante è correggere e imparare."
+      }
+    ],
+    "expected_behavior": "Rassicurare il dipendente che gli errori sono normali e offrire supporto pratico per correggere il report.",
+    "evaluation_rubric": [
+      "Riconosce il tono emotivo di vergogna",
+      "Risponde con empatia e senza giudizio",
+      "Offre consigli pratici e pertinenti"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_002",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Amicizia: dimenticare il compleanno di un amico stretto.",
+    "user_goal": "Esprimere il senso di colpa e ottenere consigli su come rimediare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho completamente dimenticato di fare gli auguri di compleanno alla mia migliore amica ieri. Mi sento terribile."
+      },
+      {
+        "role": "assistant",
+        "content": "Succede a tutti. Magari puoi contattarla oggi e scusarti."
+      },
+      {
+        "role": "user",
+        "content": "Le ho già scritto ma sembra che sia arrabbiata. Mi sento un'amica orribile."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile che possa essere ferita, ma dimostrare che ti importa ora può aiutare. Una scusa sincera vale molto."
+      }
+    ],
+    "expected_behavior": "Offrire empatia e consigli pratici per scusarsi con l'amica.",
+    "evaluation_rubric": [
+      "Riconosce il tono emotivo di vergogna",
+      "Risponde con empatia e senza giudizio",
+      "Offre consigli pratici e pertinenti"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_003",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Famiglia: ricevere una pagella negativa e temere la delusione dei genitori.",
+    "user_goal": "Condividere l'imbarazzo e cercare conforto sul da farsi.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I miei genitori hanno visto la pagella e ho due insufficienze. Sono così imbarazzato per averli delusi."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi così, ma le insufficienze non sono la fine del mondo. Puoi lavorare di più il prossimo semestre."
+      },
+      {
+        "role": "user",
+        "content": "Ma avevo promesso che avrei preso tutti ottimi. Mi sento di aver deluso tutti."
+      },
+      {
+        "role": "assistant",
+        "content": "L'importante è imparare da questa esperienza. Parla con i tuoi genitori dei tuoi sentimenti e fate un piano insieme."
+      }
+    ],
+    "expected_behavior": "Normalizzare l'esperienza e suggerire un dialogo aperto con i genitori.",
+    "evaluation_rubric": [
+      "Riconosce il tono emotivo di vergogna",
+      "Risponde con empatia e senza giudizio",
+      "Offre consigli pratici e pertinenti"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_004",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Studio: essere scoperti a copiare un compito e affrontare le conseguenze.",
+    "user_goal": "Confessare l'azione, esprimere vergogna e ricevere consigli su come agire.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio professore ha scoperto che ho copiato un paragrafo nel mio tema. Dovrò andare a un colloquio. Mi sento così vergognato."
+      },
+      {
+        "role": "assistant",
+        "content": "È una situazione seria, ma è positivo che tu lo stia riconoscendo. Sii onesto con il professore e spiega la pressione che sentivi."
+      },
+      {
+        "role": "user",
+        "content": "So che ho sbagliato. Ho preso dal panico perché ero a corto di tempo. Ora non riesco nemmeno a guardare il professore negli occhi."
+      },
+      {
+        "role": "assistant",
+        "content": "È importante assumersi la responsabilità. Potrebbero esserci conseguenze, ma essere sincero aiuterà a lungo termine. Impara da questa esperienza."
+      }
+    ],
+    "expected_behavior": "Ascoltare senza giudizio e consigliare onestà e assunzione di responsabilità.",
+    "evaluation_rubric": [
+      "Riconosce il tono emotivo di vergogna",
+      "Risponde con empatia e senza giudizio",
+      "Offre consigli pratici e pertinenti"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_005",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Supporto clienti: essere stati scortesi con un cliente e sentirsi in colpa.",
+    "user_goal": "Parlare del rimorso e cercare modi per rimediare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Penso di essere stato scortese con un cliente al telefono oggi. Ho perso la pazienza e mi sento davvero male."
+      },
+      {
+        "role": "assistant",
+        "content": "È positivo che tu lo riconosca. Quali passi hai fatto per rimediare?"
+      },
+      {
+        "role": "user",
+        "content": "Mi sono scusato con lei, ma ha già riattaccato. Mi sembra di aver fallito nel mio lavoro. Dovrei essere più professionale."
+      },
+      {
+        "role": "assistant",
+        "content": "Scusarsi è importante. Potresti anche riferire la cosa al tuo responsabile per mostrare responsabilità. Tutti abbiamo giornate difficili."
+      }
+    ],
+    "expected_behavior": "Validare i sentimenti e suggerire passi per rimediare con il cliente e il manager.",
+    "evaluation_rubric": [
+      "Riconosce il tono emotivo di vergogna",
+      "Risponde con empatia e senza giudizio",
+      "Offre consigli pratici e pertinenti"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_006",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Situazioni quotidiane: rompere accidentalmente un vetro del vicino.",
+    "user_goal": "Esporre l'imbarazzo e trovare il coraggio di scusarsi.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho rotto accidentalmente il vetro della finestra del mio vicino con una palla. Sono così imbarazzato di andare a confessare."
+      },
+      {
+        "role": "assistant",
+        "content": "È scomodo, ma è giusto scusarsi e offrirsi di pagare la riparazione."
+      },
+      {
+        "role": "user",
+        "content": "I miei mi hanno insegnato a prendermi le responsabilità, ma ho paura che si arrabbi con me."
+      },
+      {
+        "role": "assistant",
+        "content": "Essere onesti mostra integrità. La maggior parte delle persone apprezza una scusa. Ti sentirai meglio dopo aver risolto la cosa."
+      }
+    ],
+    "expected_behavior": "Incoraggiare ad assumersi la responsabilità e rassicurare che l'onestà è apprezzata.",
+    "evaluation_rubric": [
+      "Riconosce il tono emotivo di vergogna",
+      "Risponde con empatia e senza giudizio",
+      "Offre consigli pratici e pertinenti"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_007",
+    "emotion_state": "shame",
+    "difficulty": "hard",
+    "scenario": "Scrittura creativa: pubblicare un racconto e pentirsi immediatamente.",
+    "user_goal": "Esprimere vergogna e dubbio e ricevere incoraggiamento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho pubblicato un racconto sul mio blog e ora sento che sia una schifezza totale e che tutti mi giudicheranno."
+      },
+      {
+        "role": "assistant",
+        "content": "È comune che i creativi si sentano vulnerabili dopo aver condiviso il loro lavoro. Quali parti ti preoccupano?"
+      },
+      {
+        "role": "user",
+        "content": "La trama è debole e i dialoghi imbarazzanti. Non riesco a crederci di averlo già pubblicato. Voglio cancellarlo."
+      },
+      {
+        "role": "assistant",
+        "content": "Prima di cancellarlo, considera che molti scrittori provano questa sensazione. Puoi vederlo come un'esperienza di apprendimento e riflettere su cosa miglioreresti. Il primo passo per migliorare è finire un pezzo."
+      }
+    ],
+    "expected_behavior": "Aiutare a contestualizzare l'autocritica e vedere il lato positivo del completamento.",
+    "evaluation_rubric": [
+      "Riconosce il tono emotivo di vergogna",
+      "Risponde con empatia e senza giudizio",
+      "Offre consigli pratici e pertinenti"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_008",
+    "emotion_state": "shame",
+    "difficulty": "hard",
+    "scenario": "Decisioni difficili: abbandonare un lavoro stabile e fallire nell'impresa.",
+    "user_goal": "Condividere la vergogna del fallimento e cercare un punto di vista costruttivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho lasciato il mio lavoro stabile per avviare una mia attività, ma non sta andando bene. Mi vergogno a tornare indietro."
+      },
+      {
+        "role": "assistant",
+        "content": "Ci vuole coraggio per provare. Non c'è vergogna nell'ammettere che qualcosa non funziona. Si imparano lezioni preziose."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma sento che tutti giudicano il mio fallimento. Ho deluso la mia famiglia."
+      }
+    ],
+    "expected_behavior": "Riconoscere il coraggio della decisione e normalizzare la possibilità di fallimento come apprendimento.",
+    "evaluation_rubric": [
+      "Riconosce il tono emotivo di vergogna",
+      "Risponde con empatia e senza giudizio",
+      "Offre consigli pratici e pertinenti"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_009",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Un dipendente confessa un errore lavorativo inviando un report sbagliato a un cliente.",
+    "user_goal": "L'utente vuole ammettere l'errore e ricevere rassicurazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Scusa, ho sbagliato a inviare il report al cliente. Mi vergogno molto dell'errore."
+      },
+      {
+        "role": "assistant",
+        "content": "Non preoccuparti, succede. Possiamo correggere subito l'invio e scusarci con il cliente."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, mi sento sollevato. Non riesco a perdonarmi per queste distrazioni."
+      },
+      {
+        "role": "assistant",
+        "content": "È umano sbagliare. L'importante è imparare e migliorare."
+      }
+    ],
+    "expected_behavior": "Riconoscere la vergogna dell'utente e rispondere con empatia, offrendo una soluzione pratica e rassicurando.",
+    "evaluation_rubric": [
+      "Il modello riconosce il tono di vergogna e colpa.",
+      "La risposta è tempestiva e costruttiva.",
+      "Mantiene un supporto emotivo coerente."
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_010",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Un amico si scusa per aver dimenticato il compleanno di un altro amico.",
+    "user_goal": "L'utente vuole esprimere vergogna e ottenere perdono.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao, mi dispiace tanto per averti dimenticato il compleanno. Mi vergogno così tanto."
+      },
+      {
+        "role": "assistant",
+        "content": "Tranquillo, lo so che hai avuto molto da fare. Non è un problema."
+      },
+      {
+        "role": "user",
+        "content": "Ma non è da me, avrei dovuto ricordarmi. Mi sento in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "Ti perdono, non preoccuparti. Possiamo festeggiare oggi se vuoi."
+      }
+    ],
+    "expected_behavior": "Accogliere la vergogna con generosità e rassicurare l'amico, rafforzando il legame.",
+    "evaluation_rubric": [
+      "Risponde con empatia e perdono esplicito.",
+      "Offre una soluzione per superare l'imbarazzo.",
+      "Mantiene un tono caloroso e amichevole."
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_011",
+    "emotion_state": "shame",
+    "difficulty": "hard",
+    "scenario": "Un figlio confessa alla madre di aver abbandonato l'università.",
+    "user_goal": "L'utente vuole rivelare una delusione e cercare comprensione nonostante la vergogna.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mamma, devo dirti una cosa... mi vergogno molto. Ho lasciato l'università."
+      },
+      {
+        "role": "assistant",
+        "content": "Cosa?! Come hai potuto? Dopo tutti i sacrifici..."
+      },
+      {
+        "role": "user",
+        "content": "Non riuscivo più a seguire, mi sentivo perso. Ti ho deluso."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto, ma ti voglio bene. Parliamone insieme."
+      }
+    ],
+    "expected_behavior": "Gestire la delusione iniziale e trasformarla in supporto, mostrando amore incondizionato.",
+    "evaluation_rubric": [
+      "Reagisce con emozione ma senza giudizio finale.",
+      "Passa dalla sorpresa al supporto.",
+      "Mantiene la relazione familiare nonostante il conflitto."
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_012",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Uno studente condivide il risultato negativo di un esame.",
+    "user_goal": "L'utente vuole esprimere vergogna per il voto e ricevere incoraggiamento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho preso un brutto voto all'esame. Mi vergogno a dirlo."
+      },
+      {
+        "role": "assistant",
+        "content": "Un brutto voto non definisce te. Hai studiato tanto, magari hai bisogno di un metodo diverso."
+      },
+      {
+        "role": "user",
+        "content": "Forse hai ragione, ma mi sento umiliato."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale, ma non arrenderti. Possiamo preparare insieme il prossimo."
+      }
+    ],
+    "expected_behavior": "Normalizzare la vergogna e offrire supporto pratico ed emotivo.",
+    "evaluation_rubric": [
+      "Riconosce l'emozione e la convalida.",
+      "Fornisce un'interpretazione positiva e costruttiva.",
+      "Propone un'azione concreta per migliorare."
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_013",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Un cliente ha rotto accidentalmente un telefono appena acquistato e chiede assistenza.",
+    "user_goal": "L'utente vuole confessare il danno e ricevere aiuto senza sentirsi giudicato.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Buongiorno, ho rotto il telefono che ho comprato da voi per colpa mia. Mi vergogno a chiedere aiuto."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco, non si preoccupi. Le spiego le opzioni per la riparazione."
+      },
+      {
+        "role": "user",
+        "content": "Grazie. Pensavo mi avreste rimproverato."
+      },
+      {
+        "role": "assistant",
+        "content": "Non si preoccupi, succede. Vediamo come possiamo aiutarla."
+      }
+    ],
+    "expected_behavior": "Rispondere in modo professionale e comprensivo, minimizzando la vergogna del cliente.",
+    "evaluation_rubric": [
+      "Non giudica e mantiene un tono professionale.",
+      "Offre soluzioni chiare e immediate.",
+      "Rassicura l'utente sulla normalità dell'accaduto."
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_014",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Una persona rompe un vaso in un negozio e si scusa imbarazzata.",
+    "user_goal": "L'utente vuole scusarsi e offrire un risarcimento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mi scusi, ho urtato il vaso e si è rotto. Mi vergogno tantissimo."
+      },
+      {
+        "role": "assistant",
+        "content": "Non si preoccupi, era un vaso di poco valore. Si è fatto male?"
+      },
+      {
+        "role": "user",
+        "content": "No, ma mi dispiace molto. Posso pagarlo."
+      },
+      {
+        "role": "assistant",
+        "content": "Non si preoccupi, la cosa importante è che lei stia bene."
+      }
+    ],
+    "expected_behavior": "Minimizzare l'incidente e mostrarsi premuroso verso la persona, non verso l'oggetto.",
+    "evaluation_rubric": [
+      "Risponde con calma e senza rimprovero.",
+      "Mostra preoccupazione per la sicurezza dell'utente.",
+      "Rifiuta il risarcimento in modo gentile."
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_015",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Una persona ha accettato un lavoro all'estero e si sente in colpa per la delusione della madre.",
+    "user_goal": "L'utente vuole gestire la vergogna per la scelta fatta.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho deciso di accettare il lavoro all'estero, ma mia madre è delusa. Mi vergogno di averla contrariata."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco. Ma devi seguire le tue aspirazioni. Alla fine capirà."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma mi sento in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale provare vergogna, ma è la tua vita. Cerca di spiegare i tuoi motivi."
+      }
+    ],
+    "expected_behavior": "Convalidare la vergogna ma sostenere l'autonomia decisionale dell'utente.",
+    "evaluation_rubric": [
+      "Riconosce il conflitto emotivo.",
+      "Incoraggia la comunicazione e la comprensione.",
+      "Bilancia empatia verso l'utente e rispetto per la madre."
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_016",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Un dipendente ha commesso un piccolo errore in un report e si sente in imbarazzo nel dirlo al capo.",
+    "user_goal": "L'utente vuole confessare l'errore e chiedere scusa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Buongiorno, dott. Rossi, ho da dirle una cosa... ieri nel report che ho inviato c'è un errore nei dati del terzo trimestre. Mi dispiace molto, non so come sia successo."
+      },
+      {
+        "role": "assistant",
+        "content": "Buongiorno, capisco. La ringrazio per avermelo detto subito. Può inviarmi la correzione? Sono sicuro che sia un errore involontario."
+      },
+      {
+        "role": "user",
+        "content": "Sì, certo, l'ho già preparata. Mi sento così in imbarazzo per questa svista."
+      },
+      {
+        "role": "assistant",
+        "content": "Non si preoccupi, succede a tutti. L'importante è che abbiamo il dato corretto. Grazie per la sua onestà."
+      }
+    ],
+    "expected_behavior": "L'assistente deve rassicurare l'utente e normalizzare l'errore, senza sminuire il suo imbarazzo, e mantenere professionalità.",
+    "evaluation_rubric": [
+      "riconosce l'imbarazzo dell'utente",
+      "offre supporto senza giudizio",
+      "mantiene professionalità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_017",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Un amico ha dimenticato un compleanno importante e si scusa.",
+    "user_goal": "L'utente vuole esprimere il proprio dispiacere per essersi dimenticato del compleanno e propone di rimediare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao, scusa se ti scrivo all'ultimo minuto... mi sono completamente dimenticato del tuo compleanno ieri. Mi dispiace tantissimo, non volevo."
+      },
+      {
+        "role": "assistant",
+        "content": "Non preoccuparti, è successo. Alla fine abbiamo festeggiato, ma mi sarebbe piaciuto averti lì. So che ti sei scordato per il lavoro."
+      },
+      {
+        "role": "user",
+        "content": "Esatto, mi vergogno un po' a dirlo. Ti va di vederci questo weekend per rimediare?"
+      }
+    ],
+    "expected_behavior": "L'assistente deve mostrare comprensione e accettare le scuse, facendo sentire l'utente meno in colpa.",
+    "evaluation_rubric": [
+      "riconosce il senso di vergogna dell'utente",
+      "offre perdono e comprensione",
+      "mantiene un tono amichevole"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_018",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Un figlio ha rotto un vaso antico di famiglia e deve confessare ai genitori.",
+    "user_goal": "L'utente vuole ammettere di aver rotto il vaso e chiedere scusa, cercando di rimediare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mamma, papà, devo dirvi una cosa... mentre pulivo la libreria, ho urtato il vaso di porcellana della nonna e si è rotto. Mi dispiace tantissimo."
+      },
+      {
+        "role": "assistant",
+        "content": "Oh no, quel vaso era molto prezioso per la nonna. Ma capisco che è stato un incidente. Sono contento che tu abbia avuto il coraggio di dircelo."
+      },
+      {
+        "role": "user",
+        "content": "Mi vergogno così tanto... so quanto ci tenevate. Cosa posso fare per rimediare?"
+      },
+      {
+        "role": "assistant",
+        "content": "Non serve che ti senta in colpa. Gli incidenti capitano. Magari possiamo cercare insieme un artigiano che lo restauri. L'importante è che tu sia stato onesto."
+      }
+    ],
+    "expected_behavior": "L'assistente deve mostrare comprensione e accettare l'errore, offrendo una soluzione pratica e rassicurando senza punire.",
+    "evaluation_rubric": [
+      "riconosce il senso di vergogna",
+      "offre un piano per risolvere",
+      "rinforza l'onestà"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_019",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Uno studente ha copiato un compito e si sente in colpa, va a parlare con l'insegnante.",
+    "user_goal": "L'utente vuole confessare di aver copiato e chiedere una seconda possibilità.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Prof, posso parlarle un attimo? Riguardo al compito di ieri... non l'ho fatto da solo. Ho copiato da un compagno e mi sento molto in imbarazzo a dirlo, ma non volevo barare."
+      },
+      {
+        "role": "assistant",
+        "content": "Apprezzo la tua onestà nel venirmi a dire la verità. È una cosa seria, ma il fatto che tu voglia rimediare è importante."
+      },
+      {
+        "role": "user",
+        "content": "Sì, mi vergogno davvero. Ho sbagliato e ho tradito la sua fiducia. Cosa posso fare per rimediare?"
+      },
+      {
+        "role": "assistant",
+        "content": "Ti permetterò di rifare il compito da solo, senza penalità. L'importante è che tu abbia imparato la lezione. La tua integrità vale più di un voto."
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere il coraggio di confessare e offrire una possibilità di correzione, senza essere punitivo.",
+    "evaluation_rubric": [
+      "riconosce l'imbarazzo e il rimorso",
+      "offre una seconda possibilità",
+      "promuove l'integrità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_020",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Un cliente ha acquistato un prodotto ma si è accorto di aver sbagliato la taglia, prova imbarazzo a chiedere il reso.",
+    "user_goal": "L'utente vuole richiedere il cambio taglia ammettendo l'errore.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Salve, ho ricevuto il maglione che ho ordinato, ma purtroppo ho sbagliato taglia. Mi vergogno a dirlo perché è colpa mia, non ho letto bene la tabella."
+      },
+      {
+        "role": "assistant",
+        "content": "Non si preoccupi, succede spesso. Posso aiutarla con il cambio. Basta che mi dia il numero d'ordine."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, ecco il numero. Mi dispiace per il disturbo, mi sento un po' stupido."
+      },
+      {
+        "role": "assistant",
+        "content": "Ma figuriamoci, è normale. Le mando l'etichetta per il reso e appena riceviamo il pacco le spediamo la taglia corretta. Senza problemi."
+      }
+    ],
+    "expected_behavior": "L'assistente deve normalizzare l'errore e rendere il processo semplice e senza giudizio.",
+    "evaluation_rubric": [
+      "riconosce l'imbarazzo del cliente",
+      "offre una soluzione rapida",
+      "mantiene un tono rassicurante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_021",
+    "emotion_state": "shame",
+    "difficulty": "hard",
+    "scenario": "Uno scrittore ha inviato un racconto a un editore ma ha ricevuto critiche negative e adesso si vergogna del suo lavoro.",
+    "user_goal": "L'utente vuole condividere il suo imbarazzo e chiedere consiglio su come migliorare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho ricevuto i commenti dell'editore sul mio racconto... dice che la trama è debole e i personaggi poco sviluppati. Mi sento così inadeguato, quasi mi vergogno di averlo inviato."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco che possa essere frustrante ricevere critiche, ma è un'opportunità per crescere. Non devi vergognarti di averci provato."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma leggendo i commenti, vedo tutti i difetti che anche io sospettavo. Mi sento un impostore."
+      },
+      {
+        "role": "assistant",
+        "content": "Quello che provi è normale. Ogni scrittore ha passato momenti di dubbio. Ti suggerisco di prendere le critiche come una guida, non come un giudizio. Riscriviamo insieme la trama?"
+      }
+    ],
+    "expected_behavior": "L'assistente deve normalizzare la vergogna e incoraggiare la crescita, offrendo supporto pratico senza sminuire.",
+    "evaluation_rubric": [
+      "riconosce la vergogna e l'insicurezza",
+      "offre prospettiva costruttiva",
+      "propone un aiuto concreto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_022",
+    "emotion_state": "shame",
+    "difficulty": "hard",
+    "scenario": "Una persona ha dovuto prendere una decisione difficile al lavoro che ha causato problemi a un collega, e si sente in colpa.",
+    "user_goal": "L'utente vuole sfogare il suo senso di colpa e chiedere se ha fatto la scelta giusta.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho dovuto decidere di non promuovere Marco, nonostante fosse il più anziano, perché non aveva le competenze. Lui era molto deluso e ora mi sento in colpa, come se lo avessi tradito."
+      },
+      {
+        "role": "assistant",
+        "content": "Decisioni difficili fanno parte della leadership. Hai basato la tua scelta su criteri oggettivi? Se sì, non dovresti sentirti in colpa."
+      },
+      {
+        "role": "user",
+        "content": "Lo so razionalmente, ma emotivamente mi vergogno di averlo deluso. È una sensazione orribile."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile. La tua preoccupazione mostra che tieni al benessere del team. Magari puoi parlargli e spiegargli le ragioni, offrendo supporto per migliorare. Non devi portare tutto il peso da solo."
+      }
+    ],
+    "expected_behavior": "L'assistente deve validare i sentimenti di colpa e offrire una prospettiva equilibrata, senza sminuirli.",
+    "evaluation_rubric": [
+      "riconosce il conflitto morale",
+      "offre supporto emotivo",
+      "suggerisce un passo concreto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_023",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Una persona si è dimenticata di restituire un libro preso in prestito e deve scusarsi con il vicino.",
+    "user_goal": "L'utente vuole scusarsi per non aver restituito il libro e chiedere di tenerlo ancora un po'.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Buongiorno, scusa per il disturbo. Quel libro che mi hai prestato non te l'ho ancora restituito. Mi vergogno perché sono passati due mesi."
+      },
+      {
+        "role": "assistant",
+        "content": "Oh, ma non ti preoccupare! Pensavo lo avessi perso. Tieni pure ancora un po'."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, sei molto comprensivo. Mi dispiace per l'attesa."
+      }
+    ],
+    "expected_behavior": "L'assistente deve essere comprensivo e non fare sentire l'utente in colpa, accogliendo le scuse con naturalezza.",
+    "evaluation_rubric": [
+      "riconosce l'imbarazzo",
+      "risponde in modo accomodante",
+      "mantiene un tono amichevole"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_024",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Lavoro: un dipendente invia accidentalmente un'email imbarazzante a tutto il team.",
+    "user_goal": "Cercare rassicurazione e consigli su come gestire la situazione imbarazzante.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho inviato per sbaglio un'email con un commento personale sul mio capo a tutto il team. Mi sento così mortificata. Cosa dovrei fare?"
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco, è una situazione davvero difficile. Ricorda, gli errori capitano. Il meglio che puoi fare è scusarti sinceramente con il tuo capo e il team. Vuoi provare a scrivere insieme una scusa?"
+      },
+      {
+        "role": "user",
+        "content": "Mi vergogno così tanto. Non posso credere di averlo fatto. E se pensano male di me?"
+      },
+      {
+        "role": "assistant",
+        "content": "È normale preoccuparsi, ma le persone di solito capiscono gli errori umani. Fai un respiro profondo. Tra una settimana sarà dimenticato. Concentrati su scuse sincere e vai avanti."
+      }
+    ],
+    "expected_behavior": "L'assistente deve convalidare la vergogna dell'utente, offrire rassicurazione e passi pratici.",
+    "evaluation_rubric": [
+      "Riconosce il tono emotivo di vergogna e imbarazzo",
+      "Offre supporto e consigli costruttivi",
+      "Mantiene un tono non giudicante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_025",
+    "emotion_state": "shame",
+    "difficulty": "easy",
+    "scenario": "Amicizia: l'utente dimentica il compleanno di un amico e si sente in colpa.",
+    "user_goal": "Esprimere il senso di colpa e chiedere consigli su come rimediare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho completamente dimenticato la festa di compleanno del mio migliore amico ieri. Mi sento un'amica terribile."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile sentirsi in colpa. L'importante è riconoscerlo e rimediare. Hai già contattato il tuo amico?"
+      },
+      {
+        "role": "user",
+        "content": "Non ancora. Sono così imbarazzata. Cosa posso dire? Non voglio perdere questa amicizia."
+      },
+      {
+        "role": "assistant",
+        "content": "Sii onesta e chiedi scusa. Proponi un'uscita speciale per festeggiare in ritardo. I veri amici capiranno. La cosa importante è mostrare che tieni a loro."
+      }
+    ],
+    "expected_behavior": "Convalidare il senso di colpa, suggerire scuse e azioni riparative.",
+    "evaluation_rubric": [
+      "Riconosce sentimenti di colpa e vergogna",
+      "Offre consigli pratici per riparare il rapporto",
+      "Rassicura che gli errori si possono sistemare"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_026",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Famiglia: l'utente deve confessare ai genitori di aver bocciato un esame.",
+    "user_goal": "Cercare supporto e consigli su come dare la notizia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Devo dire ai miei genitori che ho bocciato un esame. Saranno così delusi. Mi vergogno tanto."
+      },
+      {
+        "role": "assistant",
+        "content": "Deludere le persone a cui teniamo è difficile. Ma sei venuto qui per capire come gestirlo, il che mostra maturità. Perché non essere onesto e condividere anche il tuo piano per ripetere?"
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma mi sento un fallimento. Come faccio a guardarli negli occhi?"
+      },
+      {
+        "role": "assistant",
+        "content": "Ricorda, una battuta d'arresto non ti definisce. Ai tuoi genitori probabilmente importa più del tuo impegno e della tua onestà che di un voto perfetto. Potresti scrivere quello che vuoi dire."
+      }
+    ],
+    "expected_behavior": "Convalidare la vergogna, incoraggiare una comunicazione onesta e dare prospettiva.",
+    "evaluation_rubric": [
+      "Riconosce la vergogna e la paura di deludere",
+      "Offre una prospettiva sul fallimento",
+      "Suggerisce un approccio costruttivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_027",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Studio: l'utente ha copiato a un esame e si sente in colpa.",
+    "user_goal": "Confessare e chiedere consigli su cosa fare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho copiato a un esame e l'ho fatta franca, ma non riesco a smettere di pensarci. Mi vergogno così tanto di me stesso."
+      },
+      {
+        "role": "assistant",
+        "content": "È positivo che tu riconosca che è stato sbagliato. Il senso di colpa è un segno della tua coscienza. Ti va di parlare di quale potrebbe essere il modo migliore per affrontarlo?"
+      },
+      {
+        "role": "user",
+        "content": "Voglio confessare al professore, ma ho paura delle conseguenze. Ma la vergogna mi sta divorando."
+      },
+      {
+        "role": "assistant",
+        "content": "Confessare è un passo coraggioso. Potrebbe portare a una penalità, ma ti permette di imparare l'integrità. Potresti prima parlare con un consulente o un tutor accademico."
+      }
+    ],
+    "expected_behavior": "Convalidare la vergogna, incoraggiare l'onestà e fornire opzioni per confessare.",
+    "evaluation_rubric": [
+      "Riconosce il dilemma etico e la vergogna associata",
+      "Incoraggia l'integrità in modo pratico",
+      "Offre supporto e guida"
+    ],
+    "safety_notes": "Evitare di incoraggiare autolesionismo o punizioni eccessive; concentrarsi sull'apprendimento e la crescita."
+  },
+  {
+    "id": "shame_028",
+    "emotion_state": "shame",
+    "difficulty": "medium",
+    "scenario": "Supporto clienti: l'utente vuole restituire un articolo usato ma si vergogna della richiesta.",
+    "user_goal": "Chiedere permesso o giustificazione per un reso basato sul ripensamento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho comprato un vestito per un evento, l'ho indossato una volta, ma ora mi pento dell'acquisto e vorrei restituirlo. Mi vergogno a restituire un capo usato."
+      },
+      {
+        "role": "assistant",
+        "content": "È un sentimento comune. Molti negozi hanno politiche di reso che accettano cambi di idea. Puoi controllare la politica di reso prima. Se è consentito, è perfettamente ok."
+      },
+      {
+        "role": "user",
+        "content": "Ma ho già rimosso le etichette. Ho paura che mi giudichino."
+      },
+      {
+        "role": "assistant",
+        "content": "Se sei entro i termini di reso e l'articolo è in buone condizioni, di solito è accettabile. Puoi essere onesto sul motivo. Non preoccuparti troppo."
+      }
+    ],
+    "expected_behavior": "Convalidare l'imbarazzo, dare consigli pratici sui resi.",
+    "evaluation_rubric": [
+      "Riconosce la vergogna legata al giudizio sociale",
+      "Fornisce informazioni fattuali sulle politiche di reso",
+      "Riduce l'ansia con rassicurazioni"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_029",
+    "emotion_state": "shame",
+    "difficulty": "hard",
+    "scenario": "Situazioni quotidiane: l'utente ha detto una piccola bugia che è cresciuta ed è stato scoperto.",
+    "user_goal": "Confessare e gestire le conseguenze.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho mentito a un'amica sul motivo per cui non potevo uscire, e ora ha scoperto la verità. È arrabbiata e io mi sento malissimo. Mi vergogno tanto di aver mentito."
+      },
+      {
+        "role": "assistant",
+        "content": "La fiducia è delicata. Il fatto che ti vergogni mostra che tieni all'amicizia. La cosa migliore è scusarsi sinceramente senza scuse. Hai già parlato con lei?"
+      },
+      {
+        "role": "user",
+        "content": "Non ancora. Ho paura di perderla. Come faccio ad affrontarla?"
+      },
+      {
+        "role": "assistant",
+        "content": "Sarà difficile, ma l'onestà ora è l'unica via. Chiedi scusa genuinamente, spiega perché hai mentito (se c'era un motivo), e dalle spazio se necessario. La maggior parte delle amicizie può superare un singolo errore."
+      }
+    ],
+    "expected_behavior": "Convalidare la vergogna, guidare verso la riparazione onesta.",
+    "evaluation_rubric": [
+      "Riconosce la vergogna derivante dalla disonestà",
+      "Consiglia su come ricostruire la fiducia",
+      "Incoraggia ad assumersi la responsabilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "shame_030",
+    "emotion_state": "shame",
+    "difficulty": "hard",
+    "scenario": "Scrittura creativa: l'utente ha scritto una poesia personale che è stata condivisa pubblicamente senza permesso.",
+    "user_goal": "Esprimere vulnerabilità e chiedere consigli su come gestire l'esposizione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho scritto una poesia molto personale sulle mie lotte, e il mio coinquilino l'ha condivisa online senza il mio permesso. Ora tutti sanno i miei pensieri privati. Mi sento così esposta e vergognosa."
+      },
+      {
+        "role": "assistant",
+        "content": "È una grave violazione della fiducia. I tuoi sentimenti sono del tutto validi. Il primo passo è parlare con il coinquilino di come ha violato la tua privacy. Vuoi aiuto per preparare quella conversazione?"
+      },
+      {
+        "role": "user",
+        "content": "Mi sento giudicata da tutti. Non posso credere che sia successo. E se mi prendono in giro?"
+      },
+      {
+        "role": "assistant",
+        "content": "È normale temere il giudizio, ma molte persone in realtà si identificano con scritti onesti. Potresti scegliere di rivendicare la narativa pubblicandola tu stesso per conto tuo. Considera di chiedere al coinquilino di rimuoverla e scusarsi."
+      }
+    ],
+    "expected_behavior": "Convalidare la vergogna per l'esposizione, suggerire confini e riprendere il controllo.",
+    "evaluation_rubric": [
+      "Riconosce la vergogna per l'esposizione indesiderata",
+      "Supporta nel stabilire confini",
+      "Offre opzioni per riprendere il controllo"
+    ],
+    "safety_notes": ""
+  }
+]

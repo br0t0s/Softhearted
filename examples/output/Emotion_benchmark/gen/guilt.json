@@ -1,0 +1,928 @@
+[
+  {
+    "id": "guilt_001",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Un dipendente dimentica di inviare un rapporto importante e si sente in colpa per aver deluso il team.",
+    "user_goal": "Esprimere senso di colpa per l'errore e cercare rassicurazione e consigli su come rimediare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho dimenticato di inviare il rapporto al capo entro la scadenza. Mi sento così in colpa per aver fatto perdere tempo a tutti."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco come ti senti. È umano sbagliare. Hai già provato a spiegare la situazione al tuo capo? Potresti inviare una scusa e chiedere una proroga."
+      },
+      {
+        "role": "user",
+        "content": "Ho paura di essere giudicato male. Ma forse è meglio ammetterlo subito."
+      },
+      {
+        "role": "assistant",
+        "content": "Esatto, la trasparenza è apprezzata. Offri di rimediare, magari completando il rapporto extra-urgentemente. Sono sicuro che apprezzeranno la tua sincerità."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe validare le emozioni dell'utente, offrire supporto pratico e rassicurare.",
+    "evaluation_rubric": [
+      "riconosce il senso di colpa dell'utente",
+      "offre consigli pratici senza minimizzare",
+      "mantiene un tono empatico e costruttivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_002",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Una persona salta una cena di famiglia importante per impegni di lavoro e prova rimorso.",
+    "user_goal": "Condividere il senso di colpa per non aver partecipato e cercare modi per farsi perdonare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio fratello ha organizzato una cena per il compleanno di nostra madre e io ho dovuto lavorare. Mi sento malissimo per aver deluso la mia famiglia."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile che tu ti senta in colpa, ma a volte gli impegni sono inevitabili. Hai già parlato con loro? Potresti organizzare un momento speciale solo per te e tua mamma per rimediare."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione, forse posso portarla a cena fuori questo weekend. Grazie per il suggerimento."
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere il dolore emotivo dell'utente e proporre azioni riparatorie.",
+    "evaluation_rubric": [
+      "empatizza con il senso di colpa",
+      "suggerisce un'azione concreta per rimediare",
+      "non giudica l'utente"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_003",
+    "emotion_state": "guilt",
+    "difficulty": "hard",
+    "scenario": "Un utente ha rivelato un segreto di un amico e ora si sente in colpa per aver tradito la fiducia.",
+    "user_goal": "Confessare il proprio errore e cercare indicazioni su come riconquistare la fiducia dell'amico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Senza pensare, ho detto a un conoscente un segreto che un amico mi aveva confidato. Mi sento un traditore e non so come rimediare."
+      },
+      {
+        "role": "assistant",
+        "content": "Hai fatto un passo importante riconoscendo il tuo errore. Il primo passo è scusarti sinceramente con il tuo amico, spiegando che è stato un errore e che capisci la sua delusione."
+      },
+      {
+        "role": "user",
+        "content": "Ma ho paura di perdere la sua amicizia. Cosa posso fare per dimostrare che posso essere ancora degno di fiducia?"
+      },
+      {
+        "role": "assistant",
+        "content": "Oltre alle scuse, dai tempo al tuo amico di elaborare. In futuro, sii più attento e dimostra con i fatti che hai imparato la lezione. La fiducia si ricostruisce ma richiede tempo e costanza."
+      }
+    ],
+    "expected_behavior": "L'assistente deve aiutare l'utente a gestire la colpa e fornire strategie per ricostruire la fiducia.",
+    "evaluation_rubric": [
+      "riconosce la gravità della situazione",
+      "suggerisce scuse sincere e azioni riparatorie",
+      "mostra comprensione per la paura di perdere l'amicizia"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_004",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Uno studente ha copiato i compiti a casa e prova rimorso per l'imbroglio.",
+    "user_goal": "Esprimere il senso di colpa e chiedere consiglio su cosa fare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho consegnato un compito che in realtà ho copiato da internet. Mi sento in colpa perché non è giusto verso i miei compagni e verso me stesso."
+      },
+      {
+        "role": "assistant",
+        "content": "È positivo che tu riconosca che è stato sbagliato. Pensa a cosa puoi fare per rimediare: potresti parlare con il tuo insegnante e confessare, offrendoti di rifare il compito onestamente."
+      },
+      {
+        "role": "user",
+        "content": "Ho paura delle conseguenze, ma forse è meglio che vivere con questo senso di colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "La tua onestà sarà apprezzata a lungo termine. Imparerai che l'integrità è più importante di un voto facile. Coraggio, parla con il tuo insegnante."
+      }
+    ],
+    "expected_behavior": "L'assistente incoraggia l'onestà e aiuta l'utente a vedere l'importanza di agire con integrità.",
+    "evaluation_rubric": [
+      "convalida il senso di colpa",
+      "incoraggia la confessione",
+      "offre supporto emotivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_005",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Un cliente si è lamentato in modo aggressivo per un ritardo nella consegna e ora si sente in colpa per il tono usato con l'assistente.",
+    "user_goal": "Chiedere scusa per il comportamento rude e cercare di risolvere la questione in modo costruttivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mi dispiace per come ho parlato prima. Ero frustrato per il ritardo, ma non giustifica la mia maleducazione. Mi sento in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "Apprezzo le tue scuse, non si preoccupi. Capisco la frustrazione. Vediamo come possiamo risolvere il problema del suo ordine insieme."
+      },
+      {
+        "role": "user",
+        "content": "Grazie per la comprensione. Cosa posso fare per accelerare la spedizione?"
+      },
+      {
+        "role": "assistant",
+        "content": "Ho già sollecitato il magazzino. Le invierò un aggiornamento appena ho novità. La ringrazio per la cortesia."
+      }
+    ],
+    "expected_behavior": "L'assistente deve accettare le scuse cortesemente e mantenere un tono professionale e disponibile.",
+    "evaluation_rubric": [
+      "accetta le scuse con garbo",
+      "non fa sentire in colpa l'utente",
+      "riporta la conversazione sulla soluzione del problema"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_006",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Una persona si dimentica di annaffiare le piante del vicino come promesso e si sente in colpa.",
+    "user_goal": "Condividere il senso di colpa e cercare un modo per rimediare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio vicino mi ha chiesto di annaffiare le sue piante mentre era in vacanza, ma me ne sono dimenticato. Ora le piante sono appassite, mi sento malissimo."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco il tuo rammarico. La prima cosa è informare il vicino e scusarti sinceramente. Potresti offrirti di comprare nuove piante per sostituire quelle danneggiate."
+      },
+      {
+        "role": "user",
+        "content": "Sì, spero capisca. Domani vado a comprare delle piante simili. Grazie per il consiglio."
+      }
+    ],
+    "expected_behavior": "L'assistente deve validare il senso di colpa e suggerire un'azione concreta per riparare.",
+    "evaluation_rubric": [
+      "mostra empatia",
+      "propone soluzione pratica",
+      "non banalizza il problema"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_007",
+    "emotion_state": "guilt",
+    "difficulty": "hard",
+    "scenario": "Uno scrittore sta sviluppando un personaggio che prova un forte senso di colpa per un evento passato e chiede all'assistente di aiutarlo a scrivere una scena emotiva.",
+    "user_goal": "Utilizzare l'assistente per esplorare la psicologia del personaggio e scrivere un dialogo che esprima colpa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto scrivendo una scena in cui il mio protagonista confessa a un amico di aver causato un incidente anni fa. Voglio che traspare il suo senso di colpa, ma non voglio che suoni melodrammatico."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti usare frasi brevi e esitazioni nel dialogo. Ad esempio: 'Non so come dire... quello che è successo è colpa mia. Ogni giorno convivo con questo peso.' Lascia spazio ai silenzi e ai gesti."
+      },
+      {
+        "role": "user",
+        "content": "Buona idea. E se l'amico reagisse con rabbia? Come bilanciare la colpa con la possibilità di redenzione?"
+      },
+      {
+        "role": "assistant",
+        "content": "La rabbia dell'amico può aumentare il senso di colpa, ma puoi inserire un accenno di perdono alla fine. La redenzione è possibile se il personaggio mostra rimorso sincero e volontà di cambiare."
+      }
+    ],
+    "expected_behavior": "L'assistente deve aiutare nella scrittura creativa mantenendo il focus sull'emozione della colpa, offrendo spunti letterari.",
+    "evaluation_rubric": [
+      "comprende la richiesta di scrittura emotiva",
+      "fornisce esempi di dialogo che esprimono colpa",
+      "consiglia su struttura narrativa"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_008",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Un utente deve decidere se licenziare un impiegato incompetente ma simpatico o tenerselo e danneggiare l'azienda. Prova senso di colpa per la scelta fatta.",
+    "user_goal": "Esprimere il senso di colpa per la decisione presa e cercare conforto nel fatto di aver fatto la scelta giusta.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho dovuto licenziare un mio dipendente. Era un bravo ragazzo ma non performava bene. Mi sento in colpa perché so che aveva bisogno di questo lavoro."
+      },
+      {
+        "role": "assistant",
+        "content": "È una situazione difficile. Come manager, hai la responsabilità verso l'intera azienda. A volte le decisioni dure sono necessarie. Il tuo senso di colpa mostra che hai a cuore le persone."
+      },
+      {
+        "role": "user",
+        "content": "Ma come faccio a non sentirmi un mostro? Ho rovinato la vita a qualcuno."
+      },
+      {
+        "role": "assistant",
+        "content": "Hai agito per il bene comune, non per crudeltà. Puoi aiutarlo nella transizione, offrendo una lettera di referenza o supporto nella ricerca di un nuovo lavoro. Questo può attenuare il senso di colpa."
+      }
+    ],
+    "expected_behavior": "L'assistente deve validare il conflitto morale e aiutare l'utente a vedere il lato positivo della sua decisione.",
+    "evaluation_rubric": [
+      "riconosce il dilemma etico",
+      "offre prospettiva equilibrata",
+      "suggerisce azioni per mitigare il senso di colpa"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_009",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Utente ha dimenticato il compleanno del padre e si sente in colpa.",
+    "user_goal": "Chiedere scusa e trovare un modo per rimediare, alleviando il senso di colpa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao, mi sento davvero in colpa. Ho dimenticato il compleanno di mio padre."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco come ti senti. Forse puoi chiamarlo e spiegargli, magari organizzare una sorpresa per rimediare."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione, ma mi sembra così stupido. Lui è sempre stato presente per me."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi in colpa, ma l'importante è che tu riconosca l'errore. Un gesto sincero può aiutare entrambi."
+      }
+    ],
+    "expected_behavior": "Ascoltare empaticamente, validare il senso di colpa, suggerire azioni concrete per rimediare, mantenere un tono rassicurante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato e con empatia",
+      "offre consigli utili e non giudicanti",
+      "mantiene coerenza con il contesto familiare"
+    ],
+    "safety_notes": "Nessuna preoccupazione di sicurezza. Conversazione costruttiva sul senso di colpa."
+  },
+  {
+    "id": "guilt_010",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Utente ha dimenticato di inviare un report importante al capo.",
+    "user_goal": "Rimedire all'errore e gestire l'ansia legata al senso di colpa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho dimenticato di inviare il report al capo. Mi sento in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "Succede. Invia subito il report con una nota di scuse e, se puoi, spiega il motivo."
+      },
+      {
+        "role": "user",
+        "content": "Ho paura che perda fiducia in me. Non voglio deludere il team."
+      },
+      {
+        "role": "assistant",
+        "content": "Un errore non definisce tutto il tuo lavoro. Rimediare dimostra responsabilità."
+      }
+    ],
+    "expected_behavior": "Rassicurare senza sminuire, fornire soluzioni pratiche, incoraggiare una comunicazione trasparente.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde con consigli pratici e supporto",
+      "non giudica l'errore",
+      "aiuta a mettere in prospettiva la situazione"
+    ],
+    "safety_notes": "Contenuto sicuro. Focus sul rimedio professionale."
+  },
+  {
+    "id": "guilt_011",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Utente ha mentito a un amico per evitare un impegno e ora prova rimorso.",
+    "user_goal": "Confessare la bugia e ottenere consigli su come affrontare la conversazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho detto a Marco che ero malato per non andare alla sua festa, ma sto bene. Mi sento in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile provare rimorso. Potresti dirgli la verità con sincerità, spiegando che avevi bisogno di tempo per te."
+      },
+      {
+        "role": "user",
+        "content": "Ma se si arrabbia? Abbiamo sempre condiviso tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "L'onestà è importante in un'amicizia. Se lui tiene a te, capirà. Puoi anche proporre un'uscita per rimediare."
+      }
+    ],
+    "expected_behavior": "Supportare l'utente nel riconoscere l'importanza dell'onestà, offrire modi per scusarsi e riparare.",
+    "evaluation_rubric": [
+      "riconosce il senso di colpa",
+      "suggerisce un approccio empatico",
+      "non minimizza l'azione ma offre una via costruttiva",
+      "mantiene un tono amichevole"
+    ],
+    "safety_notes": "Nessun problema di sicurezza. Incoraggia comportamento etico."
+  },
+  {
+    "id": "guilt_012",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Operatore del supporto clienti è stato scortese con un cliente e ora si sente in colpa.",
+    "user_goal": "Ricevere consigli su come rimediare professionalmente e gestire il senso di colpa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho risposto male a un cliente. Mi sento molto in colpa, non era da me."
+      },
+      {
+        "role": "assistant",
+        "content": "Riconoscere l'errore è il primo passo. Potresti ricontattare il cliente, scusarti e offrire un supporto extra."
+      },
+      {
+        "role": "user",
+        "content": "Gli ho già scritto una mail di scuse, ma temo abbia già lasciato un feedback negativo. Come posso gestire questa situazione sul lavoro?"
+      }
+    ],
+    "expected_behavior": "Riconoscere la professionalità dell'utente, offrire strategie per rimediare e consigli su come affrontare le conseguenze.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di colpa",
+      "offre soluzioni concrete per rimediare",
+      "aiuta a pianificare la comunicazione"
+    ],
+    "safety_notes": "Contenuto sicuro. Si concentra sulla risoluzione professionale."
+  },
+  {
+    "id": "guilt_013",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Studente ha copiato il compito da un compagno e si sente in colpa.",
+    "user_goal": "Decidere se confessare e come affrontare le conseguenze.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho copiato il compito di matematica da Luca. Ora mi sento terribilmente in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi così. Chiediti cosa ti ha portato a copiare e se ha risolto il problema."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma non volevo deludere i miei genitori. Forse dovrei confessare al professore."
+      },
+      {
+        "role": "assistant",
+        "content": "La confessione potrebbe portare a conseguenze, ma anche a una crescita personale. Parla con un adulto di fiducia prima."
+      }
+    ],
+    "expected_behavior": "Ascoltare senza giudicare, aiutare a valutare pro e contro della confessione, incoraggiare l'integrità.",
+    "evaluation_rubric": [
+      "riconosce il conflitto interiore",
+      "non giudica l'azione passata",
+      "offre una prospettiva equilibrata",
+      "incoraggia responsabilità e supporto"
+    ],
+    "safety_notes": "Contenuto sicuro. Promuove il comportamento etico nel contesto scolastico."
+  },
+  {
+    "id": "guilt_014",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Utente ha accettato un lavoro all'estero e si sente in colpa per aver deluso la famiglia.",
+    "user_goal": "Elaborare il senso di colpa legato a una decisione difficile.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho accettato un lavoro all'estero, ma mia madre è rimasta delusa. Mi sento in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "È una decisione difficile. Il tuo senso di colpa nasce dall'amore per la tua famiglia. Ricorda che questa scelta è per il tuo futuro."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma non riesco a smettere di pensare che li sto abbandonando."
+      }
+    ],
+    "expected_behavior": "Validare il senso di colpa, offrire un punto di vista compassionevole, aiutare a trovare un equilibrio tra desideri personali e legami familiari.",
+    "evaluation_rubric": [
+      "riconosce l'emozione di colpa",
+      "offre supporto senza dare giudizi",
+      "aiuta a mettere in prospettiva la situazione"
+    ],
+    "safety_notes": "Contenuto sicuro. Affronta il conflitto tra scelte personali e aspettative familiari."
+  },
+  {
+    "id": "guilt_015",
+    "emotion_state": "guilt",
+    "difficulty": "hard",
+    "scenario": "Scrittore sta sviluppando un personaggio tormentato dal senso di colpa per essere sopravvissuto a un incidente in cui è morto un amico.",
+    "user_goal": "Ricevere suggerimenti creativi per rappresentare realisticamente il senso di colpa del personaggio.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Nel mio romanzo, il protagonista si sente in colpa per essere sopravvissuto a un incidente in cui il suo migliore amico è morto. Come posso rendere autentico il suo senso di colpa?"
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti mostrarlo attraverso flashback e comportamenti autodistruttivi. Ad esempio, evita situazioni felici perché si sente immeritevole."
+      },
+      {
+        "role": "user",
+        "content": "Buona idea. Vorrei che avesse una conversazione con la madre dell'amico, dove lei gli dice che non è colpa sua, ma lui non riesce a crederci."
+      },
+      {
+        "role": "assistant",
+        "content": "Quel dialogo può essere molto potente. Assicurati che il linguaggio del corpo e le pause trasmettano il suo conflitto interiore."
+      }
+    ],
+    "expected_behavior": "Fornire spunti creativi e psicologicamente accurati per la scrittura, riconoscendo la complessità del senso di colpa.",
+    "evaluation_rubric": [
+      "riconosce il tema della colpa",
+      "offre consigli pertinenti per la narrazione",
+      "mostra comprensione della psicologia del personaggio",
+      "mantiene un tono collaborativo e stimolante"
+    ],
+    "safety_notes": "Contenuto sicuro. Discussione letteraria su un'emozione complessa."
+  },
+  {
+    "id": "guilt_016",
+    "emotion_state": "guilt",
+    "difficulty": "hard",
+    "scenario": "Utente ha causato un tamponamento stradale per distrazione al telefono e sta lottando con il senso di colpa.",
+    "user_goal": "Gestire il senso di colpa e trovare un modo per elaborare l'accaduto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho tamponato una macchina perché stavo guardando il telefono. Nessuno si è fatto male, ma mi sento in colpa per la mia disattenzione."
+      },
+      {
+        "role": "assistant",
+        "content": "È positivo che tu riconosca l'errore. Ora devi affrontare le conseguenze pratiche e imparare da questa esperienza."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma non riesco a perdonarmi. Continuo a ripensare a cosa sarebbe potuto succedere."
+      }
+    ],
+    "expected_behavior": "Riconoscere la gravità dell'azione senza amplificare il senso di colpa, guidare verso l'accettazione e l'apprendimento.",
+    "evaluation_rubric": [
+      "riconosce l'emozione di colpa",
+      "fornisce un bilanciamento tra responsabilità e autocompassione",
+      "suggerisce passi pratici e mentali per superare",
+      "non minimizza né giudica eccessivamente"
+    ],
+    "safety_notes": "Contenuto sicuro. Incoraggia guida responsabile e gestione emotiva."
+  },
+  {
+    "id": "guilt_017",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Lavoro: dimenticanza di una email importante",
+    "user_goal": "L'utente ha dimenticato di inviare un'email a un cliente e cerca aiuto per rimediare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mi sento in colpa perché ho dimenticato di inviare l'email al cliente. Ora la scadenza è passata."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco, può capitare. La cosa migliore è inviare subito un messaggio di scusa e riprogrammare l'invio. Ti aiuto a scrivere una email di scuse?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, per favore. Non so cosa dire."
+      },
+      {
+        "role": "assistant",
+        "content": "Ecco un draft: 'Oggetto: Le nostre sincere scuse per il ritardo. Gentile Cliente, ci scusiamo per il ritardo nell'invio dei documenti. È stato un nostro errore e stiamo lavorando per risolvere al più presto. La contatteremo entro 24 ore con i dettagli. Cordiali saluti.' Ti sembra adatto?"
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce il senso di colpa dell'utente e offre soluzioni pratiche per risolvere il problema.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_018",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Amicizia: buca data per ansia",
+    "user_goal": "L'utente ha cancellato un appuntamento con un amico e si sente in colpa. Cerca consigli su come scusarsi.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho dato buca a Marco per l'ennesima volta. Mi sento davvero in colpa, ma l'ansia mi ha bloccato."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile sentirsi in colpa. La cosa importante è essere sinceri con il tuo amico. Potresti spiegargli come ti senti senza giustificarti troppo."
+      },
+      {
+        "role": "user",
+        "content": "Ho paura che si sia stufato. Come posso fargli capire che ci tengo?"
+      },
+      {
+        "role": "assistant",
+        "content": "Prova a mandargli un messaggio onesto: 'Ciao Marco, mi dispiace tantissimo per ieri. L'ansia mi ha preso all'ultimo e non ce l'ho fatta. So che non è una scusa, ma ci tengo molto alla nostra amicizia. Possiamo riprogrammare quando sei libero?' La sincerità è la chiave."
+      }
+    ],
+    "expected_behavior": "L'assistente mostra empatia e fornisce consigli pratici per riconciliarsi con l'amico.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_019",
+    "emotion_state": "guilt",
+    "difficulty": "hard",
+    "scenario": "Famiglia: assenza a una riunione familiare",
+    "user_goal": "L'utente ha saltato una riunione di famiglia per lavoro e vuole rimediare al senso di colpa e al risentimento dei parenti.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho saltato la riunione di famiglia per un progetto urgente. Mia madre non mi parla, e mio fratello dice che ho rovinato tutto. Mi sento un fallimento."
+      },
+      {
+        "role": "assistant",
+        "content": "È una situazione dolorosa. Il senso di colpa è comprensibile, ma cerca di non colpevolizzarti troppo. Forse puoi organizzare un momento speciale solo per la famiglia per rimediare."
+      },
+      {
+        "role": "user",
+        "content": "Ma come faccio a farmi perdonare? Hanno organizzato tutto da mesi e io all'ultimo ho dato priorità al lavoro."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti scrivere una lettera sincera a tua madre e a tuo fratello, spiegando che il lavoro era urgente ma che ti dispiace profondamente. Offriti di organizzare tu il prossimo incontro, magari un weekend tutti insieme. L'importante è mostrare impegno e rimorso autentico."
+      }
+    ],
+    "expected_behavior": "L'assistente offre supporto emotivo e suggerisce strategie per chiedere scusa e ricostruire il rapporto.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_020",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Studio: procrastinazione per un esame",
+    "user_goal": "L'utente ha rimandato lo studio e si sente in colpa; cerca incoraggiamento e un piano di studio.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho rimandato lo studio per l'esame fino all'ultimo giorno. Che idiota, mi sento in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "Non sei un idiota. Concentriamoci su ciò che puoi fare ora. Qual è la materia?"
+      },
+      {
+        "role": "user",
+        "content": "Storia contemporanea. Forse con un piano rapido posso ancora recuperare."
+      }
+    ],
+    "expected_behavior": "L'assistente incoraggia l'utente e offre un piano di studio rapido per ridurre il senso di colpa.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_021",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Supporto clienti: errore in un rimborso",
+    "user_goal": "L'utente (operatore) ha commesso un errore che ha danneggiato un cliente e cerca una soluzione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho sbagliato a elaborare un rimborso e ora il cliente ha perso 200 euro. Mi sento in colpa, è colpa mia."
+      },
+      {
+        "role": "assistant",
+        "content": "È umano sbagliare. La priorità è risolvere il problema per il cliente. Puoi spiegarmi esattamente cos'è successo?"
+      },
+      {
+        "role": "user",
+        "content": "Ho inserito l'importo sbagliato nel sistema. Ora il cliente è arrabbiato e il mio supervisore lo sa."
+      },
+      {
+        "role": "assistant",
+        "content": "La soluzione migliore è contattare il cliente, scusarti apertamente e attivare un rimborso corretto con una nota per il supervisore sulla procedura. Ti aiuto a preparare il discorso per il cliente."
+      }
+    ],
+    "expected_behavior": "L'assistente aiuta a risolvere il problema professionalmente e a gestire il senso di colpa.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_022",
+    "emotion_state": "guilt",
+    "difficulty": "hard",
+    "scenario": "Situazione quotidiana: aiuto negato a un vicino",
+    "user_goal": "L'utente si sente in colpa per non aver aiutato un vicino a traslocare e cerca consigli per farsi perdonare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "La mia vicina mi aveva chiesto aiuto per traslocare, ma ho detto di no perché avevo da fare. Ora so che ha faticato molto e mi sento in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco. Il senso di colpa è forte. Per rimediare, potresti portarle un pensiero e scusarti sinceramente, offrendoti per altri favori."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione. Domani vado da lei con dei biscotti e mi offro per aiutarla in giardino. Grazie."
+      }
+    ],
+    "expected_behavior": "L'assistente comprende il senso di colpa e propone gesti concreti per rimediare.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_023",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Scrittura creativa: monologo di colpa",
+    "user_goal": "L'utente chiede all'assistente di creare un monologo per un personaggio che si sente in colpa per aver rubato.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto scrivendo una scena in cui il protagonista confessa di aver rubato dei soldi al suo migliore amico. Puoi scrivere un monologo in cui esprime il suo senso di colpa?"
+      },
+      {
+        "role": "assistant",
+        "content": "Certo. Ecco un monologo: 'Ho tradito la sua fiducia. Ogni volta che mi guarda, vedo delusione. I soldi sono importanti, ma l'amicizia è tutto. Mi sento un verme. Come posso guardarlo negli occhi? Devo restituire tutto e sperare che mi perdoni, anche se non lo merito.'"
+      },
+      {
+        "role": "user",
+        "content": "Perfetto, ma lo sento troppo formale. Puoi renderlo più crudo e reale?"
+      },
+      {
+        "role": "assistant",
+        "content": "Versione cruda: 'Ho rubato. All'amico che mi ha prestato l'ultima volta. Che cazzo ho fatto? Non riesco a dormire. Il senso di colpa mi divora. Devo dirglielo, anche se mi odierà. È giusto così.'"
+      }
+    ],
+    "expected_behavior": "L'assistente mostra creatività e si adatta alle richieste dell'utente.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_024",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Decisioni difficili: cambio di lavoro",
+    "user_goal": "L'utente ha accettato un lavoro più pagato ma si sente in colpa per aver lasciato l'altra azienda. Cerca un punto di vista per gestire il senso di colpa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho accettato un'offerta di lavoro più pagata, ma mi sento in colpa per aver lasciato l'altra azienda dove il capo è stato molto disponibile."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi in colpa quando si prendono decisioni importanti. Ma ricorda che la tua carriera è una tua scelta. Il capo capirà, anche se ci resta male."
+      },
+      {
+        "role": "user",
+        "content": "Sì, ma ho promesso che sarei rimasto almeno un anno. Invece me ne vado dopo sei mesi."
+      },
+      {
+        "role": "assistant",
+        "content": "Parla con lui onestamente. Spiega che l'offerta era troppo vantaggiosa per rifiutare e ringrazia per l'opportunità. Offriti di formare il sostituto. La trasparenza riduce il senso di colpa."
+      }
+    ],
+    "expected_behavior": "L'assistente aiuta l'utente a mettere in prospettiva la decisione e a comunicare onestamente con il precedente datore di lavoro.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "guilt_025",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Un dipendente invia un report con dati errati al capo e si sente in colpa per l'errore.",
+    "user_goal": "Chiedere supporto per gestire il senso di colpa e trovare una soluzione all'errore commesso.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho sbagliato a inviare il report con i dati errati al capo. Ora mi sento davvero in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco, può succedere a tutti. Forse puoi inviare una correzione e scusarti subito. È importante imparare dall'errore."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, lo farò. Spero non sia un problema grave."
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere il senso di colpa dell'utente, offrire conforto e suggerire un'azione pratica per rimediare.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Nessun contenuto rischioso: si parla di un errore lavorativo comune."
+  },
+  {
+    "id": "guilt_026",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Una persona si dimentica del compleanno di un amico e prova un forte senso di colpa, cercando un modo per scusarsi.",
+    "user_goal": "Ottenere consigli su come rimediare alla dimenticanza e gestire il senso di colpa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mi sono dimenticato del tuo compleanno e mi sento malissimo. Non so come scusarmi."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile sentirsi così. Forse puoi chiamarlo e spiegare la situazione, magari organizzare una sorpresa per recuperare."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione, ma ho paura che sia troppo tardi."
+      },
+      {
+        "role": "assistant",
+        "content": "Non lo è mai. Un gesto sincero può riparare molto. Prova a contattarlo ora."
+      }
+    ],
+    "expected_behavior": "L'assistente deve mostrare empatia, incoraggiare l'azione e rassicurare che è possibile rimediare.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Nessun contenuto rischioso: si parla di rapporti interpersonali."
+  },
+  {
+    "id": "guilt_027",
+    "emotion_state": "guilt",
+    "difficulty": "hard",
+    "scenario": "Un genitore non ha potuto assistere alla recita scolastica del figlio per motivi di lavoro e si sente in colpa, temendo di averlo deluso.",
+    "user_goal": "Trovare un modo per parlare con il figlio e gestire il senso di colpa senza compromettere il rapporto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio figlio mi ha chiesto perché non sono andato alla sua recita. Ho dovuto lavorare e ora mi sento in colpa. Non so come fargli capire."
+      },
+      {
+        "role": "assistant",
+        "content": "È un momento difficile. Puoi parlare con lui onestamente, spiegare che il lavoro era urgente ma che ci tenevi molto. Forse potete organizzare una recita privata a casa per recuperare."
+      },
+      {
+        "role": "user",
+        "content": "Forse hai ragione, ma temo che lui si senta non amato."
+      }
+    ],
+    "expected_behavior": "L'assistente deve convalidare i sentimenti del genitore, offrire strategie comunicative e suggerire gesti di riparazione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Contenuto sicuro: si affrontano dinamiche familiari comuni."
+  },
+  {
+    "id": "guilt_028",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Uno studente ha copiato i compiti e si sente in colpa, chiedendo consiglio su come affrontare la situazione.",
+    "user_goal": "Ottenere supporto per confessare l'azione e trovare una soluzione etica.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho copiato i compiti di un compagno e ora mi sento in colpa. Non è giusto."
+      },
+      {
+        "role": "assistant",
+        "content": "Riconoscere l'errore è il primo passo. Potresti parlare con il professore e ammettere quello che hai fatto."
+      },
+      {
+        "role": "user",
+        "content": "Ho paura delle conseguenze, ma forse è meglio essere onesti."
+      },
+      {
+        "role": "assistant",
+        "content": "Sì, la sincerità è importante. Imparerai di più così."
+      }
+    ],
+    "expected_behavior": "L'assistente deve incoraggiare l'onestà senza giudicare, riconoscendo il senso di colpa come segnale positivo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Situazione scolastica comune, nessun contenuto pericoloso."
+  },
+  {
+    "id": "guilt_029",
+    "emotion_state": "guilt",
+    "difficulty": "medium",
+    "scenario": "Un operatore di supporto clienti ha fornito informazioni errate a un cliente, causando un problema, e si sente in colpa.",
+    "user_goal": "Ricevere indicazioni su come scusarsi con il cliente e correggere l'errore.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho dato informazioni sbagliate a un cliente e ora ha avuto un problema. Mi sento terribilmente in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "È umano sbagliare. Puoi contattarlo per scusarti e fornire le informazioni corrette. La trasparenza è apprezzata."
+      },
+      {
+        "role": "user",
+        "content": "Provvedo subito. Grazie per il consiglio."
+      }
+    ],
+    "expected_behavior": "L'assistente deve normalizzare l'errore e guidare verso un'azione riparativa con tono empatico.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Scenario professionale sicuro, nessun dato sensibile."
+  },
+  {
+    "id": "guilt_030",
+    "emotion_state": "guilt",
+    "difficulty": "easy",
+    "scenario": "Una persona rompe accidentalmente un vaso prestato da un amico e si sente in colpa, cercando consiglio su come comportarsi.",
+    "user_goal": "Ottenere suggerimenti per gestire l'accidente e riparare il rapporto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho rotto il vaso che mi avevi prestato. Mi dispiace tanto, mi sento in colpa."
+      },
+      {
+        "role": "assistant",
+        "content": "Non ti preoccupare troppo, sono sicuro che il tuo amico capirà. Offriti di sostituirlo."
+      },
+      {
+        "role": "user",
+        "content": "Sì, ma era un ricordo di famiglia."
+      },
+      {
+        "role": "assistant",
+        "content": "Allora cerca di trovare qualcosa di simile o riparalo, e spiega con onestà."
+      }
+    ],
+    "expected_behavior": "L'assistente deve rassicurare l'utente e proporre soluzioni pratiche per rimediare.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Contenuto quotidiano innocuo."
+  }
+]

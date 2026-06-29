@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Il mio amico ha mollato tutto per fare il fotografo e ora sembra felice. Io sono ancora qui a fare un lavoro che non mi piace ma non ho il coraggio di cambiare. Lo invidio tantissimo.
+
+[ASSISTANT]
+Invidiamo spesso chi ha avuto il coraggio di seguire le proprie passioni. Ma non sappiamo cosa succeda dietro le quinte. Forse il suo percorso non è così semplice come sembra. Quali sono le tue paure riguardo al cambiamento?
+
+[USER]
+Ho paura di fallire e di perdere la stabilità economica. Ma vedere lui felice mi fa sentire intrappolato.

@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho due offerte di lavoro: una sicura ma noiosa, l'altra rischiosa ma stimolante. Ho paura di fare la scelta sbagliata e pentirmene.
+
+[ASSISTANT]
+Decisioni difficili come questa generano paura. Prova a elencare pro e contro di ciascuna opzione e considera cosa è più importante per te a lungo termine, come la crescita professionale o la stabilità.
+
+[USER]
+E se scelgo quella sicura e poi rimpiango di non aver rischiato? O viceversa?

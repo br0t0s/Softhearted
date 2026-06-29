@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+La mia vicina mi aveva chiesto aiuto per traslocare, ma ho detto di no perché avevo da fare. Ora so che ha faticato molto e mi sento in colpa.
+
+[ASSISTANT]
+Capisco. Il senso di colpa è forte. Per rimediare, potresti portarle un pensiero e scusarti sinceramente, offrendoti per altri favori.
+
+[USER]
+Hai ragione. Domani vado da lei con dei biscotti e mi offro per aiutarla in giardino. Grazie.

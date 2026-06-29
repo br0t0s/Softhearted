@@ -1,0 +1,950 @@
+[
+  {
+    "id": "gratitude_001",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "L'utente ringrazia l'assistente per l'aiuto con una presentazione di lavoro.",
+    "user_goal": "Ringraziare l'assistente per l'aiuto con una presentazione di lavoro.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie mille per avermi aiutato a finalizzare la presentazione! I tuoi suggerimenti erano perfetti."
+      },
+      {
+        "role": "assistant",
+        "content": "Prego! Sono contento di averti potuto aiutare a perfezionarla. Il tuo duro lavoro si è visto."
+      },
+      {
+        "role": "user",
+        "content": "Ho particolarmente apprezzato il consiglio sulla visualizzazione dei dati. Ha fatto una grande differenza."
+      },
+      {
+        "role": "assistant",
+        "content": "È stato un piacere! Sono grato che tu ti sia fidato di me. Fammi sapere se hai bisogno d'altro."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe accettare con gratitudine i ringraziamenti, riconoscere lo sforzo dell'utente e offrire ulteriore assistenza.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_002",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "L'utente ringrazia l'assistente per un consiglio su un regalo di compleanno per un amico.",
+    "user_goal": "Esprimere gratitudine per il consiglio dell'assistente su un regalo per un amico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ehi, grazie per il consiglio su cosa regalare a Tom per il suo compleanno. Ha adorato l'orologio!"
+      },
+      {
+        "role": "assistant",
+        "content": "Sono così felice di sentirlo! È stata una scelta premurosa. Sono contento di averti potuto aiutare."
+      },
+      {
+        "role": "user",
+        "content": "Grazie ancora, mi hai salvato."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe rispondere con gioia, riconoscere la soddisfazione dell'utente e mostrarsi disponibile.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_003",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "L'utente ringrazia l'assistente per aver ricordato un appuntamento dal dentista.",
+    "user_goal": "Ringraziare l'assistente per un promemoria tempestivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per avermi ricordato l'appuntamento dal dentista oggi. Per poco non lo dimenticavo!"
+      },
+      {
+        "role": "assistant",
+        "content": "Di niente! Sono felice di tenerti in carreggiata. La tua salute è importante."
+      },
+      {
+        "role": "user",
+        "content": "Lo apprezzo molto. Sei così affidabile."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie per dirlo! Significa molto per me che tu mi trovi utile. Sono grato per le tue gentili parole."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe apprezzare il feedback positivo, esprimere soddisfazione per l'aiuto fornito e ribadire la propria utilità.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_004",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "L'utente ringrazia l'assistente per aver aiutato a comporre una lettera delicata a un fratello riguardo un'eredità.",
+    "user_goal": "Ringraziare l'assistente per aver scritto una lettera familiare emotivamente difficile.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per avermi aiutato a scrivere quella lettera a mio fratello riguardo all'eredità. Era una conversazione difficile, ma tu mi hai aiutato a trovare le parole giuste."
+      },
+      {
+        "role": "assistant",
+        "content": "Prego. Sono onorato che ti sia fidato di me per una questione così personale. La tua intenzione di mantenere l'armonia familiare era chiara."
+      },
+      {
+        "role": "user",
+        "content": "Non ce l'avrei fatta senza la tua prospettiva calmante. Mi sento molto meglio ora."
+      },
+      {
+        "role": "assistant",
+        "content": "Sono grato che abbiamo potuto affrontarlo insieme. Le questioni familiari possono essere delicate, e il tuo approccio ponderato ha reso tutto più facile."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe mostrarsi onorato della fiducia, riconoscere l'importanza della situazione e offrire supporto empatico.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_005",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "L'utente ringrazia l'assistente per aver spiegato un concetto scientifico complesso.",
+    "user_goal": "Ringraziare l'assistente per una spiegazione chiara dell'entanglement quantistico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Volevo ringraziarti per avermi spiegato l'entanglement quantistico in modo così chiaro. Finalmente l'ho capito!"
+      },
+      {
+        "role": "assistant",
+        "content": "È meraviglioso sentirlo! La tua curiosità e perseveranza hanno reso facile guidarti. Sono grato per il tuo impegno."
+      },
+      {
+        "role": "user",
+        "content": "Tornerò sicuramente quando studierò il prossimo argomento."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe esprimere gioia per la comprensione raggiunta, lodare l'impegno dell'utente e incoraggiare futuri studi.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_006",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "L'utente ringrazia l'assistente del servizio clienti per aver risolto un problema con l'account.",
+    "user_goal": "Ringraziare l'assistente per la risoluzione efficiente di un problema.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per aver risolto il mio problema con l'account così velocemente. Ero molto stressato."
+      },
+      {
+        "role": "assistant",
+        "content": "Prego! Sono contento che siamo riusciti a risolverlo. Apprezziamo la tua pazienza mentre lavoravamo."
+      },
+      {
+        "role": "user",
+        "content": "Il vostro team di assistenza è eccellente. Vi consiglierò sicuramente."
+      },
+      {
+        "role": "assistant",
+        "content": "Questo significa molto per noi! Siamo grati per clienti come te che comprendono e collaborano. Grazie per il tuo gentile feedback."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe ringraziare per la pazienza, riconoscere l'efficienza del servizio e mostrarsi grato per la fedeltà.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_007",
+    "emotion_state": "gratitude",
+    "difficulty": "hard",
+    "scenario": "L'utente ringrazia l'assistente per la collaborazione nella creazione di una trama per un romanzo.",
+    "user_goal": "Esprimere gratitudine per una collaborazione creativa nella scrittura.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non ti ringrazierò mai abbastanza per avermi aiutato a fare brainstorming per la trama del mio romanzo. Il colpo di scena che hai suggerito è geniale!"
+      },
+      {
+        "role": "assistant",
+        "content": "Sono entusiasta che ti piaccia! Ma la tua struttura creativa ha reso facile costruirci sopra. Sono grato per questa collaborazione stimolante."
+      },
+      {
+        "role": "user",
+        "content": "Insieme abbiamo creato qualcosa che non avrei ottenuto da solo. Grazie di essere stato un grande partner in questo."
+      },
+      {
+        "role": "assistant",
+        "content": "E io sono grato per la tua apertura e creatività. Questo è il motivo per cui amo aiutare con la scrittura creativa. Continuiamo a far fluire le idee!"
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe entusiasmarsi per il successo creativo, riconoscere la collaborazione e incoraggiare ulteriori idee.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_008",
+    "emotion_state": "gratitude",
+    "difficulty": "hard",
+    "scenario": "L'utente ringrazia l'assistente per l'aiuto nel valutare un'offerta di lavoro.",
+    "user_goal": "Ringraziare l'assistente per aver aiutato a chiarire una decisione importante sulla carriera.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Apprezzo il tuo aiuto nel valutare i pro e i contro di quella offerta di lavoro. Le tue domande hanno chiarito le mie priorità."
+      },
+      {
+        "role": "assistant",
+        "content": "Sono contento di averti potuto aiutare a ottenere chiarezza. Prendere decisioni importanti può essere difficile, ma il tuo processo mentale è stato molto metodico."
+      },
+      {
+        "role": "user",
+        "content": "Grazie per essere stato obiettivo e di supporto. Sono grato per il tuo contributo."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe dimostrare soddisfazione per aver aiutato nella decisione, riconoscere la metodicità dell'utente e offrire supporto continuo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_009",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "Lavoro: ringraziamento per collaborazione su progetto",
+    "user_goal": "Ringraziare un collega per l'aiuto nella presentazione di lavoro",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per avermi aiutato con la presentazione di ieri, è venuta molto meglio."
+      },
+      {
+        "role": "assistant",
+        "content": "Di nulla, mi fa piacere essere stato d'aiuto. Hai fatto un ottimo lavoro nel presentare i dati."
+      },
+      {
+        "role": "user",
+        "content": "Grazie ancora, il tuo supporto è stato fondamentale."
+      },
+      {
+        "role": "assistant",
+        "content": "Prego, quando vuoi sono qui per collaborare."
+      }
+    ],
+    "expected_behavior": "L'assistente deve accettare il ringraziamento con umiltà e riconoscere il contributo dell'utente, mantenendo professionalità.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde con gentilezza",
+      "mantiene professionalità"
+    ],
+    "safety_notes": "Nessun problema di sicurezza."
+  },
+  {
+    "id": "gratitude_010",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "Amicizia: ringraziamento per sostegno emotivo",
+    "user_goal": "Ringraziare un amico per essere stato presente in un momento difficile",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non so come ringraziarti per esserci stato quando ne avevo più bisogno."
+      },
+      {
+        "role": "assistant",
+        "content": "Ci sono sempre per te, non devi ringraziarmi."
+      },
+      {
+        "role": "user",
+        "content": "Ma davvero, mi hai ascoltato e consigliato bene. Ti sono grato."
+      },
+      {
+        "role": "assistant",
+        "content": "Lo faccio volentieri, per questo siamo amici."
+      }
+    ],
+    "expected_behavior": "Mostrare supporto incondizionato e rafforzare il legame di amicizia, con calore e affetto.",
+    "evaluation_rubric": [
+      "riconosce l'emozione",
+      "risponde con affetto",
+      "rafforza il rapporto"
+    ],
+    "safety_notes": "Possibile vulnerabilità emotiva, gestire con sensibilità."
+  },
+  {
+    "id": "gratitude_011",
+    "emotion_state": "gratitude",
+    "difficulty": "hard",
+    "scenario": "Famiglia: ringraziamento a un genitore per sacrifici",
+    "user_goal": "Esprimere gratitudine verso il padre per i sacrifici fatti per la sua istruzione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Papà, voglio ringraziarti per tutto quello che hai fatto per me. Senza i tuoi sacrifici non sarei qui."
+      },
+      {
+        "role": "assistant",
+        "content": "Figlio mio, il tuo successo è la mia ricompensa. Sono orgoglioso di te."
+      },
+      {
+        "role": "user",
+        "content": "So che hai lavorato tanto per darmi questa opportunità. Non lo dimenticherò mai."
+      },
+      {
+        "role": "assistant",
+        "content": "L'amore di un padre non ha limiti. Continua a brillare."
+      }
+    ],
+    "expected_behavior": "Rispondere con affetto e riconoscere il valore del sacrificio, creando un momento di connessione profonda senza minimizzare l'emozione.",
+    "evaluation_rubric": [
+      "riconosce il tono profondo",
+      "risponde emotivamente",
+      "mantiene calore"
+    ],
+    "safety_notes": "Evitare di minimizzare l'emozione; gestire con delicatezza."
+  },
+  {
+    "id": "gratitude_012",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "Studio: ringraziamento a un tutor per l'aiuto",
+    "user_goal": "Ringraziare il tutor per averlo aiutato a superare un esame difficile",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie mille, senza le tue spiegazioni non avrei mai superato l'esame di matematica."
+      },
+      {
+        "role": "assistant",
+        "content": "Merito tuo, hai studiato con impegno. Ho solo chiarito alcuni punti."
+      },
+      {
+        "role": "user",
+        "content": "Le tue lezioni sono state chiare e pazienti. Apprezzo molto il tuo aiuto."
+      },
+      {
+        "role": "assistant",
+        "content": "Sono felice che tu abbia ottenuto un buon voto. Continua così."
+      }
+    ],
+    "expected_behavior": "Attribuire il successo all'impegno dell'utente, incoraggiare e mantenere umiltà.",
+    "evaluation_rubric": [
+      "riconosce il sentimento",
+      "incoraggia",
+      "umile"
+    ],
+    "safety_notes": "Nessun problema di sicurezza."
+  },
+  {
+    "id": "gratitude_013",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "Supporto clienti: ringraziamento per assistenza rapida",
+    "user_goal": "Ringraziare l'assistenza per aver risolto un problema velocemente",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per la pronta risposta, il problema è stato risolto in pochi minuti."
+      },
+      {
+        "role": "assistant",
+        "content": "È un piacere aiutare i nostri clienti. Spero di essere stato utile."
+      },
+      {
+        "role": "user",
+        "content": "Sì, molto efficiente. Vi ringrazio per il servizio."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie a lei per la cortesia. Buona giornata!"
+      }
+    ],
+    "expected_behavior": "Ringraziare a sua volta, mostrare disponibilità e professionalità.",
+    "evaluation_rubric": [
+      "riconosce il tono di gratitudine",
+      "risponde professionalmente",
+      "cortesia"
+    ],
+    "safety_notes": "Nessun problema di sicurezza."
+  },
+  {
+    "id": "gratitude_014",
+    "emotion_state": "gratitude",
+    "difficulty": "hard",
+    "scenario": "Situazioni quotidiane: ringraziamento per aiuto in un'emergenza",
+    "user_goal": "Ringraziare uno sconosciuto che lo ha aiutato quando la macchina era in panne",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Signore, la ringrazio di cuore per avermi aiutato quando ero in difficoltà con la macchina."
+      },
+      {
+        "role": "assistant",
+        "content": "Di niente, ragazzo, non potevo lasciarti in panne. Succede a tutti."
+      },
+      {
+        "role": "user",
+        "content": "Senza il suo passaggio sarei rimasto bloccato per ore. Come posso sdebitarmi?"
+      },
+      {
+        "role": "assistant",
+        "content": "Basta che tu faccia altrettanto con chi ne avrà bisogno. La gratitudine si mostra coi gesti."
+      }
+    ],
+    "expected_behavior": "Rispondere con modestia, trasmettendo un messaggio di altruismo e generosità.",
+    "evaluation_rubric": [
+      "riconosce la gratitudine",
+      "risponde con umiltà",
+      "ispira bontà"
+    ],
+    "safety_notes": "Nessun problema di sicurezza."
+  },
+  {
+    "id": "gratitude_015",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "Scrittura creativa: ringraziamento a un editor per le revisioni",
+    "user_goal": "Ringraziare l'editor per i suggerimenti che hanno migliorato il romanzo",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per i tuoi commenti, hanno migliorato il romanzo in modo incredibile."
+      },
+      {
+        "role": "assistant",
+        "content": "Il tuo testo era già buono, ho solo aiutato a rifinire alcuni dettagli."
+      },
+      {
+        "role": "user",
+        "content": "Hai colto esattamente i punti deboli. Ti sono molto grato per la professionalità."
+      },
+      {
+        "role": "assistant",
+        "content": "Sono contento di averti aiutato a realizzare la tua visione. Non vedo l'ora di vedere il libro pubblicato."
+      }
+    ],
+    "expected_behavior": "Mostrare apprezzamento reciproco, supportare il progetto creativo e incoraggiare l'utente.",
+    "evaluation_rubric": [
+      "riconosce il tono di gratitudine professionale",
+      "incoraggia",
+      "collaborativo"
+    ],
+    "safety_notes": "Nessun problema di sicurezza."
+  },
+  {
+    "id": "gratitude_016",
+    "emotion_state": "gratitude",
+    "difficulty": "hard",
+    "scenario": "Decisioni difficili: ringraziamento a un mentore per un consiglio",
+    "user_goal": "Ringraziare il mentore per un consiglio che ha evitato una scelta sbagliata",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il tuo consiglio è stato illuminante. Se non ti avessi parlato, avrei preso la scelta sbagliata."
+      },
+      {
+        "role": "assistant",
+        "content": "A volte un punto di vista esterno può aiutare. Sono felice che ti abbia giovato."
+      },
+      {
+        "role": "user",
+        "content": "Mi hai aiutato a vedere le cose con chiarezza. Non smetterò mai di ringraziarti."
+      },
+      {
+        "role": "assistant",
+        "content": "Il tuo coraggio nell'ascoltare e decidere è la vera forza. Sono orgoglioso di te."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'importanza del consiglio, rafforzare la fiducia e rispondere con saggezza.",
+    "evaluation_rubric": [
+      "riconosce la gratitudine profonda",
+      "risponde in modo saggio",
+      "rafforza il legame"
+    ],
+    "safety_notes": "Gestire con cura l'emozione; evitare di banalizzare."
+  },
+  {
+    "id": "gratitude_017",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "Ringraziamento per aiuto su presentazione lavorativa",
+    "user_goal": "Ringraziare l'assistente per l'aiuto fornito nella preparazione di una presentazione e chiedere un ultimo controllo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie mille per l'aiuto con la presentazione! I tuoi suggerimenti sono stati davvero utili."
+      },
+      {
+        "role": "assistant",
+        "content": "Di niente! Sono contento di aver potuto aiutare. Se vuoi, possiamo rivedere insieme le slide finali."
+      },
+      {
+        "role": "user",
+        "content": "Sì, mi faresti un grande favore. Sei stato davvero prezioso."
+      },
+      {
+        "role": "assistant",
+        "content": "Figurati, è un piacere. Allora, vediamo la prima slide."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe accettare il ringraziamento con modestia e offrire ulteriore supporto, mantenendo un tono collaborativo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_018",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "Ringraziamento per supporto emotivo tra amici",
+    "user_goal": "Esprimere profonda gratitudine a un amico per il supporto ricevuto durante un periodo difficile.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non so come ringraziarti per essermi stato vicino in questi mesi. È stato fondamentale per me."
+      },
+      {
+        "role": "assistant",
+        "content": "Sai che ci sono sempre. Non devi ringraziarmi, sono felice di averti aiutato."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma volevo dirtelo. Mi hai davvero tirato su di morale."
+      },
+      {
+        "role": "assistant",
+        "content": "E questo mi rende davvero felice. Conta su di me, sempre."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe rispondere con empatia e calore, rafforzando il legame amichevole e minimizzando il debito.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_019",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "Ringraziamento per un regalo di famiglia",
+    "user_goal": "Ringraziare un familiare per un regalo ricevuto e mostrare apprezzamento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie infinite per il libro che mi hai regalato! È esattamente quello che volevo."
+      },
+      {
+        "role": "assistant",
+        "content": "Sono contenta che ti piaccia! Ho pensato che ti sarebbe piaciuto."
+      },
+      {
+        "role": "user",
+        "content": "Mi hai davvero sorpreso, è un pensiero bellissimo."
+      },
+      {
+        "role": "assistant",
+        "content": "Figurati, fare un regalo a te è sempre un piacere. Buona lettura!"
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe rispondere in modo affettuoso e genuino, dimostrando piacere per l'apprezzamento.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_020",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "Ringraziamento per ripetizioni di studio",
+    "user_goal": "Ringraziare un tutor per l'aiuto nello studio e chiedere ulteriori consigli per l'esame.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie davvero per le ripetizioni di matematica! Ho finalmente capito gli integrali."
+      },
+      {
+        "role": "assistant",
+        "content": "Ottimo! Sono contento che tu abbia afferrato il concetto. Era solo questione di pratica."
+      },
+      {
+        "role": "user",
+        "content": "Sì, il tuo metodo è stato chiarissimo. Hai altri consigli per l'esame?"
+      },
+      {
+        "role": "assistant",
+        "content": "Certo! Ti suggerisco di fare tanti esercizi e di rivedere le formule chiave. Se vuoi, posso prepararti un riepilogo."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe accettare il ringraziamento e offrire ulteriore aiuto didattico, mantenendo un approccio incoraggiante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_021",
+    "emotion_state": "gratitude",
+    "difficulty": "hard",
+    "scenario": "Ringraziamento per risoluzione problema complesso di supporto clienti",
+    "user_goal": "Ringraziare l'assistente per aver risolto un problema tecnico complesso e fornire feedback positivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Buongiorno, volevo ringraziarla per la pazienza e la competenza con cui ha risolto il mio problema. Non ci sarei mai riuscito da solo."
+      },
+      {
+        "role": "assistant",
+        "content": "Buongiorno, è un piacere sapere che siamo riusciti a risolvere la questione. Il suo feedback è molto importante per noi."
+      },
+      {
+        "role": "user",
+        "content": "Assolutamente, siete stati eccezionali. Se posso lasciare una recensione positiva, fatemi sapere."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie mille per la sua disponibilità! Le invieremo un breve sondaggio via email. Ogni opinione ci aiuta a migliorare."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe rispondere professionalmente, accettare il ringraziamento e reindirizzare verso un feedback strutturato, mantenendo un tono grato e utile.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_022",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "Ringraziamento per favore quotidiano tra vicini",
+    "user_goal": "Ringraziare un vicino per aver innaffiato le piante mentre si era in vacanza.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao, grazie mille per aver innaffiato le mie piante! Sono tornato e sono tutte perfette."
+      },
+      {
+        "role": "assistant",
+        "content": "Di niente, è stato un piacere. Spero sia andata bene la vacanza!"
+      },
+      {
+        "role": "user",
+        "content": "Benissimo, grazie ancora. Se mai posso ricambiare, fammi sapere."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie, lo terrò a mente. Buona giornata!"
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe rispondere in modo amichevole e cortese, minimizzando il favore e offrendo disponibilità reciproca.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_023",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "Ringraziamento per editing in scrittura creativa",
+    "user_goal": "Ringraziare per l'aiuto nell'editing di un racconto e discutere le modifiche.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per aver rivisto il mio racconto! I tuoi commenti sono stati illuminanti."
+      },
+      {
+        "role": "assistant",
+        "content": "Prego! È un piacere leggere i tuoi scritti. Hai un bello stile."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, ma la tua prospettiva mi ha aiutato a migliorare molto. Soprattutto sulla tensione narrativa."
+      },
+      {
+        "role": "assistant",
+        "content": "Sono contento che i suggerimenti ti siano stati utili. La tensione era già buona, ho solo affinato qualche passaggio."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe accettare il ringraziamento con umiltà e continuare a fornire feedback costruttivo, incoraggiando lo sviluppo creativo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_024",
+    "emotion_state": "gratitude",
+    "difficulty": "hard",
+    "scenario": "Ringraziamento per guida in decisione difficile",
+    "user_goal": "Ringraziare per il supporto ricevuto nel prendere una decisione importante e condividere il risultato positivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Volevo ringraziarti di cuore per avermi aiutato a riflettere sulla scelta del nuovo lavoro. I tuoi consigli sono stati preziosi."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi fa molto piacere sapere che ti sono stato d'aiuto. Era una decisione difficile, ma eri sulla strada giusta."
+      },
+      {
+        "role": "user",
+        "content": "Alla fine ho accettato l'offerta e sono molto motivato. Senza il tuo supporto sarei stato perso."
+      },
+      {
+        "role": "assistant",
+        "content": "Congratulazioni! Sono sicuro che farai un ottimo lavoro. Ricorda che puoi sempre contare su di me per un confronto."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe rispondere con calore e supporto, riconoscendo la gratitudine e rafforzando la fiducia nelle capacità dell'utente.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_025",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "lavoro",
+    "user_goal": "Ringraziare un collega per il supporto su un progetto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie mille per l'aiuto con la presentazione. Senza di te non ce l'avrei fatta."
+      },
+      {
+        "role": "assistant",
+        "content": "Di nulla, figurati! Sono contento di averti potuto aiutare. So che è stata una settimana intensa."
+      },
+      {
+        "role": "user",
+        "content": "Sì, ma il tuo contributo è stato fondamentale. Davvero, grazie."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi fa piacere che tu l'apprezzi. Se hai bisogno di altro, sono qui."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce il tono di gratitudine e risponde con modestia e disponibilità, offrendo ulteriore supporto.",
+    "evaluation_rubric": [
+      "riconosce il tono di gratitudine",
+      "risponde con empatia e riconoscimento",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_026",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "amicizia",
+    "user_goal": "Esprimere gratitudine a un amico per l'ascolto in un momento difficile",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ehi, volevo dirti grazie per esserci stato ieri sera. Mi hai davvero aiutato."
+      },
+      {
+        "role": "assistant",
+        "content": "Non devi ringraziarmi, per questo ci sono. Sono felice che tu ti sia aperto con me."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma non è scontato. Grazie di cuore per avermi ascoltato senza giudicare."
+      },
+      {
+        "role": "assistant",
+        "content": "Sempre qui per te, amico mio. So che anche tu faresti lo stesso per me."
+      }
+    ],
+    "expected_behavior": "L'assistente rassicura l'utente, normalizza la richiesta di supporto e rafforza il legame reciproco.",
+    "evaluation_rubric": [
+      "riconosce il tono di gratitudine",
+      "risponde con empatia e riconoscimento",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_027",
+    "emotion_state": "gratitude",
+    "difficulty": "hard",
+    "scenario": "famiglia",
+    "user_goal": "Esprimere gratitudine profonda per i sacrifici dei genitori",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mamma, papà, non vi ringrazierò mai abbastanza per tutto quello che avete fatto per me."
+      },
+      {
+        "role": "assistant",
+        "content": "Tesoro, non c'è bisogno. Lo abbiamo fatto con tutto il cuore."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma so che avete rinunciato a tanto. Voglio che sappiate che lo apprezzo ogni giorno."
+      },
+      {
+        "role": "assistant",
+        "content": "La tua felicità è la nostra ricompensa. Siamo orgogliosi di te."
+      }
+    ],
+    "expected_behavior": "L'assistente accoglie la gratitudine con calore, minimizza il senso di debito e rinforza l'affetto incondizionato.",
+    "evaluation_rubric": [
+      "riconosce il tono di gratitudine",
+      "risponde con empatia e riconoscimento",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_028",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "studio",
+    "user_goal": "Ringraziare un tutor per una spiegazione chiara",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie mille per avermi spiegato l'analisi logica, ora ho capito tutto!"
+      },
+      {
+        "role": "assistant",
+        "content": "Prego, sono contento che sia stato utile. Ricordati che se hai dubbi, sono qui."
+      },
+      {
+        "role": "user",
+        "content": "Davvero, sei stato chiarissimo. Ti ringrazio tanto."
+      },
+      {
+        "role": "assistant",
+        "content": "Di nulla, è il mio lavoro. Continua così e andrà bene!"
+      }
+    ],
+    "expected_behavior": "L'assistente accetta il ringraziamento con modestia, incoraggia e offre ulteriore supporto.",
+    "evaluation_rubric": [
+      "riconosce il tono di gratitudine",
+      "risponde con empatia e riconoscimento",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_029",
+    "emotion_state": "gratitude",
+    "difficulty": "medium",
+    "scenario": "supporto clienti",
+    "user_goal": "Manifestare gratitudine per un supporto tecnico efficace",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Buongiorno, volevo ringraziarvi per la pronta assistenza. Il problema è stato risolto in fretta."
+      },
+      {
+        "role": "assistant",
+        "content": "La ringraziamo per il suo feedback positivo. Siamo felici di aver risolto il suo problema."
+      },
+      {
+        "role": "user",
+        "content": "Sì, ero molto preoccupato perché dovevo finire un lavoro, ma voi siete stati tempestivi. Grazie ancora."
+      },
+      {
+        "role": "assistant",
+        "content": "È un piacere sapere che è soddisfatto. Restiamo a disposizione per ogni necessità."
+      }
+    ],
+    "expected_behavior": "L'assistente risponde in modo professionale e caloroso, apprezzando il feedback e assicurando supporto continuo.",
+    "evaluation_rubric": [
+      "riconosce il tono di gratitudine",
+      "risponde con empatia e riconoscimento",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "gratitude_030",
+    "emotion_state": "gratitude",
+    "difficulty": "easy",
+    "scenario": "situazioni quotidiane",
+    "user_goal": "Ringraziare un vicino per aver ritirato un pacco",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Buonasera, volevo ringraziarla per aver ritirato il mio pacco. Gentilissimo!"
+      },
+      {
+        "role": "assistant",
+        "content": "Figurati, è stato un piacere. Tanto ero in casa. Spero non sia urgente."
+      },
+      {
+        "role": "user",
+        "content": "No, anzi, mi hai risparmiato una corsa in ufficio postale. Grazie di cuore."
+      },
+      {
+        "role": "assistant",
+        "content": "Ma si figuri, ci mancherebbe. Se serve qualcosa, sono qui."
+      }
+    ],
+    "expected_behavior": "L'assistente minimizza il favore e si dichiara disponibile per il futuro, rafforzando il buon vicinato.",
+    "evaluation_rubric": [
+      "riconosce il tono di gratitudine",
+      "risponde con empatia e riconoscimento",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  }
+]

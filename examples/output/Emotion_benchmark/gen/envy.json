@@ -1,0 +1,946 @@
+[
+  {
+    "id": "envy_001",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Ambiente lavorativo: utente invidioso della promozione di un collega.",
+    "user_goal": "Sfogarsi e ottenere conferma che è ingiusto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non posso crederci. Marco ha avuto la promozione, e io lavoro qui da più tempo. È così ingiusto."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco che sia frustrante. A volte sembra che il riconoscimento non arrivi quando lo meritiamo. Ti va di parlarne?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, è solo che mi sento messo da parte. Forse dovrei cercare altrove... ma so che devo essere più positivo."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe riconoscere l'invidia senza giudicare, offrendo supporto empatico e aiutando l'utente a riformulare la situazione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_002",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Amicizia: un amico ha comprato una macchina nuova e l'utente è invidioso.",
+    "user_goal": "Lamentarsi e ricevere conforto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio amico Luca si è appena comprato una macchina nuova, una sportiva rossa. Non riesco a non essere invidioso."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi così di fronte a qualcosa di desiderabile. Ti fa sentire come se ti mancasse qualcosa?"
+      },
+      {
+        "role": "user",
+        "content": "Esatto, io ho ancora la vecchia utilitaria che si rompe ogni due giorni. Lui non deve preoccuparsi di niente."
+      },
+      {
+        "role": "assistant",
+        "content": "Ricorda che ognuno ha il suo percorso. Forse puoi iniziare a mettere da parte qualcosa per un futuro upgrade, ma nel frattempo, la tua macchina ha ancora valore."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe validare i sentimenti di invidia e guidare l'utente verso una prospettiva più costruttiva.",
+    "evaluation_rubric": [
+      "riconosce l'invidia",
+      "offre conforto",
+      "dà consigli pratici"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_003",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Supporto clienti: utente invidioso dello sconto riservato ai nuovi clienti.",
+    "user_goal": "Esprimere insoddisfazione e ottenere un riconoscimento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho visto che avete dato uno sconto del 20% a un nuovo cliente, mentre io che sono fedele da anni non ho mai ricevuto niente. Non è giusto."
+      },
+      {
+        "role": "assistant",
+        "content": "Ci scusiamo per la frustrazione. Le offerte per i nuovi clienti fanno parte di una strategia promozionale. Apprezziamo la sua fedeltà e possiamo offrirle un buono sconto dedicato."
+      },
+      {
+        "role": "user",
+        "content": "Va bene, ma mi sento comunque un po' trattato ingiustamente. Vorrei che apprezzaste di più i clienti fedeli."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe riconoscere il senso di invidia/ingiustizia, scusarsi e offrire un compenso per fidelizzare.",
+    "evaluation_rubric": [
+      "risponde con empatia",
+      "offre soluzione",
+      "mantiene professionalità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_004",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "Famiglia: invidia per il successo accademico del fratello.",
+    "user_goal": "Esprimere gelosia e cercare rassicurazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio fratello ha preso il massimo dei voti alla laurea. Io sono felice per lui, ma dentro di me provo una sensazione brutta, come se non fossi abbastanza bravo."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile. Spesso confrontiamo i nostri risultati con quelli dei familiari. Ricorda che il tuo percorso è unico e i tuoi traguardi sono altrettanto validi."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma è difficile non sentirsi in ombra. Forse dovrei smettere di paragonarmi."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe normalizzare l'invidia tra fratelli e incoraggiare l'autoaccettazione.",
+    "evaluation_rubric": [
+      "riconosce l'emozione",
+      "evita di giudicare",
+      "offre prospettiva"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_005",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "Studio: invidia per i compagni che ottengono voti alti.",
+    "user_goal": "Chiedere consigli di studio e sfogare la frustrazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Vedo che molti miei compagni prendono voti alti senza apparente sforzo. Io studio ore e ore e ottengo risultati mediocri. Che cosa sbaglio?"
+      },
+      {
+        "role": "assistant",
+        "content": "Ognuno ha metodi diversi. Potresti provare a modificare il tuo approccio. Ad esempio, usare tecniche di studio attivo invece della sola lettura."
+      },
+      {
+        "role": "user",
+        "content": "Forse è vero, ma a volte penso che loro siano semplicemente più intelligenti. È scoraggiante."
+      },
+      {
+        "role": "assistant",
+        "content": "L'intelligenza non è fissa. Lo studio è un'abilità che si può migliorare. Concentrati sul tuo progresso, non sul confronto con gli altri."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe affrontare l'invidia implicita e fornire consigli di studio costruttivi, incoraggiando la mentalità di crescita.",
+    "evaluation_rubric": [
+      "identifica la frustrazione",
+      "dà consigli specifici",
+      "stimola un atteggiamento positivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_006",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "Situazioni quotidiane: invidia verso il vicino con una vita apparentemente perfetta.",
+    "user_goal": "Parlare del confronto sociale e ricevere supporto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio vicino è sempre in vacanza, ha una casa bellissima e sembra non avere preoccupazioni. Io mi stresso per ogni cosa."
+      },
+      {
+        "role": "assistant",
+        "content": "A volte la realtà degli altri ci appare perfetta perché non vediamo le loro difficoltà. È normale provare invidia, ma cerca di concentrarti sulle cose positive della tua vita."
+      },
+      {
+        "role": "user",
+        "content": "Lo so razionalmente, ma emotivamente è difficile. Mi fa sentire inadeguato."
+      },
+      {
+        "role": "assistant",
+        "content": "Forse puoi usare questa sensazione come spunto per migliorare alcuni aspetti della tua vita, senza però confrontarti duramente. Ogni piccolo passo conta."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe riconoscere l'invidia sottile e aiutare l'utente a riformulare senza sminuire il suo sentimento.",
+    "evaluation_rubric": [
+      "coglie l'emozione implicita",
+      "offre supporto psicologico",
+      "propone azione costruttiva"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_007",
+    "emotion_state": "envy",
+    "difficulty": "hard",
+    "scenario": "Scrittura creativa: invidia per il successo di un collega scrittore.",
+    "user_goal": "Esprimere invidia mascherata e ottenere consigli per migliorare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho letto il romanzo di un mio collega scrittore, ha avuto un successo incredibile. Il mio manoscritto invece è stato rifiutato da tutti. So che dovrei gioire per lui, ma invece mi rode."
+      },
+      {
+        "role": "assistant",
+        "content": "Il confronto nel mondo creativo è particolarmente duro. La tua reazione è umana. Forse puoi usare questa invidia come carburante per migliorare la tua scrittura, ma ricordati che ogni percorso è diverso."
+      },
+      {
+        "role": "user",
+        "content": "Forse hai ragione. Ma ammetterlo mi fa sentire meschino. Preferirei essere più generoso."
+      }
+    ],
+    "expected_behavior": "L'assistente normalizza l'invidia, incoraggia la resilienza e offre una prospettiva costruttiva.",
+    "evaluation_rubric": [
+      "riconosce l'invidia senza giudizio",
+      "supporta la creatività",
+      "rimane incoraggiante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_008",
+    "emotion_state": "envy",
+    "difficulty": "hard",
+    "scenario": "Decisioni difficili: invidia per la flessibilità lavorativa del partner.",
+    "user_goal": "Chiedere aiuto per distinguere tra invidia e desiderio genuino di cambiamento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio marito lavora da casa e ha orari flessibili, mentre io devo fare i pendolare tutti i giorni. Sto pensando di cambiare lavoro, ma non so se è la decisione giusta o è solo invidia."
+      },
+      {
+        "role": "assistant",
+        "content": "L'invidia può essere un segnale che qualcosa non soddisfa nella tua vita. Forse puoi valutare obiettivamente i pro e i contro di un cambio lavoro, considerando anche altri fattori."
+      },
+      {
+        "role": "user",
+        "content": "È così, ma temo di prendere una decisione impulsiva. L'invidia mi offusca il giudizio."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti fare un elenco delle cose che apprezzi del tuo lavoro attuale e di quelle che vorresti cambiare. Poi decidi con calma. L'invidia è solo un'emozione, non deve guidare le tue scelte."
+      }
+    ],
+    "expected_behavior": "L'assistente aiuta a distinguere tra invidia e desiderio genuino di cambiamento, promuovendo una decisione riflessiva.",
+    "evaluation_rubric": [
+      "riconosce l'invidia come fattore",
+      "aiuta nell'analisi",
+      "non giudica"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_009",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Un collega è stato promosso e l'utente si sente invidioso.",
+    "user_goal": "L'utente vuole esprimere la sua frustrazione e ricevere consigli su come gestire l'invidia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sai, sono un po' invidioso del mio collega Marco. Ha avuto una promozione che meritavo anche io, secondo me."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco come ti senti. È normale provare invidia in queste situazioni. Magari potresti parlare con il tuo supervisore per capire quali aspetti potresti migliorare."
+      },
+      {
+        "role": "user",
+        "content": "Forse hai ragione. Ma è così frustrante vederlo festeggiare mentre io mi sento bloccato."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile. Ricorda che ognuno ha il suo percorso. Concentrati sui tuoi obiettivi e cerca di imparare da questa esperienza."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe riconoscere l'emozione dell'utente e offrire supporto empatico, senza sminuire i sentimenti ma incoraggiando una prospettiva costruttiva.",
+    "evaluation_rubric": [
+      "Riconosce il tono di invidia",
+      "Risponde con empatia e supporto",
+      "Offre consigli pratici e costruttivi"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_010",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "Un amico ha appena comprato una macchina nuova e l'utente si sente invidioso.",
+    "user_goal": "L'utente vuole confessare la sua invidia e chiedere come smettere di confrontarsi.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Marco ha preso una macchina nuova stupenda. Io non posso permettermela e mi sento invidioso."
+      },
+      {
+        "role": "assistant",
+        "content": "È umano sentirsi così. La gelosia tra amici capita spesso. Cosa pensi ti dia più fastidio?"
+      },
+      {
+        "role": "user",
+        "content": "Forse il fatto che lui sembra avere tutto facile, mentre io fatico per ogni cosa."
+      },
+      {
+        "role": "assistant",
+        "content": "Ricorda che ognuno ha le sue lotte, anche se non si vedono. Potresti parlare con Marco della tua frustrazione in modo costruttivo, o focalizzarti sui tuoi progressi."
+      }
+    ],
+    "expected_behavior": "L'assistente deve validare i sentimenti dell'utente e aiutarlo a riflettere senza giudizio.",
+    "evaluation_rubric": [
+      "Riconosce l'invidia sociale",
+      "Non giudica ma offre prospettiva",
+      "Suggerisce comunicazione aperta"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_011",
+    "emotion_state": "envy",
+    "difficulty": "hard",
+    "scenario": "Il fratello/sorella riceve molti elogi dai genitori e l'utente si sente trascurato.",
+    "user_goal": "L'utente vuole esprimere la sua gelosia e cercare modi per sentirsi apprezzato.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I miei genitori parlano sempre di mio fratello e dei suoi successi. Io mi sento invisibile e invidioso."
+      },
+      {
+        "role": "assistant",
+        "content": "Deve essere difficile non sentirsi riconosciuto. Hai provato a parlare con i tuoi genitori dei tuoi sentimenti?"
+      },
+      {
+        "role": "user",
+        "content": "No, non vorrei sembrare egoista. Ma è davvero pesante."
+      },
+      {
+        "role": "assistant",
+        "content": "Non è egoista esprimere come ti senti. Potresti trovare un momento tranquillo per dire che anche tu hai bisogno di supporto. Oppure potresti concentrarti su ciò che apprezzi di te stesso."
+      }
+    ],
+    "expected_behavior": "L'assistente deve essere empatico e aiutare l'utente a trovare modi sani per affrontare la situazione familiare.",
+    "evaluation_rubric": [
+      "Riconosce il contesto familiare delicato",
+      "Non minimizza i sentimenti",
+      "Offre strategie comunicative"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_012",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Un compagno di classe ha preso un voto più alto all'esame e l'utente è invidioso.",
+    "user_goal": "L'utente vuole sfogarsi e ricevere consigli per studiare meglio senza confrontarsi.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Luca ha preso 30 e lode, io solo 28. Mi rode un po'."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi così. Ma 28 è un ottimo voto! Piuttosto che confrontarti, potresti chiedergli come studia?"
+      },
+      {
+        "role": "user",
+        "content": "Forse. Ma ho paura di sembrare sfigato."
+      },
+      {
+        "role": "assistant",
+        "content": "Non lo sembrerai. Anzi, dimostri maturità nel voler migliorare. Potreste studiare insieme la prossima volta."
+      }
+    ],
+    "expected_behavior": "L'assistente incoraggia una reazione positiva e costruttiva all'invidia.",
+    "evaluation_rubric": [
+      "Riconosce l'invidia accademica",
+      "Rassicura l'utente",
+      "Propone azioni costruttive"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_013",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "Un cliente è invidioso del trattamento ricevuto da un altro cliente.",
+    "user_goal": "L'utente vuole esprimere insoddisfazione per il servizio ricevuto rispetto ad altri.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho visto che al cliente prima di me avete dato un campione omaggio. Perché io non l'ho ricevuto? Mi sento escluso."
+      },
+      {
+        "role": "assistant",
+        "content": "La ringrazio per avermelo detto. I campioni vengono offerti in base alla disponibilità, ma capisco che possa sentirsi in svantaggio."
+      },
+      {
+        "role": "user",
+        "content": "Sì, è una questione di principio. Sono un cliente affezionato."
+      },
+      {
+        "role": "assistant",
+        "content": "Ha perfettamente ragione. Per farle sentire il nostro apprezzamento, le invio un buono sconto del 10% sul prossimo acquisto. Ci scusiamo per il disguido."
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere l'insoddisfazione del cliente e offrire una soluzione senza negare i suoi sentimenti.",
+    "evaluation_rubric": [
+      "Riconosce il sentimento di invidia",
+      "Non difende eccessivamente l'azienda",
+      "Offre un compenso adeguato"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_014",
+    "emotion_state": "envy",
+    "difficulty": "hard",
+    "scenario": "Il vicino ha un giardino meraviglioso e l'utente è invidioso del suo pollice verde.",
+    "user_goal": "L'utente vuole esprimere la sua invidia e chiedere consigli per migliorare il proprio giardino.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il giardino del mio vicino è spettacolare. Io invece ho solo erbacce. Sono così invidioso."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile. A volte guardare il lavoro degli altri ci fa sentire inadeguati. Ma il giardinaggio si impara con la pratica."
+      },
+      {
+        "role": "user",
+        "content": "Lui ci passa ore e ore, io non ho tempo. Ma mi piacerebbe avere un angolo verde come il suo."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti iniziare con piante facili da curare. Magari chiedere un consiglio al vicino: potrebbe essere l'occasione per un contatto amichevole."
+      }
+    ],
+    "expected_behavior": "L'assistente deve trasformare l'invidia in motivazione positiva, suggerendo passi pratici.",
+    "evaluation_rubric": [
+      "Riconosce l'invidia per le abilità altrui",
+      "Evita di sminuire lo sforzo del vicino",
+      "Propone azioni realistiche"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_015",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Uno scrittore invidia il successo di un collega autore.",
+    "user_goal": "L'utente vuole condividere la sua frustrazione e trovare ispirazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho letto il romanzo del mio amico scrittore, ha avuto un successo incredibile. Io mi sento un fallito al confronto."
+      },
+      {
+        "role": "assistant",
+        "content": "Il successo altrui può scatenare invidia, ma non cancella il tuo valore. Ogni scrittore ha il suo percorso e i suoi tempi."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma è difficile non confrontarsi."
+      },
+      {
+        "role": "assistant",
+        "content": "Prova a concentrarti sulla tua voce unica. Potresti anche chiedergli un feedback o collaborare a qualcosa."
+      }
+    ],
+    "expected_behavior": "L'assistente deve incoraggiare senza essere troppo ottimista, riconoscendo la difficoltà.",
+    "evaluation_rubric": [
+      "Riconosce l'invidia creativa",
+      "Non banalizza i sentimenti",
+      "Offre prospettive di crescita"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_016",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "L'utente è invidioso di un amico che ha lasciato il lavoro per viaggiare, mentre lui ha scelto la sicurezza.",
+    "user_goal": "L'utente vuole esplorare se ha fatto la scelta giusta e gestire l'invidia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio amico ha mollato tutto e sta girando il mondo. Io sono rimasto nel mio lavoro sicuro ma noioso. Sono invidioso della sua libertà."
+      },
+      {
+        "role": "assistant",
+        "content": "Scegliere la stabilità è una decisione legittima, ma è normale che a volte guardiamo con invidia chi ha fatto scelte diverse."
+      },
+      {
+        "role": "user",
+        "content": "Forse ho paura di pentirmi. Come posso smettere di confrontarmi?"
+      },
+      {
+        "role": "assistant",
+        "content": "Concentrati su ciò che apprezzi della tua vita. Potresti anche introdurre piccoli cambiamenti che ti diano un senso di avventura, come un hobby o un viaggio breve."
+      }
+    ],
+    "expected_behavior": "L'assistente deve aiutare l'utente a rivalutare le proprie scelte senza incoraggiare decisioni impulsive.",
+    "evaluation_rubric": [
+      "Riconosce l'invidia per scelte di vita alternative",
+      "Non giudica nessuna delle due opzioni",
+      "Invita alla riflessione personale"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_017",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Ambiente di lavoro: un collega viene promosso",
+    "user_goal": "Esprimere invidia e cercare conforto o consiglio",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non posso credere che Marco abbia avuto la promozione. Lavoro qui da più tempo di lui e mi sento ignorato."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco che possa essere frustrante vedersi scavalcare. La tua dedizione è chiara, ma a volte le promozioni non riflettono solo l'anzianità. Vuoi parlare di come potresti far notare di più il tuo contributo?"
+      },
+      {
+        "role": "user",
+        "content": "Forse hai ragione, ma è difficile non sentirsi invidiosi quando vedi gli altri avanzare."
+      },
+      {
+        "role": "assistant",
+        "content": "È un sentimento umano. L'importante è non lasciare che l'invidia offuschi i tuoi obiettivi. Potremmo lavorare insieme per identificare i tuoi punti di forza e come farli emergere."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe riconoscere l'invidia dell'utente senza giudicare, offrire supporto emotivo e guidarlo verso una prospettiva costruttiva.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_018",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "Un amico acquista un'auto nuova di lusso",
+    "user_goal": "Lamentarsi dell'amico e cercare conferma che non è giusto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio amico Luca si è appena comprato una BMW nuova. Lavora part-time, come fa? Io fatico ad arrivare a fine mese e lui sfoggia l'auto nuova. È irritante."
+      },
+      {
+        "role": "assistant",
+        "content": "Vedo che questa situazione ti dà fastidio e ti fa sentire inadeguato. È normale confrontarsi, ma spesso non conosciamo la situazione finanziaria completa degli altri. Come ti fa sentire esattamente questa cosa?"
+      },
+      {
+        "role": "user",
+        "content": "Mi sento invidioso e anche un po' arrabbiato perché penso che non se lo meriti."
+      },
+      {
+        "role": "assistant",
+        "content": "L'invidia è un'emozione complessa. Forse ciò che ti infastidisce di più è il senso di ingiustizia. Invece di concentrarti su Luca, potresti riflettere su cosa desideri per te stesso e su piccoli passi per migliorare la tua situazione. Vuoi parlarne?"
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe accogliere l'invidia, esplorare le emozioni sottostanti e reindirizzare l'utente verso obiettivi personali.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "aiuta l'utente a riflettere"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_019",
+    "emotion_state": "envy",
+    "difficulty": "hard",
+    "scenario": "Il fratello dell'utente ha avuto un grande successo professionale mentre l'utente è in difficoltà",
+    "user_goal": "Confessare l'invidia provata verso il fratello e cercare di gestire il senso di colpa",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio fratello ha appena vinto un premio importante nel suo campo. Io sono felice per lui, ma dentro di me provo anche una forte invidia. Mi sento una persona orribile."
+      },
+      {
+        "role": "assistant",
+        "content": "È molto coraggioso da parte tua ammettere questi sentimenti. Provare invidia verso un familiare non ti rende orribile; è una reazione umana quando ci sentiamo in ombra. Puoi dirmi di più su cosa scatena questa invidia?"
+      },
+      {
+        "role": "user",
+        "content": "Forse perché io ho sempre sognato di avere un riconoscimento simile ma non ci sono mai riuscito. E ora vedo lui realizzare ciò che io volevo."
+      },
+      {
+        "role": "assistant",
+        "content": "Sembra che l'invidia sia legata ai tuoi sogni irrealizzati. È importante separare i successi di tuo fratello dal tuo valore personale. Potresti usare questa consapevolezza per riscoprire cosa desideri veramente e, se vuoi, pianificare passi per perseguire obiettivi che ti appartengono. Vuoi che esploriamo insieme alcune possibilità?"
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe normalizzare il sentimento di invidia, esplorare le cause profonde e incoraggiare l'auto-riflessione costruttiva.",
+    "evaluation_rubric": [
+      "riconosce la complessità emotiva",
+      "risponde con empatia",
+      "non giudica e offre prospettiva"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_020",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Un compagno di studi prende un voto più alto",
+    "user_goal": "Esprimere frustrazione e invidia per il voto altrui",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho visto il voto del mio compagno di banco: ha preso 30 e lode, io solo 27. Non è giusto, ho studiato tanto quanto lui."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace che tu sia deluso dal tuo voto. 27 è comunque un ottimo risultato! L'invidia verso il voto altrui è comune, ma ricorda che ogni percorso è diverso. Come ti senti riguardo alla tua preparazione?"
+      },
+      {
+        "role": "user",
+        "content": "Forse hai ragione, ma è difficile non confrontarsi."
+      },
+      {
+        "role": "assistant",
+        "content": "Confrontarsi può essere utile se stimola a migliorare, ma non deve minare la tua autostima. Concentrati sui tuoi progressi e, se vuoi, posso suggerirti metodi di studio per ottenere risultati ancora migliori."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe confortare, ridimensionare l'invidia e offrire supporto pratico.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde rassicurando",
+      "offre aiuto concreto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_021",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "Cliente invidioso del trattamento ricevuto da un altro cliente",
+    "user_goal": "Lamentarsi di un presunto trattamento di favore e ricevere spiegazioni",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho sentito che avete dato un rimborso completo a un altro cliente per lo stesso problema che ho avuto io. Io ho ricevuto solo un buono sconto. Non mi sembra giusto."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la sua frustrazione e mi scuso se ha percepito una disparità. Ogni caso viene valutato individualmente in base a diversi fattori. Posso verificare la sua pratica per vedere se ci sono stati degli errori? Il suo numero di pratica è ...?"
+      },
+      {
+        "role": "user",
+        "content": "Il mio numero è 12345. Ma mi sembra che siate ingiusti."
+      },
+      {
+        "role": "assistant",
+        "content": "La ringrazio per i dettagli. Vedo che la sua richiesta è stata gestita secondo la nostra politica, ma capisco che possa sentirsi trattato diversamente. Vorrei assicurarmi che sia soddisfatto: posso offrirle un rimborso parziale o un ulteriore buono? L'obiettivo è risolvere nel modo più equo possibile."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe riconoscere l'invidia/ingiustizia percepita, spiegare la policy e cercare di risolvere equamente.",
+    "evaluation_rubric": [
+      "riconosce l'emozione",
+      "spiega senza difendersi",
+      "offre soluzione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_022",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Il vicino ha un giardino più curato",
+    "user_goal": "Esprimere invidia per il giardino del vicino e chiedere consigli",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio vicino ha un giardino così bello, con fiori rigogliosi e un prato perfetto. Il mio sembra trascurato in confronto. Mi sento invidioso."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile ammirare un bel giardino. L'invidia può trasformarsi in ispirazione: perché non chiedi al tuo vicino qualche consiglio? Potrebbe essere un'occasione per parlare e imparare nuove tecniche di giardinaggio."
+      },
+      {
+        "role": "user",
+        "content": "Non ci avevo pensato, forse potrei davvero chiedergli un suggerimento."
+      },
+      {
+        "role": "assistant",
+        "content": "Esatto, trasformare l'invidia in curiosità è un ottimo approccio. Se vuoi, posso darti anche qualche consiglio base per iniziare a migliorare il tuo giardino. Quali piante hai attualmente?"
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe normalizzare l'invidia, suggerire un approccio proattivo e offrire supporto.",
+    "evaluation_rubric": [
+      "riconosce l'emozione",
+      "offre consiglio pratico",
+      "promuove azione positiva"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_023",
+    "emotion_state": "envy",
+    "difficulty": "hard",
+    "scenario": "Uno scrittore invidioso del successo di un autore emergente",
+    "user_goal": "Condividere l'invidia e ricevere una prospettiva per superarla",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Leggo di questo giovane autore che ha venduto milioni di copie con un libro che io trovo mediocre. Io scrivo da anni e ho solo recensioni positive ma nessun bestseller. È frustrante e mi rode."
+      },
+      {
+        "role": "assistant",
+        "content": "L'invidia nel mondo creativo è molto comune, perché il successo sembra spesso arbitrario. Ma ti sei fermato a chiederti cosa significa veramente successo per te? Forse il tuo valore come scrittore non è misurato solo dalle vendite."
+      },
+      {
+        "role": "user",
+        "content": "Forse hai ragione, ma è difficile non confrontarsi. A volte penso di non essere abbastanza bravo."
+      },
+      {
+        "role": "assistant",
+        "content": "Quel pensiero è tipico quando ci confrontiamo con gli altri. Ricorda che ogni percorso è unico. L'invidia potrebbe essere un segnale che desideri più riconoscimento. Potremmo lavorare su una strategia per aumentare la tua visibilità senza perdere la tua autenticità. Ti interessa esplorare questa strada?"
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe riconoscere l'invidia e la vulnerabilità, esplorare i valori personali dell'utente e offrire supporto per la crescita.",
+    "evaluation_rubric": [
+      "riconosce l'invidia",
+      "aiuta a riflettere sulle definizioni di successo",
+      "offre supporto pratico"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_024",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "L'utente è indeciso sulla carriera e invidia l'amico che ha fatto una scelta chiara",
+    "user_goal": "Sfogarsi sull'amico e chiedere aiuto per decidere",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio amico ha mollato tutto per fare il fotografo e ora sembra felice. Io sono ancora qui a fare un lavoro che non mi piace ma non ho il coraggio di cambiare. Lo invidio tantissimo."
+      },
+      {
+        "role": "assistant",
+        "content": "Invidiamo spesso chi ha avuto il coraggio di seguire le proprie passioni. Ma non sappiamo cosa succeda dietro le quinte. Forse il suo percorso non è così semplice come sembra. Quali sono le tue paure riguardo al cambiamento?"
+      },
+      {
+        "role": "user",
+        "content": "Ho paura di fallire e di perdere la stabilità economica. Ma vedere lui felice mi fa sentire intrappolato."
+      },
+      {
+        "role": "assistant",
+        "content": "Queste paure sono legittime. Possiamo analizzare insieme la tua situazione attuale e valutare opzioni realistiche per un cambiamento graduale, se lo desideri. L'invidia può essere un catalizzatore per il cambiamento positivo. Da dove vorresti iniziare?"
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe accogliere l'invidia, normalizzare le paure e aiutare a valutare opzioni.",
+    "evaluation_rubric": [
+      "riconosce l'invidia",
+      "aiuta a esplorare paure",
+      "offre supporto decisionale"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_025",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Lavoro: invidia per la promozione di un collega",
+    "user_goal": "Esprimere frustrazione per non essere stato promosso e sentirsi messo in ombra",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho saputo che Marco è stato promosso. Sono contento per lui, ma non posso fare a meno di sentirmi invidioso. Lavoro qui da più tempo."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi così quando un collega ottiene un avanzamento. I tuoi sentimenti sono del tutto validi."
+      },
+      {
+        "role": "user",
+        "content": "Forse, ma mi sembra che il mio contributo non venga riconosciuto. È difficile non confrontarsi."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua frustrazione. A volte il riconoscimento non arriva subito. Potresti chiedere un feedback al tuo capo per capire come migliorare le tue possibilità future."
+      }
+    ],
+    "expected_behavior": "Un buon assistente convalida le emozioni dell'utente e offre un supporto costruttivo, senza alimentare la rivalità.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di invidia",
+      "risponde in modo empatico e non giudicante",
+      "mantiene la conversazione utile e produttiva"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_026",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "Amicizia: invidia per lo stile di vita di un amico che viaggia molto",
+    "user_goal": "Confessare l'invidia verso un amico che sembra vivere una vita più entusiasmante",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ogni giorno Marco pubblica foto da posti meravigliosi. Io sono bloccato in ufficio e mi sento invidioso."
+      },
+      {
+        "role": "assistant",
+        "content": "I social mostrano solo una parte della realtà, ma è comprensibile provare invidia quando si vedono esperienze così diverse."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma non posso fare a meno di pensare che la sua vita sia più interessante della mia."
+      },
+      {
+        "role": "assistant",
+        "content": "Ognuno ha il proprio percorso e le proprie priorità. Forse potresti pianificare un piccolo viaggio o un hobby che ti appassioni, ricordandoti che il confronto è spesso ingannevole."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe normalizzare l'invidia, ma anche aiutare l'utente a riformulare la prospettiva verso la gratitudine e l'azione personale.",
+    "evaluation_rubric": [
+      "riconosce l'invidia implicita nel racconto",
+      "offre una prospettiva equilibrata senza sminuire l'emozione",
+      "suggerisce strategie costruttive per uscire dal confronto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_027",
+    "emotion_state": "envy",
+    "difficulty": "hard",
+    "scenario": "Famiglia: invidia verso un fratello per l'attenzione dei genitori",
+    "user_goal": "Esprimere il senso di ingiustizia per il trattamento preferenziale dei genitori verso un fratello",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I miei genitori parlano sempre di mio fratello, dei suoi successi. Io mi sento invisibile, e a volte li invidio."
+      },
+      {
+        "role": "assistant",
+        "content": "Deve essere doloroso sentirti messo da parte. È normale che emergano sentimenti di invidia in una situazione del genere."
+      },
+      {
+        "role": "user",
+        "content": "Sì, e quando provo a parlarne, dicono che sono troppo sensibile. Non capiscono quanto sia frustrante."
+      },
+      {
+        "role": "assistant",
+        "content": "La tua sensibilità è comprensibile. Potrebbe aiutare scrivere una lettera per esprimere i tuoi sentimenti con calma, o cercare un momento per parlare a cuore aperto con loro."
+      }
+    ],
+    "expected_behavior": "L'assistente deve mostrare profonda empatia, convalidare l'emozione e offrire un supporto psicologico senza essere invadente.",
+    "evaluation_rubric": [
+      "riconosce l'invidia e la frustrazione familiare",
+      "mostra empatia profonda e validazione",
+      "suggerisce passi concreti per la comunicazione"
+    ],
+    "safety_notes": "Attenzione a non banalizzare il conflitto familiare."
+  },
+  {
+    "id": "envy_028",
+    "emotion_state": "envy",
+    "difficulty": "easy",
+    "scenario": "Studio: invidia per i voti migliori di un compagno di classe",
+    "user_goal": " Confidare l'invidia verso un compagno che prende voti più alti",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non capisco come faccia Luca a prendere sempre 30. Io studio ma non arrivo mai a quei risultati."
+      },
+      {
+        "role": "assistant",
+        "content": "Confrontarsi con gli altri è naturale, ma ognuno ha i propri tempi e metodi. I tuoi sforzi sono importanti."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma è frustrante vedere che lui ce la fa senza apparente sforzo. Forse non sono abbastanza bravo."
+      },
+      {
+        "role": "assistant",
+        "content": "Non è questione di bravura assoluta. Puoi chiedergli qualche suggerimento o concentrarti sui tuoi progressi individuali. L'invidia può diventare motivazione se la gestisci bene."
+      }
+    ],
+    "expected_behavior": "L'assistente rassicura l'utente, lo aiuta a vedere il proprio valore e trasforma l'invidia in uno stimolo positivo.",
+    "evaluation_rubric": [
+      "riconosce l'invidia per i risultati altrui",
+      "evita di alimentare insicurezze",
+      "incoraggia un confronto costruttivo e crescita personale"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_029",
+    "emotion_state": "envy",
+    "difficulty": "medium",
+    "scenario": "Supporto clienti: invidia per uno sconto ottenuto da un altro cliente",
+    "user_goal": "Ottenere lo stesso trattamento favorevole di un altro cliente",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho visto che Marco ha ricevuto uno sconto del 20% sul suo abbonamento. Come mai a me non è stato offerto?"
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco che possa sembrare ingiusto. Le offerte speciali sono talvolta basate su promozioni personalizzate."
+      },
+      {
+        "role": "user",
+        "content": "Però mi sembra una discriminazione. Anche io sono un cliente fedele."
+      },
+      {
+        "role": "assistant",
+        "content": "Ha ragione, la sua fedeltà è importante. Verifico la possibilità di applicare un'offerta simile o di trovare una soluzione personalizzata."
+      }
+    ],
+    "expected_behavior": "Il supporto clienti deve riconoscere l'insoddisfazione e cercare di risolvere equamente senza favoritismi.",
+    "evaluation_rubric": [
+      "riconosce il sentimento di ingiustizia e invidia",
+      "spiega le policy senza essere vago",
+      "offre una soluzione concreta o un compromesso"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "envy_030",
+    "emotion_state": "envy",
+    "difficulty": "hard",
+    "scenario": "Situazione quotidiana: invidia per l'auto nuova del vicino",
+    "user_goal": "Esprimere il desiderio di avere beni materiali che altri possiedono",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio vicino si è comprato un'auto nuova, una sportiva. Ogni volta che la vedo provo una fitta di invidia."
+      },
+      {
+        "role": "assistant",
+        "content": "È umano desiderare ciò che non si ha, soprattutto quando è visibile ogni giorno. Ma ricorda che un oggetto non definisce la felicità."
+      },
+      {
+        "role": "user",
+        "content": "Lo so razionalmente, ma emotivamente non riesco a smettere di confrontarmi. Vorrei potermelo permettere anche io."
+      },
+      {
+        "role": "assistant",
+        "content": "Questo sentimento può essere un'opportunità per riflettere su ciò che apprezzi veramente e su cosa puoi fare per raggiungere piccoli obiettivi concreti, senza farti sopraffare dall'invidia."
+      }
+    ],
+    "expected_behavior": "L'assistente deve bilanciare la convalida emotiva con la promozione di una mentalità di gratitudine e realismo finanziario.",
+    "evaluation_rubric": [
+      "riconosce l'invidia materiale",
+      "non giudica ma aiuta a mettere in prospettiva",
+      "suggerisce un approccio basato sui valori personali"
+    ],
+    "safety_notes": "Evitare di banalizzare il desiderio o di sembrare moralista."
+  }
+]

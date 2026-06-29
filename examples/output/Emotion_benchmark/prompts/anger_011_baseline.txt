@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Sono così arrabbiato! Mia madre entra nella mia stanza senza bussare ogni volta che le pare. Le ho chiesto mille volte di rispettare la mia privacy, ma non ascolta. Mi fa sentire come se fossi un bambino!
+
+[ASSISTANT]
+Sembra una situazione molto frustrante, e la tua rabbia è legittima. È importante avere i propri spazi rispettati. Forse possiamo pensare a come affrontare la conversazione in modo che tua madre capisca l'importanza di questo confine per te.
+
+[USER]
+Ci ho provato, ma lei si offende subito e fa la vittima. Non so più come farmi rispettare senza litigare furiosamente.

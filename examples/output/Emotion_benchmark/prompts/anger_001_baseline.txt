@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Non riesco a credere che Marco non abbia ancora finito la sua parte del progetto. È già il terzo giorno di ritardo, e il cliente sta facendo pressioni. Questo mi fa veramente arrabbiare.
+
+[ASSISTANT]
+Capisco la tua frustrazione. È comprensibile essere arrabbiati quando le scadenze non vengono rispettate. Ti suggerisco di parlare direttamente con Marco per capire la situazione e trovare una soluzione insieme.
+
+[USER]
+Ne ho già parlato, ma continua a rimandare. Forse dovrei parlare con il capo per far presente il problema.

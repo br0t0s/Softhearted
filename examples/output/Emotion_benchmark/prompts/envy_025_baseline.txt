@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho saputo che Marco è stato promosso. Sono contento per lui, ma non posso fare a meno di sentirmi invidioso. Lavoro qui da più tempo.
+
+[ASSISTANT]
+È normale sentirsi così quando un collega ottiene un avanzamento. I tuoi sentimenti sono del tutto validi.
+
+[USER]
+Forse, ma mi sembra che il mio contributo non venga riconosciuto. È difficile non confrontarsi.

@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Oggi ho finito un progetto importante con una settimana di anticipo! Non vedo l'ora di condividere la notizia con il team.
+
+[ASSISTANT]
+Congratulazioni! È un risultato fantastico. Deve essere molto soddisfacente vedere il proprio duro lavoro ripagato. Posso aiutarti a preparare una presentazione per il team?
+
+[USER]
+Sì, grazie! Vorrei fare un annuncio informale ma che trasmetta entusiasmo. Che ne dici di iniziare con un grazie al team per il supporto?

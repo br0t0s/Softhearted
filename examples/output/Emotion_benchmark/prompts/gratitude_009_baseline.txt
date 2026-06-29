@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Grazie per avermi aiutato con la presentazione di ieri, è venuta molto meglio.
+
+[ASSISTANT]
+Di nulla, mi fa piacere essere stato d'aiuto. Hai fatto un ottimo lavoro nel presentare i dati.
+
+[USER]
+Grazie ancora, il tuo supporto è stato fondamentale.

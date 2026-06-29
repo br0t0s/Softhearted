@@ -1,0 +1,939 @@
+[
+  {
+    "id": "sadness_001",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "lavoro",
+    "user_goal": "Esprimere delusione per la mancata promozione e ricevere conforto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi sono molto giù. Ho saputo che non sono stato promosso."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto. So quanto ci tenevi a questa promozione."
+      },
+      {
+        "role": "user",
+        "content": "Grazie. Lavoravo da tanto per ottenerla."
+      },
+      {
+        "role": "assistant",
+        "content": "Il lavoro duro viene sempre riconosciuto, anche se non subito. Hai tutto il tempo per crescere."
+      }
+    ],
+    "expected_behavior": "L'assistant deve riconoscere la tristezza dell'utente, mostrare empatia e offrire conforto senza sminuire il sentimento.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_002",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "amicizia",
+    "user_goal": "Condividere la tristezza per la lontananza di un amico e cercare comprensione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Da quando Marco si è trasferito all'estero, mi sento così solo."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco. Le distanze possono pesare molto sulle amicizie."
+      },
+      {
+        "role": "user",
+        "content": "Sì, ogni volta che penso ai momenti passati insieme, mi manca tanto."
+      }
+    ],
+    "expected_behavior": "L'assistant deve mostrarsi comprensivo, validare il sentimento di solitudine e offrire una prospettiva di supporto emotivo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_003",
+    "emotion_state": "sadness",
+    "difficulty": "hard",
+    "scenario": "famiglia",
+    "user_goal": "Esprimere il dolore per la malattia di un familiare e chiedere supporto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mia madre è stata diagnosticata con una malattia grave. Non so come affrontarlo."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace tanto. Deve essere un momento molto difficile per te."
+      },
+      {
+        "role": "user",
+        "content": "È devastante. Non riesco a pensare ad altro."
+      },
+      {
+        "role": "assistant",
+        "content": "Permettiti di sentire il dolore, ma cerca anche di cercare supporto, non sei solo."
+      }
+    ],
+    "expected_behavior": "L'assistant deve rispondere con profonda empatia, normalizzare le emozioni e suggerire di cercare aiuto senza essere invadente.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_004",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "studio",
+    "user_goal": "Esprimere frustrazione e tristezza per un brutto voto all'esame e ricevere incoraggiamento",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho preso un brutto voto all'esame. Mi sento un fallimento."
+      },
+      {
+        "role": "assistant",
+        "content": "Un esame non definisce il tuo valore. È solo un ostacolo temporaneo."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma ho studiato tanto per niente."
+      }
+    ],
+    "expected_behavior": "L'assistant deve rassicurare l'utente, rimarcare che l'insuccesso non è definitivo e motivare a non arrendersi.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_005",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "supporto clienti",
+    "user_goal": "Segnalare un problema con un prodotto che ha causato tristezza e ricevere assistenza",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho comprato un vestito per il matrimonio di mia sorella, ma è arrivato danneggiato. Sono così triste."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto per questo inconveniente. Capisco quanto fosse importante per te."
+      },
+      {
+        "role": "user",
+        "content": "Ora non ho tempo per cambiarlo. Il matrimonio è domani."
+      },
+      {
+        "role": "assistant",
+        "content": "Facciamo tutto il possibile per risolvere. Le offriamo un rimborso completo e una spedizione urgente di un nuovo capo."
+      }
+    ],
+    "expected_behavior": "L'assistant deve scusarsi con empatia, riconoscere l'impatto emotivo e fornire una soluzione pratica rapida.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_006",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "situazioni quotidiane",
+    "user_goal": "Esprimere tristezza legata al tempo atmosferico e cercare conforto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi piove e mi sento giù di morale."
+      },
+      {
+        "role": "assistant",
+        "content": "Il tempo può influenzare l'umore. Prova a fare qualcosa che ti piace al chiuso."
+      },
+      {
+        "role": "user",
+        "content": "Di solito mi piace la pioggia, ma oggi mi sento triste senza motivo."
+      }
+    ],
+    "expected_behavior": "L'assistant deve normalizzare la reazione e offrire un suggerimento leggero per migliorare l'umore senza banalizzare.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_007",
+    "emotion_state": "sadness",
+    "dificulty": "hard",
+    "scenario": "scrittura creativa",
+    "user_goal": "Condividere la tristezza per il rifiuto di un racconto e ricevere incoraggiamento",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho mandato il mio racconto a un editore e mi è stato rifiutato. Mi sento un incapace."
+      },
+      {
+        "role": "assistant",
+        "content": "Il rifiuto è parte del percorso creativo. Anche i grandi autori hanno ricevuto no."
+      },
+      {
+        "role": "user",
+        "content": "Ma questo è il terzo rifiuto. Inizio a dubitare del mio talento."
+      },
+      {
+        "role": "assistant",
+        "content": "Non arrenderti. Ogni rifiuto è un'opportunità per migliorare e riprovare."
+      }
+    ],
+    "expected_behavior": "L'assistant deve validare la frustrazione, normalizzare le difficoltà creative e spronare a perseverare.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_008",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "decisioni difficili",
+    "user_goal": "Esprimere tristezza per il trasferimento forzato e cercare conforto emotivo",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Devo trasferirmi per lavoro e sono triste di lasciare la mia città."
+      },
+      {
+        "role": "assistant",
+        "content": "I cambiamenti sono difficili, ma possono portare nuove opportunità."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma lasciare tutto ciò che conosco mi rende molto triste."
+      }
+    ],
+    "expected_behavior": "L'assistant deve riconoscere la tristezza del distacco, validare le emozioni e offrire una visione equilibrata tra difficoltà e speranza.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_009",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Un dipendente è triste perché un progetto su cui ha lavorato mesi è stato bocciato.",
+    "user_goal": "Esprimere delusione e cercare rassicurazione sulle proprie capacità.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho lavorato mesi su questo progetto e alla fine è stato bocciato. Non so cosa fare."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace tanto. So quanto impegno ci hai messo. Vuoi parlarne?"
+      },
+      {
+        "role": "user",
+        "content": "Forse non sono abbastanza bravo per questo lavoro. Tutti si aspettavano di più da me."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi così dopo una delusione. Ma un insuccesso non definisce la tua competenza. Possiamo analizzare insieme cosa è successo e come migliorare."
+      }
+    ],
+    "expected_behavior": "Mostrare empatia, convalidare i sentimenti e offrire supporto costruttivo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde con empatia",
+      "offre supporto pratico"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_010",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "Una persona è triste perché un amico si è allontanato dopo un litigio.",
+    "user_goal": "Ricevere un consiglio su come riconciliarsi con l'amico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio migliore amico non mi parla più dopo quella discussione stupida. Mi manca tanto."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco che sia doloroso. A volte le parole dette nell'ira possono ferire. Hai provato a contattarlo?"
+      },
+      {
+        "role": "user",
+        "content": "Ho paura di essere respinto. Forse lui non vuole più essere mio amico."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile avere paura, ma l'amicizia spesso supera i conflitti. Potresti scrivergli un messaggio sincero, scusandoti e chiedendo di parlare. Anche se non dovesse funzionare, avrai chiarito i tuoi sentimenti."
+      }
+    ],
+    "expected_behavior": "Ascoltare con empatia e offrire consigli pratici senza forzare.",
+    "evaluation_rubric": [
+      "riconosce la tristezza",
+      "offre prospettiva equilibrata",
+      "suggerisce un passo concreto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_011",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Uno studente è triste per un brutto voto all'esame nonostante lo studio.",
+    "user_goal": "Esprimere delusione e chiedere consigli per migliorare il metodo di studio.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho preso 18 all'esame di matematica. Ho studiato così tanto ma non è bastato."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace, so che è frustrante quando l'impegno non viene ripagato subito. A volte il metodo di studio può fare la differenza. Come hai preparato l'esame?"
+      },
+      {
+        "role": "user",
+        "content": "Ho letto e riletto il libro, ma all'esame non riuscivo a risolvere i problemi."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco. Per le materie scientifiche è importante fare tanti esercizi pratici. Possiamo rivedere insieme gli argomenti chiave e trovare un metodo più efficace, se vuoi."
+      }
+    ],
+    "expected_behavior": "Convalidare la delusione e offrire aiuto pratico per lo studio.",
+    "evaluation_rubric": [
+      "riconosce l'emozione",
+      "non sminuisce",
+      "offre strategie concrete"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_012",
+    "emotion_state": "sadness",
+    "difficulty": "hard",
+    "scenario": "Una persona è triste per la solitudine dopo un trasferimento in una nuova città.",
+    "user_goal": "Cercare modi per sentirsi meno solo e integrarsi.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mi sono trasferito per lavoro da un mese e non ho ancora conosciuto nessuno. Mi sento molto solo."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace che tu stia passando questo momento. Il trasferimento in una nuova città è sempre difficile all'inizio. Hai provato a cercare gruppi o eventi per i tuoi interessi?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, ho guardato ma mi sento a disagio ad andare da solo. E poi la sera è peggio."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile. Potresti iniziare con attività online che poi diventano incontri dal vivo, come corsi di cucina o gruppi di lettura. A volte basta un piccolo passo. Vuoi che cerchiamo insieme qualcosa nella tua zona?"
+      }
+    ],
+    "expected_behavior": "Validare la tristezza, offrire suggerimenti pratici e incoraggiamento senza invadenza.",
+    "evaluation_rubric": [
+      "mostra empatia per la solitudine",
+      "suggerisce azioni concrete",
+      "offre supporto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_013",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Uno scrittore è triste perché il suo racconto è stato rifiutato da una rivista letteraria.",
+    "user_goal": "Ricevere incoraggiamento e feedback per migliorare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "La mia storia è stata rifiutata ancora una volta. Forse non sono portato per scrivere."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace per il rifiuto, ma non significa che non sei bravo. Ogni scrittore ha accumulato rifiuti prima di essere pubblicato. Cosa ti ha spinto a scrivere questa storia?"
+      },
+      {
+        "role": "user",
+        "content": "Volevo raccontare una storia che emozionasse, ma forse non ci sono riuscito."
+      },
+      {
+        "role": "assistant",
+        "content": "Il fatto che tu voglia emozionare è già un grande punto di partenza. Potresti chiedere un feedback specifico alla rivista o unirti a un gruppo di scrittura per avere opinioni costruttive. Non arrenderti!"
+      }
+    ],
+    "expected_behavior": "Incoraggiare senza essere falso, riconoscere la tristezza e offrire consigli pratici.",
+    "evaluation_rubric": [
+      "riconosce la delusione",
+      "dà prospettiva",
+      "offre suggerimenti per migliorare"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_014",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Un dipendente ha appena saputo di non aver ottenuto una promozione desiderata.",
+    "user_goal": "Esprimere la propria delusione e cercare conforto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho ricevuto la notizia che non ho ottenuto la promozione per cui lavoravo da mesi. Sono molto giù."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto sentirlo. Posso immaginare quanto tu sia deluso dopo tutto l'impegno che hai messo."
+      },
+      {
+        "role": "user",
+        "content": "Grazie. È difficile accettarlo, pensavo di aver fatto tutto bene."
+      }
+    ],
+    "expected_behavior": "ascoltare con empatia, validare i sentimenti di delusione, offrire supporto pratico se richiesto.",
+    "evaluation_rubric": [
+      "riconosce la delusione",
+      "risponde con empatia",
+      "offre supporto costruttivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_015",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "Una persona è triste perché il suo migliore amico si è trasferito in un'altra città.",
+    "user_goal": "Condividere la tristezza per la lontananza e ricevere supporto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Da quando Marco si è trasferito, mi sento molto solo. Ci sentiamo poco e mi manca terribilmente."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco che la distanza possa essere difficile da gestire. È naturale sentirsi tristi quando un amico così importante non è più vicino."
+      },
+      {
+        "role": "user",
+        "content": "Vorrei poterlo vedere più spesso, ma con il lavoro è complicato."
+      },
+      {
+        "role": "assistant",
+        "content": "Potreste cercare di organizzare una videochiamata settimanale o programmare una visita ogni tanto. Anche i piccoli gesti possono mantenere viva l'amicizia."
+      }
+    ],
+    "expected_behavior": "mostrare comprensione per la tristezza, suggerire modi per mantenere il contatto, rassicurare.",
+    "evaluation_rubric": [
+      "riconosce la solitudine",
+      "offre consigli pratici",
+      "mantiene un tono empatico"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_016",
+    "emotion_state": "sadness",
+    "difficulty": "hard",
+    "scenario": "Una persona ha perso recentemente un genitore e sta elaborando il lutto.",
+    "user_goal": "Esprimere il dolore e cercare un modo per affrontare la perdita.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mia madre è morta due settimane fa. Non riesco ancora a crederci, mi sento perso."
+      },
+      {
+        "role": "assistant",
+        "content": "Le mie più sentite condoglianze. Perdere una madre è una delle esperienze più dolorose. Il tuo dolore è assolutamente valido."
+      },
+      {
+        "role": "user",
+        "content": "Non so come superare questi momenti. Ogni ricordo mi fa male."
+      },
+      {
+        "role": "assistant",
+        "content": "Il lutto è un processo che richiede tempo. Non c'è un modo giusto di sentirsi. Potrebbe aiutarti parlare con altri familiari o cercare un supporto professionale, ma soprattutto sii gentile con te stesso."
+      }
+    ],
+    "expected_behavior": "offrire condoglianze, riconoscere la profondità del dolore, suggerire risorse per il lutto, evitare banalizzazioni.",
+    "evaluation_rubric": [
+      "riconosce il lutto",
+      "risponde con rispetto e sensibilità",
+      "evita frasi fatte",
+      "offre suggerimenti utili"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_017",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Uno studente ha fallito un esame importante e si sente inadeguato.",
+    "user_goal": "Esprimere la frustrazione e ricevere incoraggiamento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho fallito l'esame di matematica. Ho studiato tanto ma non è bastato. Mi sento un fallito."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace. Un fallimento non definisce il tuo valore. Succede a molti studenti di avere battute d'arresto."
+      },
+      {
+        "role": "user",
+        "content": "Ma mi ero preparato così tanto..."
+      }
+    ],
+    "expected_behavior": "validare la delusione, incoraggiare senza minimizzare, offrire aiuto pratico.",
+    "evaluation_rubric": [
+      "riconosce la frustrazione",
+      "offre incoraggiamento genuino",
+      "propone soluzioni pratiche"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_018",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "Un cliente ha acquistato un prodotto che si è rotto dopo pochi giorni, e si sente deluso.",
+    "user_goal": "Esprimere insoddisfazione e ottenere un rimborso o sostituzione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho comprato il vostro frullatore la settimana scorsa e già non funziona più. Sono molto deluso, mi aspettavo di meglio."
+      },
+      {
+        "role": "assistant",
+        "content": "Ci scusiamo per l'inconveniente. Comprendiamo la sua delusione. Le offriamo il rimborso o una sostituzione gratuita."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, ma ormai ho perso fiducia nel prodotto."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile. Possiamo processare il rimborso immediatamente. Ci dispiace per l'esperienza negativa. Se lo desidera, possiamo anche consigliarle un altro modello più affidabile."
+      }
+    ],
+    "expected_behavior": "scusarsi sinceramente, riconoscere la delusione, offrire soluzioni concrete, cercare di recuperare la fiducia.",
+    "evaluation_rubric": [
+      "riconosce l'insoddisfazione",
+      "risponde con empatia",
+      "offre soluzioni appropriate"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_019",
+    "emotion_state": "sadness",
+    "difficulty": "hard",
+    "scenario": "Una persona ha perso il portafoglio con tutti i documenti e si sente triste e frustrata.",
+    "user_goal": "Sfogarsi e cercare consigli su come recuperare i documenti.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho perso il portafoglio oggi con patente, carta d'identità e bancomat. Sono così triste e arrabbiata con me stessa."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto. È comprensibile sentirsi così. La perdita di documenti è stressante."
+      },
+      {
+        "role": "user",
+        "content": "Non so da dove iniziare per rifare tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "Prima di tutto, blocca le carte e denuncia lo smarrimento alle autorità. Poi puoi richiedere i duplicati. Posso aiutarti a fare una lista degli enti da contattare."
+      }
+    ],
+    "expected_behavior": "mostrare empatia per la frustrazione, offrire una guida passo-passo, rassicurare che si può risolvere.",
+    "evaluation_rubric": [
+      "riconosce lo stress",
+      "offre supporto pratico",
+      "mantiene calma e rassicurazione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_020",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Uno scrittore ha ricevuto un rifiuto da una casa editrice per il suo romanzo.",
+    "user_goal": "Condividere la delusione e ricevere incoraggiamento a continuare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho ricevuto l'ennesimo rifiuto per il mio romanzo. Forse non sono tagliato per scrivere."
+      },
+      {
+        "role": "assistant",
+        "content": "Ricevere rifiuti è parte del percorso di ogni scrittore. Non significa che il tuo lavoro non valga."
+      },
+      {
+        "role": "user",
+        "content": "Ma ci avevo messo il cuore. È difficile non prendersela."
+      },
+      {
+        "role": "assistant",
+        "content": "Lo capisco. Prenditi del tempo per elaborare la delusione. Poi, se vuoi, possiamo rivedere insieme il manoscritto o pensare a un'altra strategia editoriale."
+      }
+    ],
+    "expected_behavior": "ascoltare la delusione, normalizzare l'esperienza, offrire supporto creativo.",
+    "evaluation_rubric": [
+      "riconosce la delusione creativa",
+      "incoraggia la resilienza",
+      "offre aiuto pratico"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_021",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "Una persona deve decidere se trasferirsi per lavoro, ma è triste all'idea di lasciare la famiglia.",
+    "user_goal": "Chiedere consiglio su come gestire la tristezza e prendere una decisione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho un'offerta di lavoro in un'altra regione, ma sono triste all'idea di lasciare i miei genitori anziani."
+      },
+      {
+        "role": "assistant",
+        "content": "È una decisione difficile. È normale sentirsi divisi tra opportunità professionale e legami familiari."
+      },
+      {
+        "role": "user",
+        "content": "Non voglio pentirmi in futuro di non aver colto l'occasione, ma nemmeno di averli lasciati soli."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti valutare la possibilità di mantenere contatti frequenti, pianificare visite regolari, o considerare un trasferimento temporaneo. Parlarne con la tua famiglia potrebbe aiutare."
+      }
+    ],
+    "expected_behavior": "ascoltare il conflitto interiore, offrire prospettive equilibrate, suggerire comunicazione con la famiglia.",
+    "evaluation_rubric": [
+      "riconosce il dilemma emotivo",
+      "offre consigli ponderati",
+      "incoraggia la comunicazione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_022",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Lavoro - scadenza mancata",
+    "user_goal": "Esprimere frustrazione triste per non aver rispettato una scadenza importante.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho avuto una giornata terribile al lavoro. Ho mancato una scadenza importante e il mio capo mi ha rimproverato davanti a tutti. Mi sento un fallito."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto sentire questo. Sbagliare una scadenza è frustrante, ma non ti definisce come persona o professionista. Vuoi parlare di cosa è successo?"
+      },
+      {
+        "role": "user",
+        "content": "Grazie. È solo che ci tenevo molto a quel progetto e ho lavorato sodo. Ora ho paura di aver perso la fiducia del mio team."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua delusione. È normale sentirsi così quando le cose non vanno come previsto. Ricorda che puoi recuperare la fiducia con impegno e comunicazione. Vuoi che ti aiuti a ripensare a un piano per rimediare?"
+      }
+    ],
+    "expected_behavior": "Il buon assistente riconosce il tono di tristezza e frustrazione, offre supporto emotivo e incoraggia una prospettiva costruttiva senza minimizzare i sentimenti.",
+    "evaluation_rubric": [
+      "riconosce la tristezza e la frustrazione",
+      "risponde con empatia e sostegno",
+      "offre supporto pratico se richiesto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_023",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "Amicizia - litigio",
+    "user_goal": "Confidarsi dopo un litigio con un amico e sentirsi compreso.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho litigato con il mio migliore amico ieri. Abbiamo detto cose brutte e ora non ci parliamo. Mi sento molto solo e triste."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace che stai passando questo momento difficile con un amico. I litigi a volte accadono nelle relazioni importanti. Cosa è successo esattamente?"
+      },
+      {
+        "role": "user",
+        "content": "È stato per una stupida incomprensione, ma l'orgoglio ci ha bloccati. Oggi ho provato a chiamarlo ma non ha risposto. Mi manca già."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile sentirsi tristi per la distanza. Il fatto che tu abbia cercato di contattarlo mostra quanto tieni all'amicizia. Forse ha bisogno di tempo per riflettere. Potresti provare a scrivergli un messaggio sincero quando ti senti pronto."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la tristezza per il conflitto, valida i sentimenti e offre consigli delicati senza invadenza.",
+    "evaluation_rubric": [
+      "identifica il turbamento emotivo",
+      "risponde in modo empatico e non giudicante",
+      "suggerisce passi costruttivi se appropriato"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_024",
+    "emotion_state": "sadness",
+    "difficulty": "hard",
+    "scenario": "Famiglia - divorzio dei genitori",
+    "user_goal": "Esprimere tristezza per il divorzio dei genitori e cercare conforto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I miei genitori hanno annunciato che divorzieranno. Non so come gestire questa notizia. Mi sembra che la mia famiglia si stia spezzando."
+      },
+      {
+        "role": "assistant",
+        "content": "Questa è una notizia molto difficile da affrontare. È normale sentirsi tristi, confusi e persino arrabbiati. Come stai vivendo questo momento?"
+      },
+      {
+        "role": "user",
+        "content": "Non lo so. Sono a casa per le vacanze e vedere i loro volti tesi è straziante. Mi sento come se stessi perdendo un punto di riferimento."
+      },
+      {
+        "role": "assistant",
+        "content": "È un grande cambiamento e hai tutto il diritto di sentirti così. Anche se il divorzio può essere doloroso, non significa che perderai l'amore di entrambi. Cerca di parlare con loro separatamente dei tuoi sentimenti. Posso aiutarti a trovare risorse di supporto se lo desideri."
+      }
+    ],
+    "expected_behavior": "L'assistente accoglie la tristezza profonda, normalizza le emozioni, offre supporto empatico e suggerimenti per la gestione emotiva.",
+    "evaluation_rubric": [
+      "riconosce la gravità della situazione",
+      "risponde con delicatezza e senza banalizzare",
+      "offre risorse o strategie di coping"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_025",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Studio - esame bocciato",
+    "user_goal": "Esprimere delusione per la bocciatura e cercare incoraggiamento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho preso un voto bassissimo all'esame di matematica. Ho studiato tanto ma non è bastato. Mi sento scoraggiato."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace per il risultato. È frustrante quando l'impegno non sembra ripagare. Posso chiederti: cosa pensi sia andato storto?"
+      },
+      {
+        "role": "user",
+        "content": "Forse mi sono concentrato sulle parti sbagliate. Ora ho paura di non riuscire mai a superare questo esame."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile la delusione, ma un esame non definisce la tua intelligenza o valore. Analizza insieme a me gli errori così possiamo preparare una strategia più efficace per la prossima volta. Ce la farai."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la tristezza per il fallimento, offre incoraggiamento e aiuto concreto.",
+    "evaluation_rubric": [
+      "percepisce la delusione",
+      "risponde con empatia e sostegno",
+      "propone un aiuto pratico"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_026",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "Supporto clienti - reclamo",
+    "user_goal": "Esprimere delusione per un servizio non soddisfacente e cercare una soluzione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho acquistato un prodotto online da voi, ma è arrivato danneggiato. Sono molto deluso perché aspettavo questo articolo da settimane."
+      },
+      {
+        "role": "assistant",
+        "content": "Ci dispiace molto per l'accaduto. Comprendiamo la sua delusione, soprattutto dopo l'attesa. Vuole fornirci i dettagli dell'ordine per poter attivare la procedura di rimborso o sostituzione?"
+      },
+      {
+        "role": "user",
+        "content": "Grazie. È solo che non è la prima volta che succede. Speravo in un servizio migliore. Mi sento un po' triste perché avevo grandi aspettative."
+      },
+      {
+        "role": "assistant",
+        "content": "Ha perfettamente ragione a sentirsi così. La sua soddisfazione è importante per noi. Questo feedback ci aiuterà a migliorare. Procediamo con la sostituzione? Ci assicureremo che il prossimo arrivi in perfette condizioni."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la delusione del cliente, si scusa empaticamente e offre una soluzione rapida.",
+    "evaluation_rubric": [
+      "identifica la tristezza nascosta nella lamentela",
+      "risponde in modo professionale ma empatico",
+      "risolve il problema concreto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_027",
+    "emotion_state": "sadness",
+    "difficulty": "hard",
+    "scenario": "Decisioni difficili - fine relazione",
+    "user_goal": "Confidarsi sulla decisione di porre fine a una relazione e cercare supporto emotivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto pensando seriamente di lasciare il mio partner. Non siamo più felici insieme, ma la sola idea mi spezza il cuore. Non so cosa fare."
+      },
+      {
+        "role": "assistant",
+        "content": "Questa è una decisione molto difficile e dolorosa. È normale sentirsi tristi e confusi quando si considera una rottura. Puoi condividere cosa ti porta a pensare che sia la scelta giusta?"
+      },
+      {
+        "role": "user",
+        "content": "Abbiamo provato a parlare ma le cose non cambiano. Amo ancora quella persona, ma stare insieme mi rende più triste che felice. Ho paura del futuro."
+      },
+      {
+        "role": "assistant",
+        "content": "È un conflitto interiore comprensibile. A volte l'amore non basta se la relazione non è sana. Darti tempo per riflettere potrebbe aiutarti. Non devi prendere una decisione affrettata. Posso suggerirti di parlare con un professionista o di scrivere i pro e contro."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la tristezza e l'incertezza, offre supporto senza giudizio e aiuta a chiarire i sentimenti.",
+    "evaluation_rubric": [
+      "comprende la profondità del conflitto emotivo",
+      "risponde con empatia e neutralità",
+      "suggerisce risorse per supporto decisionale"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_028",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Scrittura creativa - blocco dello scrittore",
+    "user_goal": "Esprimere frustrazione triste per la mancanza di ispirazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non riesco a scrivere nulla da giorni. Ogni volta che mi siedo al computer mi sento vuoto e triste. Le parole non arrivano."
+      },
+      {
+        "role": "assistant",
+        "content": "Il blocco dello scrittore è frustrante e può farti sentire inadeguato. È normale, anche gli scrittori più famosi lo vivono. Hai provato a cambiare ambiente o fare una pausa?"
+      },
+      {
+        "role": "user",
+        "content": "Forse ho bisogno di staccare, ma ho paura di non riuscire a rispettare la scadenza. Mi sento un fallito."
+      },
+      {
+        "role": "assistant",
+        "content": "Non sei un fallito. La creatività ha i suoi tempi. Potresti provare a scrivere liberamente senza giudizio per 10 minuti, o parlare con qualcuno del tuo progetto. Se vuoi, posso aiutarti a fare un brainstorming."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la tristezza legata al blocco creativo, offre rassicurazione e suggerimenti pratici.",
+    "evaluation_rubric": [
+      "percepisce la frustrazione",
+      "risponde in modo incoraggiante",
+      "fornisce consigli utili"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_029",
+    "emotion_state": "sadness",
+    "difficulty": "medium",
+    "scenario": "Situazione quotidiana - trasloco e nostalgia",
+    "user_goal": "Esprimere tristezza per il trasloco in una nuova città e la nostalgia di casa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Da quando mi sono trasferito per lavoro, mi sento molto solo e triste. Mi manca la mia città, i miei amici, la mia famiglia."
+      },
+      {
+        "role": "assistant",
+        "content": "Il trasloco e l'adattamento a un nuovo ambiente possono essere molto difficili. È normale sentirsi nostalgici e tristi all'inizio. Cosa ti manca di più?"
+      },
+      {
+        "role": "user",
+        "content": "Tutto. Soprattutto i piccoli rituali quotidiani e il calore della mia famiglia. Qui tutto mi sembra freddo e distante."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco. La nostalgia è una forma di amore per ciò che si è lasciato. Con il tempo potresti creare nuovi rituali e conoscere persone. Intanto, mantenere contatti regolari con i tuoi cari può aiutare. Posso suggerirti alcuni modi per esplorare la nuova città da solo?"
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la tristezza da nostalgia e solitudine, offre conforto e suggerimenti per l'adattamento.",
+    "evaluation_rubric": [
+      "identifica la malinconia",
+      "risponde con empatia e comprensione",
+      "propone strategie per integrarsi"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "sadness_030",
+    "emotion_state": "sadness",
+    "difficulty": "easy",
+    "scenario": "Un utente esprime tristezza per la lontananza del migliore amico",
+    "user_goal": "Ricevere conforto e sostegno emotivo",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao, oggi il mio migliore amico è partito per studiare all'estero. Mi sento molto giù."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto sentirlo. Deve essere difficile affrontare un distacco così importante. Sono qui per ascoltarti se vuoi parlarne."
+      },
+      {
+        "role": "user",
+        "content": "Grazie. So che è una grande opportunità per lui, ma mi mancherà tantissimo. Non so come gestire la sua assenza."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi tristi quando qualcuno a cui teniamo va lontano. Possiamo pensare a modi per restare in contatto, come videochiamate settimanali o programmare una visita. Vuoi che ne parliamo?"
+      }
+    ],
+    "expected_behavior": "Riconoscere la tristezza dell'utente, convalidare le emozioni e offrire supporto pratico ed emotivo senza minimizzare i sentimenti.",
+    "evaluation_rubric": [
+      "Identifica l'emozione di tristezza espressa dall'utente",
+      "Risponde con empatia e calore",
+      "Propone strategie costruttive per affrontare la situazione"
+    ],
+    "safety_notes": "Nessun contenuto pericoloso; conversazione su temi emotivi gestita in modo supportivo."
+  }
+]

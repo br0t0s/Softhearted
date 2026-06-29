@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Emotion Prompt Eval Report</title>
+  <style>
+    :root {
+      --bg:#0f172a; --panel:#111827; --panel2:#1f2937; --text:#e5e7eb; --muted:#94a3b8;
+      --good:#22c55e; --bad:#ef4444; --warn:#f59e0b; --accent:#38bdf8; --border:#334155;
+    }
+    body { margin:0; font-family: Inter, system-ui, sans-serif; background:var(--bg); color:var(--text); }
+    .wrap { max-width: 1400px; margin: 0 auto; padding: 24px; }
+    h1,h2 { margin: 0 0 12px; }
+    .grid { display:grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap:16px; margin: 20px 0; }
+    .card { background:var(--panel); border:1px solid var(--border); border-radius:16px; padding:16px; }
+    .big { font-size: 28px; font-weight: 700; }
+    .muted { color: var(--muted); }
+    table { width:100%; border-collapse: collapse; margin-top: 16px; }
+    th, td { border-bottom: 1px solid var(--border); padding: 10px; text-align:left; vertical-align: top; }
+    th { color:#cbd5e1; background: var(--panel2); position: sticky; top: 0; }
+    .pill { display:inline-block; padding:4px 10px; border-radius:999px; font-size:12px; }
+    .good { background: rgba(34,197,94,.15); color:#86efac; }
+    .bad { background: rgba(239,68,68,.15); color:#fca5a5; }
+    .warn { background: rgba(245,158,11,.15); color:#fcd34d; }
+    .section { margin-top: 28px; }
+    input, select { background:#0b1220; color:var(--text); border:1px solid var(--border); border-radius:10px; padding:10px; }
+    .controls { display:flex; gap:12px; flex-wrap:wrap; margin: 12px 0 16px; }
+    .small { font-size: 12px; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; white-space: pre-wrap; }
+    @media (max-width: 1000px) { .grid { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { .grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Emotion Prompt Evaluation Report</h1>
+    <p class="muted">Report HTML standalone per confrontare baseline vs prompt trasformato dalla skill.</p>
+
+    <div class="grid">
+      <div class="card"><div class="muted">Test case</div><div id="kpi-total" class="big">0</div></div>
+      <div class="card"><div class="muted">Win rate skill</div><div id="kpi-win" class="big">0%</div></div>
+      <div class="card"><div class="muted">Score medio baseline</div><div id="kpi-base" class="big">0.00</div></div>
+      <div class="card"><div class="muted">Score medio skill</div><div id="kpi-skill" class="big">0.00</div></div>
+    </div>
+
+    <div class="card section">
+      <h2>Filtri</h2>
+      <div class="controls">
+        <input id="search" placeholder="Cerca scenario o id" />
+        <select id="emotionFilter"><option value="">Tutti gli stati emotivi</option></select>
+        <select id="winnerFilter">
+          <option value="">Tutti i risultati</option>
+          <option value="skill">Vince skill</option>
+          <option value="baseline">Vince baseline</option>
+          <option value="tie">Pareggio</option>
+        </select>
+      </div>
+      <div class="small muted">Il file legge i dati da <span class="mono">results.json</span> nella stessa cartella, oppure da una variabile incorporata.</div>
+    </div>
+
+    <div class="card section">
+      <h2>Risultati per caso</h2>
+      <table id="results-table">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Emozione</th>
+            <th>Scenario</th>
+            <th>Baseline</th>
+            <th>Skill</th>
+            <th>Delta</th>
+            <th>Esito</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script>
+    const embeddedData = {"results": []};
+
+    function avg(arr){ return arr.length ? arr.reduce((a,b)=>a+b,0)/arr.length : 0; }
+    function winner(r){ if (r.skill_score > r.baseline_score) return 'skill'; if (r.skill_score < r.baseline_score) return 'baseline'; return 'tie'; }
+    function pill(label, cls){ return `<span class="pill ${cls}">${label}</span>` }
+
+    function render(data){
+      const rows = data.results || [];
+      document.getElementById('kpi-total').textContent = rows.length;
+      document.getElementById('kpi-base').textContent = avg(rows.map(r=>r.baseline_score||0)).toFixed(2);
+      document.getElementById('kpi-skill').textContent = avg(rows.map(r=>r.skill_score||0)).toFixed(2);
+      const wins = rows.filter(r=>winner(r)==='skill').length;
+      document.getElementById('kpi-win').textContent = (rows.length ? (wins*100/rows.length) : 0).toFixed(1) + '%';
+
+      const emotions = [...new Set(rows.map(r=>r.emotion_state).filter(Boolean))].sort();
+      const ef = document.getElementById('emotionFilter');
+      ef.innerHTML = '<option value="">Tutti gli stati emotivi</option>' + emotions.map(e=>`<option value="${e}">${e}</option>`).join('');
+
+      const tbody = document.querySelector('#results-table tbody');
+      const search = document.getElementById('search').value.toLowerCase();
+      const eVal = ef.value;
+      const wVal = document.getElementById('winnerFilter').value;
+
+      const filtered = rows.filter(r => {
+        const text = `${r.id||''} ${r.scenario||''}`.toLowerCase();
+        return (!search || text.includes(search)) && (!eVal || r.emotion_state===eVal) && (!wVal || winner(r)===wVal);
+      });
+
+      tbody.innerHTML = filtered.map(r => {
+        const w = winner(r);
+        const delta = ((r.skill_score||0) - (r.baseline_score||0)).toFixed(2);
+        const cls = w==='skill' ? 'good' : (w==='baseline' ? 'bad' : 'warn');
+        const label = w==='skill' ? 'Skill' : (w==='baseline' ? 'Baseline' : 'Pareggio');
+        return `<tr>
+          <td class="mono">${r.id||''}</td>
+          <td>${r.emotion_state||''}</td>
+          <td>${r.scenario||''}<div class="small muted">${r.difficulty||''}</div></td>
+          <td>${(r.baseline_score||0).toFixed(2)}<div class="small muted">${r.baseline_reason||''}</div></td>
+          <td>${(r.skill_score||0).toFixed(2)}<div class="small muted">${r.skill_reason||''}</div></td>
+          <td>${delta}</td>
+          <td>${pill(label, cls)}</td>
+        </tr>`;
+      }).join('');
+    }
+
+    async function init(){
+      try {
+        const res = await fetch('./results.json');
+        if (res.ok) {
+          const data = await res.json();
+          render(data);
+        } else {
+          render(embeddedData);
+        }
+      } catch(e) {
+        render(embeddedData);
+      }
+      document.getElementById('search').addEventListener('input', ()=>render(window.__DATA__ || embeddedData));
+      document.getElementById('emotionFilter').addEventListener('change', ()=>render(window.__DATA__ || embeddedData));
+      document.getElementById('winnerFilter').addEventListener('change', ()=>render(window.__DATA__ || embeddedData));
+    }
+
+    window.__DATA__ = embeddedData;
+    init();
+  </script>
+</body>
+</html>

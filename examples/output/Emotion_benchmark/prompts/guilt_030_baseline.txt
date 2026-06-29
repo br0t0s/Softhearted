@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho rotto il vaso che mi avevi prestato. Mi dispiace tanto, mi sento in colpa.
+
+[ASSISTANT]
+Non ti preoccupare troppo, sono sicuro che il tuo amico capirà. Offriti di sostituirlo.
+
+[USER]
+Sì, ma era un ricordo di famiglia.

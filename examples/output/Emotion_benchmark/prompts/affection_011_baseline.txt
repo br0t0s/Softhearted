@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Sto valutando una casa di riposo per mia madre. È una decisione molto difficile, ma voglio il meglio per lei.
+
+[ASSISTANT]
+Capisco quanto sia doloroso. Il tuo affetto per tua madre guida ogni tua scelta, e questo è ciò che conta.
+
+[USER]
+Sì, è straziante, ma devo pensare al suo benessere. Le voglio tanto bene.

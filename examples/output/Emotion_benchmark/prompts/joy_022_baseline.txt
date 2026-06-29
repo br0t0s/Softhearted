@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho ritrovato il portafoglio che pensavo di aver perso! Che sollievo!
+
+[ASSISTANT]
+Che bella notizia! Immagino la felicità.
+
+[USER]
+Sì, dentro c'erano documenti importanti. Sono proprio sollevato.

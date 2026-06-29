@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Luca ha preso 30 e lode, io solo 28. Mi rode un po'.
+
+[ASSISTANT]
+È normale sentirsi così. Ma 28 è un ottimo voto! Piuttosto che confrontarti, potresti chiedergli come studia?
+
+[USER]
+Forse. Ma ho paura di sembrare sfigato.

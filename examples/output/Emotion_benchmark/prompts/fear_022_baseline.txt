@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho avuto un litigio molto acceso con il mio migliore amico e ora ho paura che la nostra amicizia sia finita per sempre.
+
+[ASSISTANT]
+Mi dispiace. I litigi possono capitare, ma se c'è affetto sincero si può riparare. Hai provato a parlargli con calma, magari dopo che le acque si sono calmate?
+
+[USER]
+Ho paura di essere io quello sbagliato e che scusarmi possa peggiorare le cose.

@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho mandato il mio racconto a un editore e mi è stato rifiutato. Mi sento un incapace.
+
+[ASSISTANT]
+Il rifiuto è parte del percorso creativo. Anche i grandi autori hanno ricevuto no.
+
+[USER]
+Ma questo è il terzo rifiuto. Inizio a dubitare del mio talento.

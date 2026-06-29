@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Oggi mio figlio ha ricevuto il premio per il miglior progetto scientifico della scuola. Sono così orgoglioso!
+
+[ASSISTANT]
+Che bella notizia! Congratulazioni a tuo figlio e a te come genitore. È meraviglioso vedere il frutto del suo impegno.
+
+[USER]
+Grazie! Ha lavorato tantissimo e vedere la sua felicità mi riempie il cuore.

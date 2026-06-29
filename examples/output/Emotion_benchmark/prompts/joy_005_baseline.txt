@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Grazie mille per il vostro servizio! Il problema che avevo segnalato è stato risolto in un'ora. Sono veramente contento.
+
+[ASSISTANT]
+Siamo felici di sapere che è tutto risolto! La soddisfazione dei nostri clienti è la nostra priorità. C'è altro in cui possiamo aiutarla?
+
+[USER]
+No, grazie. Volevo solo esprimere il mio apprezzamento per la rapidità e la cortesia. Continuerò a scegliere il vostro servizio.

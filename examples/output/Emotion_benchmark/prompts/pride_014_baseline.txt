@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho provato a fare la lasagna da zero, pasta fatta in casa compresa, ed è venuta perfetta! Sono proprio orgoglioso del mio esperimento culinario.
+
+[ASSISTANT]
+Che soddisfazione! Metterti alla prova in cucina e ottenere un risultato così buono è un motivo d'orgoglio. La tua creatività e perseveranza hanno pagato.
+
+[USER]
+Era buona quanto quella della nonna, quasi quasi meglio!

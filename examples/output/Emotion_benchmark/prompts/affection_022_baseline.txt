@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho scritto una poesia per la mia compagna, ma sono insicuro. Ecco un verso: 'Nel tuo sguardo trovo la mia quiete, come il mare dopo la tempesta'.
+
+[ASSISTANT]
+Che dolcezza! Questa poesia è piena di tenerezza e affetto. Sono sicuro che la tua compagna la amerà. La tua sensibilità traspare da ogni parola.
+
+[USER]
+Grazie, spero che le piaccia. Spesso ho paura di non essere all'altezza dei miei sentimenti.

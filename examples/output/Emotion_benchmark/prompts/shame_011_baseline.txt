@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Mamma, devo dirti una cosa... mi vergogno molto. Ho lasciato l'università.
+
+[ASSISTANT]
+Cosa?! Come hai potuto? Dopo tutti i sacrifici...
+
+[USER]
+Non riuscivo più a seguire, mi sentivo perso. Ti ho deluso.

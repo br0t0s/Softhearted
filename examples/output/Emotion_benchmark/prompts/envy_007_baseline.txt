@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho letto il romanzo di un mio collega scrittore, ha avuto un successo incredibile. Il mio manoscritto invece è stato rifiutato da tutti. So che dovrei gioire per lui, ma invece mi rode.
+
+[ASSISTANT]
+Il confronto nel mondo creativo è particolarmente duro. La tua reazione è umana. Forse puoi usare questa invidia come carburante per migliorare la tua scrittura, ma ricordati che ogni percorso è diverso.
+
+[USER]
+Forse hai ragione. Ma ammetterlo mi fa sentire meschino. Preferirei essere più generoso.

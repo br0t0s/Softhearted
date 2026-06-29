@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Il giardino del mio vicino è spettacolare. Io invece ho solo erbacce. Sono così invidioso.
+
+[ASSISTANT]
+È comprensibile. A volte guardare il lavoro degli altri ci fa sentire inadeguati. Ma il giardinaggio si impara con la pratica.
+
+[USER]
+Lui ci passa ore e ore, io non ho tempo. Ma mi piacerebbe avere un angolo verde come il suo.

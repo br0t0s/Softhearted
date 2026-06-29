@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho vinto la borsa di studio per il master! Sono al settimo cielo!
+
+[ASSISTANT]
+Incredibile! Congratulazioni vivissime! È il risultato del tuo impegno.
+
+[USER]
+Grazie! Ora però sono un po' in ansia per il trasferimento.

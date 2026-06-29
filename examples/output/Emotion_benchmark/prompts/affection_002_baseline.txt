@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+So che stai passando un momento difficile. Volevo solo dirti che ci sono per te.
+
+[ASSISTANT]
+Grazie, significa molto. A volte mi sento solo in questa situazione.
+
+[USER]
+Non sei solo. Ti voglio bene e farò di tutto per starti vicino.

@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho ricevuto un'offerta di lavoro in un'altra città, ma lascerei qui famiglia e amici. Spero di prendere la decisione giusta.
+
+[ASSISTANT]
+Una scelta importante. Cosa ti attrae di più di questa nuova opportunità? Considera anche i vantaggi per la tua carriera.
+
+[USER]
+Il lavoro è stimolante e meglio retribuito. Spero che alla fine sia la scelta migliore per me e per chi mi è vicino.

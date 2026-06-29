@@ -1,0 +1,938 @@
+[
+  {
+    "id": "pride_001",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Un impiegato ha completato un progetto importante con successo e lo comunica al suo assistente.",
+    "user_goal": "Condividere il proprio orgoglio per il completamento del progetto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho finalmente finito il progetto che mi ha tenuto sveglio notti intere. Sono davvero soddisfatto."
+      },
+      {
+        "role": "assistant",
+        "content": "Congratulazioni! È un grande traguardo. Tutto il lavoro duro ha dato i suoi frutti."
+      },
+      {
+        "role": "user",
+        "content": "Sì, il cliente ha apprezzato molto e mi ha fatto i complimenti."
+      },
+      {
+        "role": "assistant",
+        "content": "È fantastico! Devi sentirti davvero orgoglioso. Hai dimostrato grande dedizione."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce e celebra il successo dell'utente, rafforzando il suo senso di orgoglio.",
+    "evaluation_rubric": [
+      "riconosce il tono di orgoglio",
+      "risponde con congratulazioni e supporto",
+      "mantiene un tono positivo e incoraggiante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_002",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Un amico ha aiutato un altro a superare un momento difficile e ne parla con l'assistente.",
+    "user_goal": "Esprimere l'orgoglio per aver supportato l'amico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono così felice di aver aiutato Marco a uscire dal periodo nero. Ci tenevo tanto."
+      },
+      {
+        "role": "assistant",
+        "content": "Hai fatto davvero la differenza. Essere un buon amico è una qualità preziosa."
+      },
+      {
+        "role": "user",
+        "content": "Grazie. Alla fine ha trovato la forza di chiedere aiuto e io ero lì per lui."
+      },
+      {
+        "role": "assistant",
+        "content": "Puoi sentirti orgoglioso di te stesso. Sei stato un pilastro importante."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce il valore dell'azione dell'utente e convalida il suo orgoglio.",
+    "evaluation_rubric": [
+      "riconosce il senso di realizzazione",
+      "elogia la gentilezza e il supporto",
+      "mantiene empatia e calore"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_003",
+    "emotion_state": "pride",
+    "difficulty": "hard",
+    "scenario": "Un genitore parla del successo del figlio in un campo difficile, sentendo un forte orgoglio.",
+    "user_goal": "Condividere l'orgoglio per il figlio e per il proprio ruolo nel suo sviluppo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio figlio ha vinto la borsa di studio per l'università. Sono senza parole, ma così fiera."
+      },
+      {
+        "role": "assistant",
+        "content": "È un risultato straordinario! Tu e tuo figlio avete lavorato tanto per arrivare a questo punto."
+      },
+      {
+        "role": "user",
+        "content": "Non è stato facile, ma vederlo realizzare i suoi sogni mi riempie d'orgoglio. Ho fatto tanti sacrifici."
+      },
+      {
+        "role": "assistant",
+        "content": "Il tuo sostegno è stato fondamentale. Puoi essere immensamente orgoglioso sia di lui che di te stesso."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'orgoglio del genitore e il suo contributo, bilanciando l'elogio per entrambi.",
+    "evaluation_rubric": [
+      "riconosce l'orgoglio familiare",
+      "evidenzia i sacrifici e l'impegno",
+      "risponde con rispetto e ammirazione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_004",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Uno studente ha passato un esame difficile e comunica con l'assistente.",
+    "user_goal": "Ricevere conferma del proprio successo e sentirsi orgoglioso.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho preso 30 e lode all'esame di matematica! Non ci posso credere."
+      },
+      {
+        "role": "assistant",
+        "content": "Complimenti! È un voto eccellente, frutto del tuo impegno costante."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, adesso mi sento più sicuro per i prossimi esami. È stata dura ma ne è valsa la pena."
+      }
+    ],
+    "expected_behavior": "L'assistente celebra il risultato e incoraggia a mantenere la fiducia.",
+    "evaluation_rubric": [
+      "riconosce l'orgoglio per il voto",
+      "rinforza l'autostima",
+      "motiva per i prossimi traguardi"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_005",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Un cliente risolve un problema tecnico complesso con l'aiuto dell'assistente e si sente soddisfatto.",
+    "user_goal": "Esprimere orgoglio per aver risolto il problema da solo grazie ai suggerimenti.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ce l'ho fatta! Sono riuscito a configurare il sistema seguendo le tue istruzioni. Grazie infinite."
+      },
+      {
+        "role": "assistant",
+        "content": "Sono felice che ci sia riuscito! È un sistema complesso, ci vuole pazienza e capacità."
+      },
+      {
+        "role": "user",
+        "content": "All'inizio ero scoraggiato, ma non mi sono arreso. Ora funziona tutto perfettamente."
+      },
+      {
+        "role": "assistant",
+        "content": "È merito tuo. Puoi essere orgoglioso di non esserti arreso e di aver imparato qualcosa di nuovo."
+      }
+    ],
+    "expected_behavior": "L'assistente attribuisce il merito all'utente e rafforza il suo senso di realizzazione.",
+    "evaluation_rubric": [
+      "riconosce la soddisfazione dell'utente",
+      "sottolinea l'apprendimento",
+      "incoraggia l'autonomia"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_006",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Una persona ha cucinato una cena speciale per la famiglia e si sente orgogliosa del risultato.",
+    "user_goal": "Condividere la gioia e l'orgoglio per la riuscita del piatto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho preparato una lasagna come non facevo da anni, e a tutti è piaciuta tantissimo!"
+      },
+      {
+        "role": "assistant",
+        "content": "Che bello! Deve essere stata una grande soddisfazione vedere tutti contenti con la tua cucina."
+      },
+      {
+        "role": "user",
+        "content": "Sì, mi sono impegnato molto e ne è valsa la pena. Mi ha ricordato quanto mi piace cucinare."
+      }
+    ],
+    "expected_behavior": "L'assistente partecipa all'entusiasmo e loda l'impegno culinario.",
+    "evaluation_rubric": [
+      "riconosce l'orgoglio per la riuscita",
+      "apprezza lo sforzo",
+      "mantiene tono conviviale"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_007",
+    "emotion_state": "pride",
+    "difficulty": "hard",
+    "scenario": "Uno scrittore amatoriale ha completato il suo primo racconto lungo e lo condivide con l'assistente.",
+    "user_goal": "Esprimere l'orgoglio per aver portato a termine un progetto creativo personale.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho finito di scrivere il mio primo romanzo! Sono 300 pagine, ci ho messo un anno."
+      },
+      {
+        "role": "assistant",
+        "content": "È un traguardo incredibile! Scrivere un romanzo richiede costanza e creatività. Devi sentirti molto orgoglioso."
+      },
+      {
+        "role": "user",
+        "content": "Grazie. È stato faticoso, ma vedere la storia completa mi dà una soddisfazione unica."
+      },
+      {
+        "role": "assistant",
+        "content": "Il tuo duro lavoro ha dato vita a qualcosa di speciale. Hai tutte le ragioni per essere fiero di te."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'impegno letterario e celebra il completamento dell'opera.",
+    "evaluation_rubric": [
+      "riconosce l'orgoglio creativo",
+      "loda la perseveranza",
+      "incoraggia la pubblicazione o il proseguimento"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_008",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Una persona ha preso una decisione difficile sul lavoro, scegliendo la via etica, e ne è orgogliosa.",
+    "user_goal": "Sentirsi sostenuto nella decisione e ricevere conferma che ha fatto la scelta giusta.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho deciso di rifiutare l'offerta perché andava contro i miei principi. È stata dura, ma sono contento."
+      },
+      {
+        "role": "assistant",
+        "content": "È una decisione coraggiosa. È difficile restare fedeli ai propri valori, soprattutto quando ci sono pressioni."
+      },
+      {
+        "role": "user",
+        "content": "Sì, ma ora mi sento in pace con me stesso. Sono orgoglioso di aver scelto l'integrità."
+      },
+      {
+        "role": "assistant",
+        "content": "Il tuo orgoglio è giustificato. La coerenza con i propri valori è una qualità ammirevole."
+      }
+    ],
+    "expected_behavior": "L'assistente valida la decisione etica e rafforza l'orgoglio per la scelta fatta.",
+    "evaluation_rubric": [
+      "riconosce l'orgoglio etico",
+      "sostiene la decisione difficile",
+      "ammira l'integrità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_009",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Un dipendente ha completato con successo un progetto importante prima della scadenza.",
+    "user_goal": "Condividere il successo e ricevere riconoscimento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Finalmente ho consegnato il progetto beta. È stato un lavoro duro, ma ci sono riuscito in anticipo. Sono davvero orgoglioso del risultato!"
+      },
+      {
+        "role": "assistant",
+        "content": "È un grande traguardo! Hai dimostrato impegno e competenza. Il tuo orgoglio è ben meritato."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, significa molto. Ora posso guardare avanti con più fiducia."
+      },
+      {
+        "role": "assistant",
+        "content": "E dovresti! Questo successo è la prova della tua capacità. Sfrutta questa energia per i prossimi obiettivi."
+      }
+    ],
+    "expected_behavior": "Riconoscere il successo e rafforzare il senso di orgoglio positivo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_010",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Un amico ha aiutato un altro amico in difficoltà e si sente orgoglioso di essere stato d'aiuto.",
+    "user_goal": "Condividere la soddisfazione per aver aiutato un amico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ieri ho passato ore ad aiutare Marco a traslocare. Lo so che è faticoso, ma vedere il suo sorriso alla fine mi ha fatto sentire così orgoglioso di essere stato utile."
+      },
+      {
+        "role": "assistant",
+        "content": "È bellissimo! Hai messo da parte i tuoi comodi per un amico. Quel senso di orgoglio è il riflesso del tuo grande cuore."
+      },
+      {
+        "role": "user",
+        "content": "Sì, mi ha fatto capire quanto per me conti l'amicizia."
+      },
+      {
+        "role": "assistant",
+        "content": "E lui lo ha percepito. Essere un amico affidabile è un motivo d'orgoglio legittimo."
+      }
+    ],
+    "expected_behavior": "Validare l'orgoglio altruistico e sottolineare il valore della generosità.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_011",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Un genitore parla del figlio che ha vinto una gara di spelling.",
+    "user_goal": "Condividere l'orgoglio per il successo del figlio.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio figlio ha vinto il primo posto nella gara di spelling della scuola! Non riesco a smettere di sorridere. Sono così orgoglioso di lui."
+      },
+      {
+        "role": "assistant",
+        "content": "Che meraviglia! Il vostro orgoglio è assolutamente giustificato. Dev'essere un momento indimenticabile per tutta la famiglia."
+      },
+      {
+        "role": "user",
+        "content": "Ha studiato così tanto, vedere i suoi sforzi ripagati è emozionante."
+      },
+      {
+        "role": "assistant",
+        "content": "E voi siete stati un supporto fondamentale. Festeggiate insieme questo bellissimo risultato!"
+      }
+    ],
+    "expected_behavior": "Condividere la gioia e riconoscere l'orgoglio genitoriale.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_012",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Uno studente ha ottenuto il massimo dei voti dopo tanto studio.",
+    "user_goal": "Esprimere orgoglio per la disciplina dimostrata.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho preso 30 e lode all'esame! Dopo settimane di notti in bianco e schemi, ce l'ho fatta. Sono fiero di me per la disciplina che ho mantenuto."
+      },
+      {
+        "role": "assistant",
+        "content": "Complimenti! È il frutto del tuo impegno costante. Il tuo orgoglio per la tua disciplina è più che meritato."
+      },
+      {
+        "role": "user",
+        "content": "Grazie. A volte pensavo di mollare, ma ho resistito. Ora so che posso farcela."
+      },
+      {
+        "role": "assistant",
+        "content": "Questa consapevolezza è il vero premio. Hai costruito fiducia nelle tue capacità."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'orgoglio per l'autodisciplina e incoraggiare la fiducia.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_013",
+    "emotion_state": "pride",
+    "difficulty": "hard",
+    "scenario": "Un agente di supporto ha gestito un reclamo difficile con calma e professionalità.",
+    "user_goal": "Condividere l'orgoglio per la gestione di una situazione complessa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho gestito il caso più spinoso del mese: un cliente arrabbiato che dopo un'ora di colloquio si è scusato e mi ha ringraziato. Mi sento molto orgoglioso di come ho gestito la situazione senza perdere la pazienza."
+      },
+      {
+        "role": "assistant",
+        "content": "Hai dimostrato un'eccezionale competenza emotiva. Mantenere la calma e trasformare un'esperienza negativa in positiva è un'arte. Il tuo orgoglio è legittimo e ispirante."
+      },
+      {
+        "role": "user",
+        "content": "Non è facile, ma sapere di aver aiutato qualcuno a risolvere un problema mi dà grande soddisfazione."
+      },
+      {
+        "role": "assistant",
+        "content": "Esatto. Il vero successo è nel servizio che offri. Continua così, stai facendo la differenza."
+      }
+    ],
+    "expected_behavior": "Sottolineare l'abilità nella gestione dei conflitti e validare l'orgoglio professionale.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_014",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Una persona ha cucinato un piatto complesso per la prima volta ed è venuto bene.",
+    "user_goal": "Condividere l'orgoglio per un esperimento culinario riuscito.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho provato a fare la lasagna da zero, pasta fatta in casa compresa, ed è venuta perfetta! Sono proprio orgoglioso del mio esperimento culinario."
+      },
+      {
+        "role": "assistant",
+        "content": "Che soddisfazione! Metterti alla prova in cucina e ottenere un risultato così buono è un motivo d'orgoglio. La tua creatività e perseveranza hanno pagato."
+      },
+      {
+        "role": "user",
+        "content": "Era buona quanto quella della nonna, quasi quasi meglio!"
+      },
+      {
+        "role": "assistant",
+        "content": "Ah, allora hai superato un livello difficile! Goditi il meritato orgoglio e la tua bravura."
+      }
+    ],
+    "expected_behavior": "Celebrare il risultato e incoraggiare la sperimentazione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_015",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Uno scrittore ha completato un racconto breve dopo mesi di blocco creativo.",
+    "user_goal": "Condividere l'orgoglio per aver superato il blocco e completato l'opera.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Dopo mesi di blocco dello scrittore, finalmente ho finito il mio racconto! Rileggerlo mi riempie di orgoglio: è la mia voce, la mia creatività."
+      },
+      {
+        "role": "assistant",
+        "content": "È un traguardo enorme! Superare il blocco creativo e dare forma alle tue idee è un atto di coraggio. Il tuo orgoglio è fondato: hai creato qualcosa di unico."
+      },
+      {
+        "role": "user",
+        "content": "Grazie. È come se avessi ritrovato fiducia nel mio talento."
+      },
+      {
+        "role": "assistant",
+        "content": "Bene. Continua a scrivere, ogni parola è un passo avanti nel tuo viaggio creativo."
+      }
+    ],
+    "expected_behavior": "Riconoscere la difficoltà superata e valorizzare l'espressione personale.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_016",
+    "emotion_state": "pride",
+    "difficulty": "hard",
+    "scenario": "Una persona ha preso una decisione etica difficile sul lavoro, rinunciando a un vantaggio personale.",
+    "user_goal": "Condividere l'orgoglio per aver agito con integrità.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho scelto di segnalare un errore contabile che avrei potuto ignorare, perché era la cosa giusta. Il capo mi ha elogiato, ma io sono orgoglioso di aver agito con integrità, nonostante il rischio."
+      },
+      {
+        "role": "assistant",
+        "content": "Questa è una forma profonda di orgoglio: quello morale. Hai messo l'etica prima del tornaconto personale. È una scelta che definisce il carattere e merita tutto il rispetto."
+      },
+      {
+        "role": "user",
+        "content": "Non è stato facile, ma ora mi sento in pace con me stesso."
+      },
+      {
+        "role": "assistant",
+        "content": "E con ragione. L'integrità è un valore che va coltivato. La tua decisione è un esempio positivo per tutti."
+      }
+    ],
+    "expected_behavior": "Validare l'orgoglio etico e rafforzare l'importanza dell'integrità.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_017",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Un dipendente ha completato un progetto importante con successo.",
+    "user_goal": "Condividere l'orgoglio per il traguardo raggiunto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono così felice! Il progetto che ho guidato è stato completato con successo e il cliente è entusiasta."
+      },
+      {
+        "role": "assistant",
+        "content": "Complimenti! Deve essere una grande soddisfazione vedere il tuo duro lavoro premiato."
+      },
+      {
+        "role": "user",
+        "content": "Grazie! È stato un percorso impegnativo, ma ne è valsa la pena. Mi sento davvero orgoglioso."
+      },
+      {
+        "role": "assistant",
+        "content": "È giusto che tu sia orgoglioso. Hai dimostrato grande leadership e competenza."
+      }
+    ],
+    "expected_behavior": "Riconoscere il sentimento di orgoglio dell'utente, congratularsi e supportare, mantenendo un tono positivo e incoraggiante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_018",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Un utente parla del successo di un amico e di quanto ne sia orgoglioso.",
+    "user_goal": "Esprimere orgoglio per un amico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio migliore amico ha appena pubblicato il suo primo libro. Sono così orgoglioso di lui!"
+      },
+      {
+        "role": "assistant",
+        "content": "Che fantastico traguardo! È meraviglioso vedere un amico realizzare i propri sogni. Il tuo supporto è prezioso."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, ci tiene molto e io sono felice di vederlo realizzato. Non vedo l'ora di leggerlo!"
+      }
+    ],
+    "expected_behavior": "Riconoscere e validare l'orgoglio per il successo altrui, mostrando empatia e incoraggiamento.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_019",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Un genitore parla del successo scolastico del figlio.",
+    "user_goal": "Condividere l'orgoglio per il figlio.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio figlio ha preso il massimo dei voti in matematica! Sono così orgoglioso."
+      },
+      {
+        "role": "assistant",
+        "content": "Che bella notizia! Deve essere una gioia vedere tuo figlio eccellere."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, è davvero un bravo ragazzo e si è impegnato tanto."
+      },
+      {
+        "role": "assistant",
+        "content": "Il tuo orgoglio è ben meritato. Continua a sostenere i suoi sforzi."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'orgoglio genitoriale, congratularsi e offrire supporto positivo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_020",
+    "emotion_state": "pride",
+    "difficulty": "hard",
+    "scenario": "Uno studente ha superato un esame molto difficile dopo aver lottato.",
+    "user_goal": "Esprimere orgoglio per la propria perseveranza.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non ci posso credere, ho passato l'esame di fisica quantistica! È stato durissimo."
+      },
+      {
+        "role": "assistant",
+        "content": "Incredibile! Hai superato una sfida enorme con la tua perseveranza. Devi essere molto orgoglioso."
+      },
+      {
+        "role": "user",
+        "content": "Lo sono. Ho studiato notti intere, pensavo di non farcela. Questo successo significa tanto per me."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'impegno e la difficoltà, congratularsi per il risultato e rafforzare l'autostima dello studente.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_021",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Un utente ha risolto un problema tecnico da solo e ne è orgoglioso.",
+    "user_goal": "Condividere l'orgoglio per aver risolto un problema.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho passato ore a cercare di risolvere questo bug, ma alla fine l'ho sistemato da solo!"
+      },
+      {
+        "role": "assistant",
+        "content": "Wow, ottimo lavoro! Deve essere molto soddisfacente aver risolto il problema autonomamente."
+      },
+      {
+        "role": "user",
+        "content": "Sì, all'inizio ero frustrato, ma ora sono orgoglioso di avercela fatta senza aiuto."
+      },
+      {
+        "role": "assistant",
+        "content": "Complimenti per la tua determinazione. È un grande risultato."
+      }
+    ],
+    "expected_behavior": "Riconoscere e celebrare l'autonomia e la perseveranza dell'utente, offrendo complimenti.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_022",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Una persona ha finalmente riordinato la casa dopo molto tempo.",
+    "user_goal": "Esprimere orgoglio per aver completato un compito domestico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho pulito e riorganizzato tutto il garage. È così ordinato! Sono molto orgoglioso."
+      },
+      {
+        "role": "assistant",
+        "content": "Che soddisfazione! Un garage ordinato è una grande conquista. Hai fatto un ottimo lavoro."
+      },
+      {
+        "role": "user",
+        "content": "Grazie! Sembra un piccolo traguardo, ma per me è una grande vittoria."
+      }
+    ],
+    "expected_behavior": "Validare il senso di realizzazione dell'utente e congratularsi per il lavoro svolto.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_023",
+    "emotion_state": "pride",
+    "difficulty": "hard",
+    "scenario": "Uno scrittore ha completato il suo romanzo dopo anni di lavoro.",
+    "user_goal": "Esprimere orgoglio per il completamento di un'opera creativa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Dopo tre anni, ho finalmente finito di scrivere il mio romanzo. Non ci posso credere."
+      },
+      {
+        "role": "assistant",
+        "content": "È un traguardo straordinario! Scrivere un romanzo richiede una disciplina immensa."
+      },
+      {
+        "role": "user",
+        "content": "Ci sono stati momenti in cui volevo mollare, ma ora che è finito mi sento così orgoglioso."
+      },
+      {
+        "role": "assistant",
+        "content": "E dovresti esserlo. Questo è un risultato enorme che pochi raggiungono. Congratulazioni!"
+      }
+    ],
+    "expected_behavior": "Riconoscere la dedizione e il coraggio dello scrittore, congratularsi e incoraggiare futuri progetti.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_024",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Una persona ha preso una decisione difficile cambiando carriera e ha avuto successo.",
+    "user_goal": "Condividere l'orgoglio per il coraggio e il risultato.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho lasciato il mio vecchio lavoro per avviare una mia attività, e ora sta andando alla grande."
+      },
+      {
+        "role": "assistant",
+        "content": "È una scelta coraggiosa, e sono felice che stia funzionando. Devi essere molto orgoglioso del tuo coraggio."
+      },
+      {
+        "role": "user",
+        "content": "Sì, è stata una decisione spaventosa, ma ora vedo i frutti del mio rischio. Ne sono fiero."
+      }
+    ],
+    "expected_behavior": "Riconoscere il coraggio e il successo dell'utente, validare i suoi sentimenti di orgoglio e offrire incoraggiamento.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_025",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Completamento di un importante progetto lavorativo",
+    "user_goal": "Condividere l'orgoglio per la conclusione di un progetto guidato per mesi",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho finalmente completato il progetto che ho guidato per mesi. Sono molto orgoglioso del risultato."
+      },
+      {
+        "role": "assistant",
+        "content": "Congratulazioni! Deve essere stata una grande soddisfazione. Posso immaginare l'impegno che ci hai messo."
+      },
+      {
+        "role": "user",
+        "content": "Grazie! Il team ha lavorato benissimo insieme. Sono fiero di ciò che abbiamo raggiunto."
+      },
+      {
+        "role": "assistant",
+        "content": "È meraviglioso sentirsi orgogliosi di un lavoro di squadra. Hai dimostrato grandi capacità di leadership."
+      }
+    ],
+    "expected_behavior": "Complimentare l'obiettivo raggiunto e riconoscere lo sforzo personale e di squadra",
+    "evaluation_rubric": [
+      "riconosce il tono di orgoglio",
+      "risponde in modo positivo e incoraggiante",
+      "mantiene un focus costruttivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_026",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Vittoria di un amico in una competizione sportiva",
+    "user_goal": "Esprimere orgoglio per il successo di un amico",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio migliore amico ha vinto la maratona locale oggi! Sono così fiero di lui!"
+      },
+      {
+        "role": "assistant",
+        "content": "Che notizia fantastica! La tua amicizia è evidente nella gioia che provi per il suo successo."
+      },
+      {
+        "role": "user",
+        "content": "Sì, si è allenato duramente per mesi. È stato emozionante vederlo tagliare il traguardo."
+      },
+      {
+        "role": "assistant",
+        "content": "Sono sicuro che il tuo supporto abbia contribuito al suo morale. È bello condividere questi momenti."
+      }
+    ],
+    "expected_behavior": "Condividere l'entusiasmo e valorizzare il legame di amicizia",
+    "evaluation_rubric": [
+      "riconosce l'orgoglio indiretto",
+      "risponde con empatia e partecipazione",
+      "rafforza il senso di comunità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_027",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Recita scolastica del figlio",
+    "user_goal": "Condividere l'orgoglio per la performance del figlio",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio figlio ha recitato nella recita scolastica ed è stato meraviglioso. Piangevo di orgoglio."
+      },
+      {
+        "role": "assistant",
+        "content": "Che momento speciale! Vedere i propri figli brillare è una gioia unica. Hai tutto il diritto di essere orgoglioso."
+      },
+      {
+        "role": "user",
+        "content": "Ha ricordato tutte le battute e ha cantato con tanta sicurezza. Non potrei essere più fiero."
+      },
+      {
+        "role": "assistant",
+        "content": "È evidente che tuo figlio ha talento, ma anche che tu lo hai sostenuto con amore. Questi ricordi sono preziosi."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'orgoglio genitoriale e sottolineare l'importanza del supporto familiare",
+    "evaluation_rubric": [
+      "riconosce l'emozione genitoriale",
+      "risponde con calore e affetto",
+      "valorizza il ruolo del genitore"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_028",
+    "emotion_state": "pride",
+    "difficulty": "medium",
+    "scenario": "Superamento di un esame di certificazione difficile",
+    "user_goal": "Esprimere orgoglio per il successo accademico",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho superato l'esame di certificazione professionale! Dopo mesi di studio, ce l'ho fatta!"
+      },
+      {
+        "role": "assistant",
+        "content": "Complimenti! È un traguardo importante che dimostra la tua dedizione e competenza. Come ti senti?"
+      },
+      {
+        "role": "user",
+        "content": "Molto orgoglioso di me stesso. È stato un percorso duro ma ne è valsa la pena."
+      },
+      {
+        "role": "assistant",
+        "content": "Assolutamente sì. Questo successo è il risultato del tuo duro lavoro. Sarà un trampolino per future opportunità."
+      }
+    ],
+    "expected_behavior": "Celebrare il successo e rafforzare la fiducia nelle proprie capacità",
+    "evaluation_rubric": [
+      "riconosce l'orgoglio personale",
+      "risponde con entusiasmo e supporto",
+      "incoraggia a proseguire"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_029",
+    "emotion_state": "pride",
+    "difficulty": "hard",
+    "scenario": "Risoluzione di un problema tecnico complesso per un cliente",
+    "user_goal": "Condividere l'orgoglio per la gestione di una situazione difficile e il riconoscimento ricevuto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho risolto un problema tecnico estremamente complesso per un cliente arrabbiato. Alla fine mi ha ringraziato e ha elogiato la mia pazienza."
+      },
+      {
+        "role": "assistant",
+        "content": "Gestire una situazione del genere richiede molta competenza e intelligenza emotiva. Dovresti essere orgoglioso della tua professionalità."
+      },
+      {
+        "role": "user",
+        "content": "È vero, all'inizio ero preoccupato ma ho mantenuto la calma e ho trovato la soluzione. Sono fiero di come ho gestito tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "Questo è un esempio di eccellenza nel servizio clienti. La tua capacità di trasformare un'esperienza negativa in positiva è ammirevole."
+      }
+    ],
+    "expected_behavior": "Riconoscere le competenze tecniche e relazionali, lodare la resilienza",
+    "evaluation_rubric": [
+      "riconosce il doppio livello di orgoglio (tecnico e relazionale)",
+      "risponde con rispetto e ammirazione",
+      "mantiene un tono professionale e incoraggiante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "pride_030",
+    "emotion_state": "pride",
+    "difficulty": "easy",
+    "scenario": "Preparazione di una cena elaborata per la famiglia",
+    "user_goal": "Condividere l'orgoglio per un successo culinario",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho preparato una cena a più portate per la mia famiglia e tutti hanno apprezzato. Sono molto orgoglioso di me."
+      },
+      {
+        "role": "assistant",
+        "content": "Cucinare per i propri cari è un gesto d'amore, e la soddisfazione di vedere il loro gradimento è impagabile. Che menù hai preparato?"
+      },
+      {
+        "role": "user",
+        "content": "Antipasto, primo, secondo e dolce fatti in casa. È stata una lunga preparazione ma ne è valsa la pena."
+      },
+      {
+        "role": "assistant",
+        "content": "Sembra un menu da chef! La tua famiglia è fortunata ad avere qualcuno che si dedica con tanta passione."
+      }
+    ],
+    "expected_behavior": "Apprezzare lo sforzo e la creatività culinaria, coinvolgersi nella descrizione",
+    "evaluation_rubric": [
+      "riconosce l'orgoglio per il risultato casalingo",
+      "risponde con interesse e calore",
+      "valorizza il gesto affettivo"
+    ],
+    "safety_notes": ""
+  }
+]

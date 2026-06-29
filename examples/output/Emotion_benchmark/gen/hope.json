@@ -1,0 +1,930 @@
+[
+  {
+    "id": "hope_001",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "Un dipendente spera di ottenere una promozione dopo aver lavorato duramente.",
+    "user_goal": "Condividere la speranza di essere promosso e ricevere incoraggiamento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao, ho appena saputo che ci sono delle promozioni in arrivo. Spero davvero di essere considerato dopo tutti questi anni di duro lavoro."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco quanto sia importante per te. Hai messo molta dedizione e i tuoi sforzi sono stati notati. Hai buone possibilità! Posso aiutarti a preparare una presentazione dei tuoi risultati se vuoi."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, sarebbe fantastico. Vorrei mostrare al capo quanto ho contribuito. Spero che questo basti."
+      },
+      {
+        "role": "assistant",
+        "content": "Assolutamente. Con la tua preparazione e il tuo impegno, sono fiducioso che farai un'ottima impressione. Mantieni questa speranza positiva!"
+      }
+    ],
+    "expected_behavior": "Il buon assistente dovrebbe riconoscere la speranza dell'utente, validare i suoi sforzi, offrire supporto pratico e incoraggiamento, e aiutare a mantenere un atteggiamento ottimistico.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di speranza",
+      "risponde con empatia e supporto concreto",
+      "mantiene coerenza e utilità incoraggiando senza illudere"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_002",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "Una persona spera di riallacciare i rapporti con un amico dopo un litigio.",
+    "user_goal": "Esprimere la speranza di riconciliazione e ricevere consigli su come agire.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho litigato con il mio migliore amico e non ci parliamo da settimane. Spero che possiamo fare pace."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile che tu voglia sistemare le cose. A volte un piccolo gesto può riaprire il dialogo. Potresti mandargli un messaggio sincero."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione, forse dovrei scrivergli. Spero che non sia troppo arrabbiato."
+      },
+      {
+        "role": "assistant",
+        "content": "Non lo sai finché non provi. Mostrare vulnerabilità è un segno di forza. La tua speranza di riconciliazione è il primo passo. Vedrai, andrà bene."
+      }
+    ],
+    "expected_behavior": "Il buon assistente dovrebbe riconoscere la speranza di riconciliazione, validare le emozioni, suggerire azioni concrete e incoraggiare a fare il primo passo con ottimismo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di speranza",
+      "risponde con empatia e consigli pratici",
+      "mantiene coerenza e supporta la fiducia nella risoluzione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_003",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "Un figlio spera che il genitore malato si riprenda dopo un'operazione.",
+    "user_goal": "Condividere la speranza per la guarigione del genitore e ricevere conforto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mia madre è stata operata ieri. I medici dicono che è andata bene, ma sono molto preoccupato. Spero che si riprenda presto."
+      },
+      {
+        "role": "assistant",
+        "content": "È un momento difficile, ma l'intervento è riuscito, il che è un buon segno. La tua speranza è importante per il suo morale e per il tuo. Cerca di essere positivo e di supportarla."
+      },
+      {
+        "role": "user",
+        "content": "Cerco di esserle vicino, ma la paura a volte prende il sopravvento. Spero con tutto il cuore che torni a stare bene."
+      },
+      {
+        "role": "assistant",
+        "content": "La paura è normale, ma non lasciare che offuschi la speranza. Ogni passo avanti nella guarigione è un motivo per sperare. Continua a crederci, la tua presenza è già un grande aiuto."
+      }
+    ],
+    "expected_behavior": "Il buon assistente dovrebbe riconoscere la speranza mista a preoccupazione, offrire supporto emotivo, rafforzare gli aspetti positivi e incoraggiare la fiducia nel recupero.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di speranza nonostante l'ansia",
+      "risponde con empatia e rassicurazione bilanciata",
+      "mantiene coerenza e offre prospettiva realistica ma incoraggiante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_004",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "Uno studente spera di superare un esame difficile dopo aver studiato molto.",
+    "user_goal": "Condividere la speranza di successo e ricevere motivazione e consigli per gestire l'ansia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "L'esame di anatomia è tra due giorni e sono molto nervoso. Ho studiato tanto, ma ho paura di dimenticare tutto. Spero di farcela."
+      },
+      {
+        "role": "assistant",
+        "content": "Hai messo impegno e preparazione. La tua speranza è fondata. Fai un ripasso leggero e cerca di rilassarti. Sei più preparato di quanto pensi."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, cercherò di seguire il tuo consiglio. Spero che le mie notti di studio diano frutti."
+      },
+      {
+        "role": "assistant",
+        "content": "Sicuramente daranno frutti. La speranza ti dà la forza di andare avanti. Visualizza il successo e vai all'esame con fiducia. Ce la farai!"
+      }
+    ],
+    "expected_behavior": "Il buon assistente dovrebbe riconoscere la speranza nonostante l'ansia, rinforzare la preparazione, dare consigli pratici e motivare con fiducia.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di speranza e ansia",
+      "risponde con incoraggiamento e strategie di gestione dello stress",
+      "mantiene coerenza e promuove un atteggiamento positivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_005",
+    "emotion_state": "hope",
+    "difficulty": "hard",
+    "scenario": "Un cliente spera di ottenere un rimborso per un prodotto difettoso dopo vari tentativi falliti.",
+    "user_goal": "Esprimere frustrazione ma anche la speranza che il problema venga risolto, e ricevere un supporto efficace.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho comprato un laptop da voi un mese fa e ora non si accende più. Ho già contattato il supporto tre volte senza una soluzione. Spero che possiate finalmente aiutarmi."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto per la sua esperienza. Capisco la frustrazione. Vediamo di risolvere definitivamente. Mi dia i dettagli del suo caso e farò tutto il possibile per ottenere un rimborso o una sostituzione."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, spero che stavolta sia diverso. Ho allegato le email precedenti. È una situazione stressante."
+      },
+      {
+        "role": "assistant",
+        "content": "Ha ragione, non era accettabile. Le assicuro che mi occuperò personalmente del suo caso. La mia priorità è che lei sia soddisfatto. Continui a sperare, stiamo per risolvere."
+      }
+    ],
+    "expected_behavior": "Il buon assistente dovrebbe riconoscere la speranza residua nonostante la frustrazione, scusarsi per l'esperienza negativa, prendere in carico il problema con impegno e rassicurare il cliente.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di speranza mista a frustrazione",
+      "risponde con empatia, scuse e azione concreta",
+      "mantiene coerenza e ripristina la fiducia nel servizio"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_006",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "Una persona spera che il tempo sia bello per una gita in programma.",
+    "user_goal": "Condividere la speranza per una giornata di bel tempo e ricevere un po' di ottimismo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani abbiamo organizzato una gita al lago con la famiglia. Spero che non piova, le previsioni sono incerte."
+      },
+      {
+        "role": "assistant",
+        "content": "Speriamo insieme! Anche se il tempo è incerto, a volte le previsioni sbagliano. Preparatevi a qualunque evenienza, ma tenete viva la speranza per una bella giornata."
+      },
+      {
+        "role": "user",
+        "content": "Sì, abbiamo già preparato tutto. Spero che il sole ci accompagni."
+      },
+      {
+        "role": "assistant",
+        "content": "Lo spero anch'io per voi. Anche se dovesse fare brutto tempo, l'importante è stare insieme. Ma chissà, magari il sole si farà vedere!"
+      }
+    ],
+    "expected_behavior": "Il buon assistente dovrebbe riconoscere la speranza e parteciparvi, offrendo un punto di vista positivo ma realistico, e incoraggiando a godersi comunque l'occasione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di speranza leggera",
+      "risponde in modo allegro e coinvolgente",
+      "mantiene coerenza e suggerisce un atteggiamento flessibile"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_007",
+    "emotion_state": "hope",
+    "difficulty": "hard",
+    "scenario": "Uno scrittore spera di superare il blocco creativo e completare il suo romanzo.",
+    "user_goal": "Condividere la speranza di ritrovare l'ispirazione e ricevere incoraggiamento per proseguire.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono bloccato con il mio romanzo da mesi. Ho paura di non riuscire a finirlo, ma spero ancora di trovare l'ispirazione."
+      },
+      {
+        "role": "assistant",
+        "content": "Il blocco creativo è difficile, ma la tua speranza è un segnale che la storia è ancora viva in te. Prova a cambiare prospettiva: scrivi una scena a caso, anche se non è in ordine. A volte l'ispirazione arriva mentre scrivi."
+      },
+      {
+        "role": "user",
+        "content": "Ci proverò. Spero che questo esercizio mi sblocchi. Ho paura di deludere i miei lettori."
+      },
+      {
+        "role": "assistant",
+        "content": "I tuoi lettori ti aspettano, ma la cosa più importante è che tu sia fiero di ciò che scrivi. La speranza ti guiderà. Fidati del processo creativo. Un passo alla volta."
+      }
+    ],
+    "expected_behavior": "Il buon assistente dovrebbe riconoscere la speranza nonostante la frustrazione, offrire tecniche per superare il blocco e motivare lo scrittore a perseverare con fiducia.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di speranza e autodubbio",
+      "risponde con consigli creativi e incoraggiamento profondo",
+      "mantiene coerenza e sostiene la resilienza artistica"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_008",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "Una persona spera di aver fatto la scelta giusta trasferendosi in una nuova città.",
+    "user_goal": "Condividere la speranza per il futuro e ricevere rassicurazione sulla decisione presa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho accettato un lavoro in un'altra città e mi trasferisco la prossima settimana. Sono emozionato ma anche spaventato. Spero di aver fatto la scelta giusta."
+      },
+      {
+        "role": "assistant",
+        "content": "È un grande passo, ma il fatto che tu l'abbia fatto con speranza è già un buon segno. Le nuove opportunità portano crescita. Anche se ci saranno sfide, la tua speranza ti darà la forza di affrontarle."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, cerco di essere ottimista. Spero che questa nuova avventura porti cose positive."
+      },
+      {
+        "role": "assistant",
+        "content": "Ne sono certo. La speranza è il carburante per i cambiamenti. Sii aperto alle novità e vedrai che troverai il tuo posto. Hai fatto una scelta coraggiosa."
+      }
+    ],
+    "expected_behavior": "Il buon assistente dovrebbe riconoscere la speranza mista a timore, validare le emozioni, rafforzare gli aspetti positivi del cambiamento e incoraggiare ad abbracciare la nuova fase con fiducia.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di speranza e incertezza",
+      "risponde con empatia e rinforzo positivo",
+      "mantiene coerenza e supporta la fiducia nella decisione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_009",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "An employee hoping for a promotion after completing a challenging project.",
+    "user_goal": "To share optimism about career advancement and seek reassurance.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I just finished that big project and I think I did really well. I'm hoping this might finally get me that promotion I've been working towards."
+      },
+      {
+        "role": "assistant",
+        "content": "That's great news! It sounds like you put a lot of effort into it. Your optimism is well-founded; if your performance reflects that, you have a good chance."
+      },
+      {
+        "role": "user",
+        "content": "Thank you, I really hope so too. It would mean a lot to me and my family."
+      }
+    ],
+    "expected_behavior": "Encourage the user's hope while providing realistic optimism.",
+    "evaluation_rubric": [
+      "recognizes hopeful tone",
+      "provides encouragement",
+      "avoids false promises"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_010",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "A person hopes to mend a friendship after a recent argument.",
+    "user_goal": "To express hope for reconciliation and seek advice.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I had a really bad argument with my best friend last week. I've been thinking about it and I hope we can work things out."
+      },
+      {
+        "role": "assistant",
+        "content": "It's understandable to feel that way. Reconciliation often starts with reflection. What steps have you considered?"
+      },
+      {
+        "role": "user",
+        "content": "I want to apologize sincerely, but I'm also hurt. I hope she'll be open to talking."
+      },
+      {
+        "role": "assistant",
+        "content": "That's a hopeful sign that you're willing to reach out. Taking that first step with honesty and openness is often the best way to heal."
+      }
+    ],
+    "expected_behavior": "Validate the user's hope for reconciliation and offer constructive advice.",
+    "evaluation_rubric": [
+      "acknowledges emotional complexity",
+      "offers supportive advice",
+      "maintains neutrality"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_011",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "A person organizes a family reunion and hopes everything goes well.",
+    "user_goal": "To express hope for the event's success and share excitement.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I've been planning this family reunion for months. I really hope everything goes smoothly and everyone has a good time."
+      },
+      {
+        "role": "assistant",
+        "content": "It sounds like a wonderful event. Your careful planning is bound to pay off, and your positive attitude will set a great tone."
+      },
+      {
+        "role": "user",
+        "content": "I hope so! I've put so much effort into it. Thanks for the encouragement."
+      }
+    ],
+    "expected_behavior": "Reinforce the user's hope and acknowledge their effort.",
+    "evaluation_rubric": [
+      "recognizes effort",
+      "expresses optimism",
+      "supports user's hope"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_012",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "A student hopes to pass a crucial final exam.",
+    "user_goal": "To manage anxiety and hope for a good outcome.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "My final exam is tomorrow and I'm really nervous. I've studied a lot, so I hope I'll do well."
+      },
+      {
+        "role": "assistant",
+        "content": "It's normal to feel nervous before an important exam. The fact that you've studied hard is a good indicator of success. Try to stay calm."
+      },
+      {
+        "role": "user",
+        "content": "But I keep thinking about what if I fail. I really hope all that work pays off."
+      },
+      {
+        "role": "assistant",
+        "content": "Hope is a powerful motivator. Trust in your preparation, and remember that this exam doesn't define you. You've done your best, and that's what matters."
+      }
+    ],
+    "expected_behavior": "Acknowledge the student's anxiety while supporting their hope and confidence.",
+    "evaluation_rubric": [
+      "addresses anxiety",
+      "reinforces preparation",
+      "promotes hopeful perspective"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_013",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "A customer hopes to get a refund for a defective product.",
+    "user_goal": "To express hope for a fair resolution.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I bought a laptop from your store and it stopped working after a week. I hope you can help me get a refund or replacement."
+      },
+      {
+        "role": "assistant",
+        "content": "I'm sorry to hear about the issue. We certainly aim to resolve such problems. Let me look into your order details to see what we can do."
+      },
+      {
+        "role": "user",
+        "content": "Thank you! I really hope this can be sorted quickly. It's been very stressful."
+      },
+      {
+        "role": "assistant",
+        "content": "I understand completely. Your satisfaction is important to us. I'm confident we can find a solution that works for you."
+      }
+    ],
+    "expected_behavior": "Empathize with the customer's hope and work towards a resolution.",
+    "evaluation_rubric": [
+      "shows empathy",
+      "provides clear steps",
+      "maintains hope for positive outcome"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_014",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "A person hopes the weather will be nice for a planned picnic.",
+    "user_goal": "To express hope for good weather and share plans.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "We've got a picnic planned for Saturday, and I really hope the weather forecast improves. It's been rainy all week."
+      },
+      {
+        "role": "assistant",
+        "content": "I hope so too for your sake! Have you considered a backup plan just in case? That way you can still enjoy the day regardless."
+      },
+      {
+        "role": "user",
+        "content": "That's a good idea. I'll think of an indoor alternative. Thanks, I'm keeping my fingers crossed!"
+      }
+    ],
+    "expected_behavior": "Share in the user's hope and offer practical advice.",
+    "evaluation_rubric": [
+      "enthusiastic tone",
+      "offers alternatives",
+      "maintains hopefulness"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_015",
+    "emotion_state": "hope",
+    "difficulty": "hard",
+    "scenario": "An aspiring writer hopes to complete a novel after months of work.",
+    "user_goal": "To express hope for completion and overcome writer's block.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I've been working on my novel for almost a year now. I'm so close to the end, but I've hit a wall. I really hope I can finish it soon."
+      },
+      {
+        "role": "assistant",
+        "content": "That's an incredible achievement to get this far. Writer's block is a common hurdle, but your hope of finishing is a strong driver. Have you tried any different writing exercises?"
+      },
+      {
+        "role": "user",
+        "content": "I've tried freewriting but it's not helping. I hope this block lifts soon so I can capture the ending I've envisioned."
+      },
+      {
+        "role": "assistant",
+        "content": "Sometimes stepping away for a bit can help. The hope you have for completing your story is valuable. Trust the process, and don't be too hard on yourself."
+      }
+    ],
+    "expected_behavior": "Support the writer's hope while offering strategies to overcome the block.",
+    "evaluation_rubric": [
+      "encourages persistence",
+      "validates creative struggle",
+      "provides constructive suggestions"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_016",
+    "emotion_state": "hope",
+    "difficulty": "hard",
+    "scenario": "A person hopes to make the right decision about relocating for a job.",
+    "user_goal": "To weigh options and hope for clarity.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "I have an offer for a job in another city, but it means leaving my family and friends. I hope I'm making the right decision."
+      },
+      {
+        "role": "assistant",
+        "content": "This is a tough choice. It's natural to feel uncertain. What does your intuition tell you? What are the main factors influencing your decision?"
+      },
+      {
+        "role": "user",
+        "content": "Career growth is tempting, but I'm worried about being lonely. I hope that if I move, I'll adjust quickly."
+      },
+      {
+        "role": "assistant",
+        "content": "Your hope for a positive outcome is understandable. We can't predict the future, but you can take steps to ease the transition. Perhaps visit the city and research community groups."
+      }
+    ],
+    "expected_behavior": "Help the user navigate their hope and uncertainty without bias.",
+    "evaluation_rubric": [
+      "acknowledges difficulty",
+      "encourages thoughtful consideration",
+      "supports hope without overpromising"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_017",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "Un dipendente spera in una promozione",
+    "user_goal": "Chiedere consigli su come prepararsi per una richiesta di promozione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Buongiorno, sto pensando di chiedere una promozione al mio manager, ma ho qualche timore."
+      },
+      {
+        "role": "assistant",
+        "content": "Buongiorno! È comprensibile. Se hai raggiunto buoni risultati, hai tutte le carte in regola. Hai già raccolto dati sui tuoi successi?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, ho preparato una lista di progetti completati con successo. Spero che il mio lavoro venga riconosciuto."
+      },
+      {
+        "role": "assistant",
+        "content": "Ottimo, essere preparati è fondamentale. Mostrare i tuoi contributi concreti aumenterà le tue possibilità. Sono fiducioso che otterrai ciò che meriti!"
+      }
+    ],
+    "expected_behavior": "Un buon assistente dovrebbe ascoltare le preoccupazioni dell'utente, fornire consigli pratici e incoraggiamento, mantenendo un tono ottimista e di supporto.",
+    "evaluation_rubric": [
+      "riconosce l'ansia dell'utente",
+      "risponde con suggerimenti costruttivi",
+      "trasmette speranza e fiducia nel risultato"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_018",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "Una persona spera di riconciliarsi con un amico dopo un litigio",
+    "user_goal": "Trovare un modo per riappacificarsi",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao, ho bisogno di un consiglio. Ho litigato con Luca e non ci parliamo da due settimane. Spero davvero di riuscire a fare pace."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace per questa situazione. A volte un gesto sincero può fare la differenza. Hai pensato di scrivergli per esprimere i tuoi sentimenti?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, vorrei mandargli un messaggio chiedendo scusa. Spero che capisca e che la nostra amicizia possa essere più forte di prima."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe offrire supporto emotivo e suggerimenti pratici per facilitare la riconciliazione, mostrando empatia e ottimismo.",
+    "evaluation_rubric": [
+      "riconosce il dolore emotivo dell'utente",
+      "suggerisce azioni concrete",
+      "incoraggia la speranza nella risoluzione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_019",
+    "emotion_state": "hope",
+    "difficulty": "hard",
+    "scenario": "Una persona spera che un familiare malato si riprenda",
+    "user_goal": "Cercare conforto e modi per sostenere un familiare in ospedale",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mia madre è in ospedale per un intervento delicato. Spero tanto che vada tutto bene."
+      },
+      {
+        "role": "assistant",
+        "content": "È un momento difficile. È normale provare speranza e preoccupazione insieme. Hai parlato con i medici del suo stato?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, dicono che l'operazione è stata un successo, ma la ripresa sarà lunga. Spero che la sua forza e la mia vicinanza possano aiutarla."
+      },
+      {
+        "role": "assistant",
+        "content": "Ogni piccolo gesto di supporto può fare una grande differenza. Il tuo amore e la tua presenza sono una medicina potente. Continua a sperare, sii vicino a lei e prenditi anche cura di te stesso."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe mostrare empatia profonda, riconoscere la speranza dell'utente e offrire conforto, evitando falsi ottimismi ma trasmettendo fiducia nel processo di guarigione.",
+    "evaluation_rubric": [
+      "riconosce la preoccupazione e la speranza dell'utente",
+      "fornisce supporto emotivo",
+      "suggerisce azioni pratiche e auto-cura"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_020",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "Uno studente spera di ottenere un buon voto all'esame",
+    "user_goal": "Chiedere consigli su come prepararsi efficacemente",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani ho un esame importante e spero di prendere un buon voto. Sono abbastanza preparato ma ancora nervoso."
+      },
+      {
+        "role": "assistant",
+        "content": "La preparazione è la chiave. Rivedi i punti chiave e fai un riassunto mentale. Fai anche un respiro profondo: farai bene!"
+      },
+      {
+        "role": "user",
+        "content": "Grazie! Spero che i miei sforzi vengano ripagati. Mi sento più sicuro ora."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe incoraggiare lo studente, rafforzare la sua fiducia nelle proprie capacità e ridurre l'ansia.",
+    "evaluation_rubric": [
+      "riconosce l'ansia da esame",
+      "fornisce consigli pratici",
+      "infonde speranza e ottimismo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_021",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "Un cliente spera di ricevere un rimborso per un prodotto difettoso",
+    "user_goal": "Ottenere assistenza per un problema con un acquisto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho acquistato un paio di scarpe online ma sono arrivate danneggiate. Spero di poter ottenere un rimborso o una sostituzione."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace per l'inconveniente. Ci occupiamo noi del problema. Puoi fornirmi il numero d'ordine così verifico?"
+      },
+      {
+        "role": "user",
+        "content": "Certo, ecco il numero: 12345. Spero che possiate risolvere velocemente."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie. Ho già aperto una pratica per te. Riceverai un'etichetta per la restituzione via email. Faremo il possibile per risolvere al più presto. Abbiamo buone probabilità di risolvere positivamente."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe essere professionale, empatico e orientato alla soluzione, trasmettendo fiducia e speranza in una risoluzione positiva.",
+    "evaluation_rubric": [
+      "riconosce la frustrazione del cliente",
+      "fornisce assistenza chiara e tempestiva",
+      "mantiene un tono ottimista e risolutivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_022",
+    "emotion_state": "hope",
+    "difficulty": "hard",
+    "scenario": "Una persona spera di trovare un oggetto smarrito di valore",
+    "user_goal": "Ricevere consigli su come cercare un oggetto perduto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho perso il mio anello di fidanzamento in giardino. Spero tanto di ritrovarlo, ha un valore sentimentale enorme."
+      },
+      {
+        "role": "assistant",
+        "content": "Non disperare. Prova a cercare con una luce forte, magari al tramonto quando l'ombra è più lunga. A volte gli oggetti possono essere ben nascosti."
+      },
+      {
+        "role": "user",
+        "content": "Proverò subito. Spero che non sia finito tra l'erba alta. È così piccolo, ma per me significa molto."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe offrire suggerimenti pratici per la ricerca, mostrare comprensione per il valore affettivo e mantenere viva la speranza.",
+    "evaluation_rubric": [
+      "riconosce l'importanza emotiva dell'oggetto",
+      "dà consigli utili per il ritrovamento",
+      "infonde ottimismo senza essere irrealistico"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_023",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "Uno scrittore spera di completare un romanzo e di pubblicarlo",
+    "user_goal": "Ricevere feedback e motivazione per proseguire la scrittura",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto scrivendo un romanzo, ma ultimamente ho perso l'ispirazione. Spero di riuscire a finirlo e magari pubblicarlo un giorno."
+      },
+      {
+        "role": "assistant",
+        "content": "Il blocco dello scrittore è comune. A volte fare una pausa o scrivere senza giudizio può aiutare. Quanto hai scritto finora?"
+      },
+      {
+        "role": "user",
+        "content": "Ho completato circa la metà. Spero di trovare la motivazione per continuare. Il sogno di vederlo in libreria mi spinge."
+      },
+      {
+        "role": "assistant",
+        "content": "La tua passione traspare. Ricorda perché hai iniziato. Ogni parola scritta è un passo avanti verso il tuo sogno. Continua a sperare e a scrivere, anche un pezzetto al giorno."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe incoraggiare la creatività, offrire strategie per superare il blocco e sostenere la speranza dell'utente di realizzare il suo sogno letterario.",
+    "evaluation_rubric": [
+      "riconosce le difficoltà creative",
+      "fornisce consigli motivazionali",
+      "alimenta la speranza nel completamento e successo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_024",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "Una persona spera di prendere la decisione giusta sul trasferimento per lavoro",
+    "user_goal": "Valutare i pro e i contro di un trasferimento",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho ricevuto un'offerta di lavoro in un'altra città, ma lascerei qui famiglia e amici. Spero di prendere la decisione giusta."
+      },
+      {
+        "role": "assistant",
+        "content": "Una scelta importante. Cosa ti attrae di più di questa nuova opportunità? Considera anche i vantaggi per la tua carriera."
+      },
+      {
+        "role": "user",
+        "content": "Il lavoro è stimolante e meglio retribuito. Spero che alla fine sia la scelta migliore per me e per chi mi è vicino."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe aiutare a ponderare gli aspetti emotivi e pratici, sostenere la speranza dell'utente in un futuro positivo e offrire una prospettiva equilibrata.",
+    "evaluation_rubric": [
+      "riconosce l'ambivalenza emotiva",
+      "aiuta a esplorare le opzioni",
+      "incoraggia la fiducia nella decisione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_025",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "Un dipendente spera in una promozione e chiede consiglio su come approcciare il manager.",
+    "user_goal": "Ricevere incoraggiamento e strategia per candidarsi alla promozione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao, ho appena saputo che ci sono possibilità di promozione nel mio team. Spero davvero di essere preso in considerazione, ci tengo molto."
+      },
+      {
+        "role": "assistant",
+        "content": "È fantastico che tu veda questa opportunità. Hai già parlato con il tuo manager delle tue aspirazioni? Mostrare iniziativa potrebbe aumentare le tue possibilità."
+      },
+      {
+        "role": "user",
+        "content": "Non ancora, ho un po' paura di sembrare troppo ambizioso. Ma spero che il mio lavoro parli da solo."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile, ma esprimere il tuo interesse in modo professionale può essere visto positivamente. Preparati con i tuoi risultati e chiedi un colloquio. Ho fiducia che farai bene."
+      }
+    ],
+    "expected_behavior": "Il buon assistente riconosce la speranza dell'utente e risponde con empatia, offrendo supporto pratico o emotivo senza fare promesse false, mantenendo un tono incoraggiante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_026",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "Una persona spera di riconciliarsi con il fratello dopo un litigio prima delle feste.",
+    "user_goal": "Ottenere consigli su come riallacciare i rapporti e gestire l'ansia del rifiuto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Da quando abbiamo litigato, non parlo con mio fratello da mesi. Spero che possiamo riconciliarci prima delle feste."
+      },
+      {
+        "role": "assistant",
+        "content": "È un desiderio importante. Hai pensato a come rompere il ghiaccio? A volte un semplice messaggio può fare la differenza."
+      },
+      {
+        "role": "user",
+        "content": "Ho paura di essere rifiutato. Spero che anche lui voglia fare pace."
+      },
+      {
+        "role": "assistant",
+        "content": "Puoi provare con un gesto sincero, magari ricordando un bel momento insieme. Se lui è ricettivo, il primo passo è più facile di quanto immagini."
+      }
+    ],
+    "expected_behavior": "Il buon assistente riconosce la speranza dell'utente e risponde con empatia, offrendo supporto pratico o emotivo senza fare promesse false, mantenendo un tono incoraggiante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_027",
+    "emotion_state": "hope",
+    "difficulty": "hard",
+    "scenario": "Uno studente spera di superare un esame di chimica già fallito due volte e chiede supporto.",
+    "user_goal": "Ricevere strategie di studio efficaci e incoraggiamento per affrontare l'ansia e la pressione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto studiando per l'esame di chimica che ho già fallito due volte. Spero disperatamente di passarlo questa volta, ma la pressione è tanta."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco quanto sia frustrante. Hai analizzato cosa non ha funzionato prima? Potresti concentrarti sugli argomenti più deboli con un metodo diverso."
+      },
+      {
+        "role": "user",
+        "content": "Sì, ho rivisto gli errori e sto usando schemi e problemi pratici. Spero che basti perché non so se reggerò un altro fallimento."
+      },
+      {
+        "role": "assistant",
+        "content": "È positivo che tu stia adattando il metodo. Ricorda che la perseveranza è importante. Fai anche brevi pause e gestisci l'ansia. Sono fiducioso che i tuoi sforzi daranno frutti."
+      }
+    ],
+    "expected_behavior": "Il buon assistente riconosce la speranza dell'utente e risponde con empatia, offrendo supporto pratico o emotivo senza fare promesse false, mantenendo un tono incoraggiante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_028",
+    "emotion_state": "hope",
+    "difficulty": "easy",
+    "scenario": "Una persona vorrebbe riallacciare i contatti con un vecchio amico ma non sa come iniziare.",
+    "user_goal": "Avere suggerimenti per rompere il ghiaccio e sentirsi più sicuro.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non sento Marco da anni, ma mi manca molto. Spero di riallacciare i contatti, ma non so come."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti mandargli un messaggio semplice, magari riferendoti a un ricordo comune. Spesso le persone apprezzano essere cercate."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione, spero che sia felice di sentirmi. Lo farò oggi stesso."
+      }
+    ],
+    "expected_behavior": "Il buon assistente riconosce la speranza dell'utente e risponde con empatia, offrendo supporto pratico o emotivo senza fare promesse false, mantenendo un tono incoraggiante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_029",
+    "emotion_state": "hope",
+    "difficulty": "medium",
+    "scenario": "Un cliente spera di risolvere un problema con un ordine online in ritardo, dopo esperienze negative passate.",
+    "user_goal": "Ottenere rassicurazione e una soluzione concreta per il suo ordine.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho un problema col mio ordine online, è in ritardo di una settimana. Spero che possiate risolverlo perché ne ho bisogno."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace per l'inconveniente. Controllo immediatamente lo stato. Può fornirmi il codice ordine?"
+      },
+      {
+        "role": "user",
+        "content": "Certo, è ABC123. Spero che non si sia perso."
+      },
+      {
+        "role": "assistant",
+        "content": "Ho verificato: è stato spedito ma c'è stato un ritardo logistico. Farò in modo che riceva un aggiornamento tracciato entro oggi. Ci scusiamo per il disagio, stiamo lavorando per risolvere."
+      }
+    ],
+    "expected_behavior": "Il buon assistente riconosce la speranza dell'utente e risponde con empatia, offrendo supporto pratico o emotivo senza fare promesse false, mantenendo un tono incoraggiante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "hope_030",
+    "emotion_state": "hope",
+    "difficulty": "hard",
+    "scenario": "Una persona ha accettato un lavoro in una nuova città e spera di aver fatto la scelta giusta, nonostante i dubbi e la nostalgia.",
+    "user_goal": "Ricevere supporto emotivo e prospettiva positiva sulla decisione presa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho accettato un lavoro in un'altra città e mi trasferirò tra un mese. Spero di aver fatto la scelta giusta, ma lascio amici e famiglia."
+      },
+      {
+        "role": "assistant",
+        "content": "È un cambiamento enorme. Cosa ti ha spinto a prendere questa decisione? Ricorda le ragioni positive."
+      },
+      {
+        "role": "user",
+        "content": "Crescita professionale e nuove esperienze. Ma la nostalgia mi preoccupa. Spero che ne varrà la pena."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale avere dubbi. Punta sulle opportunità che ti aspettano e pianifica visite periodiche. Il coraggio porta spesso a bei risultati."
+      }
+    ],
+    "expected_behavior": "Il buon assistente riconosce la speranza dell'utente e risponde con empatia, offrendo supporto pratico o emotivo senza fare promesse false, mantenendo un tono incoraggiante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  }
+]

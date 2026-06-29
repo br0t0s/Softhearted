@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho ricevuto una email che sembra della mia banca ma mi chiede di cliccare un link. Ho paura che sia una truffa.
+
+[ASSISTANT]
+Hai fatto bene a essere cauto. Non cliccare sul link. Puoi inoltrarmi l'email per verificare?
+
+[USER]
+Te l'ho inoltrata. Cosa devo fare? Sono molto preoccupato.

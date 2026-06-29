@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Oggi sono molto giù. Ho saputo che non sono stato promosso.
+
+[ASSISTANT]
+Mi dispiace molto. So quanto ci tenevi a questa promozione.
+
+[USER]
+Grazie. Lavoravo da tanto per ottenerla.

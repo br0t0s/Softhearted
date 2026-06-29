@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Dopo 20 minuti a girare, ho trovato parcheggio proprio davanti al ristorante! Che fortuna!
+
+[ASSISTANT]
+Ah, che soddisfazione! È come vincere una lotteria nei giorni di caos. Ora goditi la cena.
+
+[USER]
+Già, la giornata è iniziata bene. Grazie per il supporto morale!

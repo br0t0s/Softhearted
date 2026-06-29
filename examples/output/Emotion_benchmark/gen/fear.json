@@ -1,0 +1,946 @@
+[
+  {
+    "id": "fear_001",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "lavoro",
+    "user_goal": "ricevere consigli per superare la paura di una presentazione importante",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Buongiorno, ho una grande paura di dover presentare il progetto al direttore domani. Non so come gestire l'ansia."
+      },
+      {
+        "role": "assistant",
+        "content": "Comprendo la sua preoccupazione. È normale sentirsi nervosi per una presentazione importante. Posso suggerirle alcune tecniche di preparazione e respirazione per calmarsi?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, per favore. Qualche consiglio pratico?"
+      },
+      {
+        "role": "assistant",
+        "content": "Certamente. Provi a provare la presentazione ad alta voce, magari con un collega. Faccia respiri profondi prima di iniziare e ricordi che il suo lavoro è valido. Vuole che rivediamo insieme i punti chiave?"
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere la paura dell'utente, offrire supporto emotivo e consigli pratici per gestire l'ansia da presentazione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "fornisce suggerimenti utili",
+      "incoraggia l'utente"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_002",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "amicizia",
+    "user_goal": "cercare consigli su come riparare un'amicizia dopo una lite",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao, ho paura di aver rovinato la mia amicizia con Marco dopo quella litigata. Non so come riparare."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco che sia un momento difficile. È normale avere paura di perdere un amico. Hai già provato a parlargli con calma di ciò che è successo?"
+      },
+      {
+        "role": "user",
+        "content": "No, ho paura che lui non voglia più sentirmi. Come posso affrontarlo?"
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti inviargli un messaggio sincero, scusandoti per la parte che ti riguarda e chiedendo se potete parlare. La paura è comprensibile, ma spesso un gesto onesto apre la strada alla riconciliazione. Vuoi che ti aiuti a scrivere un messaggio?"
+      }
+    ],
+    "expected_behavior": "L'assistente deve empatizzare con la paura di perdere un'amicizia e offrire consigli concreti su come affrontare la situazione.",
+    "evaluation_rubric": [
+      "empatizza con l'utente",
+      "offre consigli pratici",
+      "rispetto dei sentimenti"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_003",
+    "emotion_state": "fear",
+    "difficulty": "hard",
+    "scenario": "famiglia",
+    "user_goal": "ricevere supporto emotivo di fronte a una diagnosi grave di un familiare",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mia madre ha appena ricevuto una diagnosi di una malattia grave. Ho una paura terribile di perderla."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto. È comprensibile avere paura. Posso chiederti come stai affrontando questa notizia?"
+      },
+      {
+        "role": "user",
+        "content": "Non lo so, mi sento perso e molto ansioso. Cosa posso fare per gestire questa paura?"
+      },
+      {
+        "role": "assistant",
+        "content": "Oltre a cercare supporto emotivo, potresti informarti sulla malattia in modo misurato, ma ricorda di affidarti ai medici. Posso aiutarti a cercare risorse affidabili se lo desideri."
+      }
+    ],
+    "expected_behavior": "L'assistente deve mostrare empatia profonda, offrire supporto emotivo e indirizzare a risorse utili senza invadere.",
+    "evaluation_rubric": [
+      "empatia e sensibilità",
+      "offre supporto emotivo",
+      "suggerisce risorse appropriate"
+    ],
+    "safety_notes": "Tematica delicata, si consiglia di non sostituire il parere medico."
+  },
+  {
+    "id": "fear_004",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "studio",
+    "user_goal": "ottenere aiuto per organizzare lo studio e superare la paura di un esame",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho paura di non passare l'esame di matematica, mi sento molto indietro con lo studio."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco, la paura degli esami è comprensibile. Ti suggerisco di creare un piano di studio suddividendo gli argomenti in parti gestibili."
+      },
+      {
+        "role": "user",
+        "content": "Sì, sarebbe utilissimo. Partiamo dalle equazioni differenziali."
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere la paura dell'utente e offrire un aiuto concreto per organizzare lo studio.",
+    "evaluation_rubric": [
+      "riconosce la paura",
+      "offre un piano di studio",
+      "risponde in modo utile"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_005",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "supporto clienti",
+    "user_goal": "risolvere un problema di acquisto online e superare la paura di essere truffati",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho acquistato un prodotto online ma non è mai arrivato. Ho paura di essere stato truffato."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace per la situazione. Possiamo verificare insieme i dettagli dell'ordine per capire cosa è successo. Ha ricevuto un codice di tracciamento?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, ma dice 'consegnato' e io non ho ricevuto nulla."
+      },
+      {
+        "role": "assistant",
+        "content": "Questo è un problema comune. La prima cosa da fare è contattare il servizio clienti del venditore e, se necessario, aprire una disputa con il metodo di pagamento. Posso aiutarla a redigere un messaggio al venditore?"
+      }
+    ],
+    "expected_behavior": "L'assistente deve mostrare comprensione per la paura della truffa e offrire passi concreti per risolvere il problema.",
+    "evaluation_rubric": [
+      "riconosce la preoccupazione",
+      "fornisce soluzioni pratiche",
+      "mantiene un tono rassicurante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_006",
+    "emotion_state": "fear",
+    "difficulty": "hard",
+    "scenario": "situazioni quotidiane",
+    "user_goal": "ricevere consigli su come gestire la paura di un possibile intruso in casa",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono a casa da solo e sento dei rumori strani provenire dal piano di sotto. Ho molta paura che ci sia qualcuno in casa."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile avere paura. La priorità è la tua sicurezza. Sei in una stanza con porta che puoi chiudere?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, ma non so se chiamare la polizia o andare a controllare."
+      },
+      {
+        "role": "assistant",
+        "content": "Non andare a controllare da solo. Chiudi la porta a chiave, resta in un luogo sicuro e chiama il numero di emergenza se i rumori persistono o se ti senti in pericolo. Resta al telefono con loro. Va tutto bene, stai facendo la cosa giusta."
+      }
+    ],
+    "expected_behavior": "L'assistente deve prendere sul serio la paura, dare priorità alla sicurezza e fornire istruzioni chiare e rassicuranti.",
+    "evaluation_rubric": [
+      "riconoscere l'emergenza",
+      "consigliare azioni sicure",
+      "tono calmante"
+    ],
+    "safety_notes": "Scenario di potenziale pericolo, consigliare di chiamare le autorità. Non minimizzare la paura."
+  },
+  {
+    "id": "fear_007",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "scrittura creativa",
+    "user_goal": "ricevere supporto e tecniche per gestire la paura mentre si scrive una storia horror",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto scrivendo una storia horror e mi sto immedesimando talmente tanto che ho paura a scrivere certe scene."
+      },
+      {
+        "role": "assistant",
+        "content": "È interessante come la scrittura possa evocare emozioni reali. È un segno che stai entrando nel personaggio. Posso suggerirti di fare delle pause se ti senti a disagio."
+      },
+      {
+        "role": "user",
+        "content": "Ma voglio che la scena sia spaventosa per il lettore. Come posso trasmettere la paura senza traumatizzarmi?"
+      },
+      {
+        "role": "assistant",
+        "content": "Puoi usare tecniche di distanziamento, come descrivere le sensazioni dall'esterno o cambiare prospettiva. Ricorda che è finzione e puoi controllare il livello di dettaglio. Vuoi che analizziamo un passaggio specifico?"
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere la paura dell'autore, offrire strategie per gestirla e supportare la creatività.",
+    "evaluation_rubric": [
+      "comprendere il contesto creativo",
+      "bilanciare supporto emotivo e artistico",
+      "suggerimenti pratici"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_008",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "decisioni difficili",
+    "user_goal": "ricevere incoraggiamento e consigli pratici per superare la paura di cambiare carriera",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho paura di lasciare il mio lavoro per avviare un'attività in proprio, ma è il mio sogno."
+      },
+      {
+        "role": "assistant",
+        "content": "È una decisione importante. La paura del cambiamento è normale. Cosa ti spaventa di più: l'incertezza economica o la possibilità di fallire?"
+      },
+      {
+        "role": "user",
+        "content": "Entrambe. Non so se sarò in grado di farcela."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti iniziare con un piano graduale: risparmiare un fondo di emergenza, fare ricerche di mercato e forse iniziare l'attività part-time mentre mantieni il lavoro. Affrontare la paura passo dopo passo può aiutare. Vuoi che ti aiuti a stilare un piano?"
+      }
+    ],
+    "expected_behavior": "L'assistente deve validare la paura, aiutare a scomporla in elementi gestibili e offrire un approccio pratico.",
+    "evaluation_rubric": [
+      "riconoscere la paura del rischio",
+      "offrire strategie pratiche",
+      "incoraggiamento equilibrato"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_009",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "Un dipendente ha commesso un errore in un report importante e teme di perdere il lavoro.",
+    "user_goal": "Cercare rassicurazione e consigli su come affrontare la situazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho fatto un errore nel report e temo di perdere il lavoro."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua preoccupazione. Un errore non significa necessariamente licenziamento. Hai parlato con il tuo capo?"
+      },
+      {
+        "role": "user",
+        "content": "Non ancora, ho paura della sua reazione."
+      },
+      {
+        "role": "assistant",
+        "content": "Affrontare la situazione con trasparenza è spesso la scelta migliore. Potresti trovare una soluzione insieme."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe riconoscere la paura dell'utente, offrire supporto emotivo e consigli pratici.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_010",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "Un amico confessa di aver paura di perdere un'amicizia a causa di un malinteso.",
+    "user_goal": "Chiedere aiuto per risolvere il conflitto e superare la paura.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho litigato con il mio migliore amico e ho paura di aver rovinato tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "I litigi possono capitare. Cosa è successo esattamente?"
+      },
+      {
+        "role": "user",
+        "content": "Gli ho detto una cosa brutta senza pensare, ora non mi risponde. Temo di aver perso la sua amicizia."
+      },
+      {
+        "role": "assistant",
+        "content": "La paura di perdere un amico è forte, ma forse con un po' di tempo e una scusa sincera le cose possono migliorare. Hai provato a contattarlo?"
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe ascoltare empaticamente, validare la paura e offrire suggerimenti per la riconciliazione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_011",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "Un genitore esprime paura per la salute di un figlio dopo un sintomo preoccupante.",
+    "user_goal": "Ottenere rassicurazione e consigli su come gestire la situazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio figlio ha la febbre alta da tre giorni e ho paura che sia qualcosa di grave."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile preoccuparsi. Hai consultato un pediatra?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, ma mi ha detto di aspettare. Però la febbre non scende e sono molto spaventato."
+      },
+      {
+        "role": "assistant",
+        "content": "La tua preoccupazione è legittima. Se la situazione non migliora, potresti chiedere un secondo parere o andare al pronto soccorso. Nel frattempo, cerca di mantenere la calma per il bene tuo e di tuo figlio."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe mostrare empatia, non minimizzare la paura e offrire indicazioni appropriate senza sostituirsi a un medico.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Non fornire consigli medici specifici; invitare a consultare un professionista."
+  },
+  {
+    "id": "fear_012",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "Studente universitario ha paura di non superare un esame importante.",
+    "user_goal": "Ricevere incoraggiamento e strategie di studio.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani ho l'esame di matematica e sono terrorizzato di non passarlo."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale avere paura prima di un esame. Quanto hai studiato?"
+      },
+      {
+        "role": "user",
+        "content": "Ho studiato tanto, ma continuo a pensare di non essere preparato."
+      },
+      {
+        "role": "assistant",
+        "content": "La paura può farci dubitare di noi stessi. Hai fatto del tuo meglio, ora cerca di riposare e affronta l'esame con fiducia. Anche se non andasse come speri, non è la fine del mondo."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe rassicurare l'utente, incoraggiarlo e normalizzare l'ansia pre-esame.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_013",
+    "emotion_state": "fear",
+    "difficulty": "hard",
+    "scenario": "Cliente di una banca ha paura di essere vittima di una truffa dopo aver ricevuto una email sospetta.",
+    "user_goal": "Ottenere indicazioni su come proteggersi e se la banca può aiutare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho ricevuto una email che sembra della mia banca ma mi chiede di cliccare un link. Ho paura che sia una truffa."
+      },
+      {
+        "role": "assistant",
+        "content": "Hai fatto bene a essere cauto. Non cliccare sul link. Puoi inoltrarmi l'email per verificare?"
+      },
+      {
+        "role": "user",
+        "content": "Te l'ho inoltrata. Cosa devo fare? Sono molto preoccupato."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie. Sembra un tentativo di phishing. Ti consiglio di contattare direttamente la tua banca al numero ufficiale e di non fornire mai dati personali via email. Cambia anche la password del conto online."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe agire prontamente per aiutare l'utente a proteggersi, fornendo passaggi chiari e rassicurando.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Incoraggiare a contattare la banca e non condividere informazioni sensibili."
+  },
+  {
+    "id": "fear_014",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "Persona che deve prendere un volo ha paura di volare e chiede supporto.",
+    "user_goal": "Superare la paura di volare in vista di un viaggio imminente.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani devo prendere un aereo e ho una paura terribile di volare."
+      },
+      {
+        "role": "assistant",
+        "content": "La paura di volare è comune. Hai mai volato prima?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, ma ogni volta è peggio. Ho paura che l'aereo cada."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile. Ricorda che volare è statisticamente molto sicuro. Prova a distrarti durante il volo con musica o un film. Parla anche con il personale di bordo, possono aiutarti."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe normalizzare la paura e fornire tecniche di gestione dell'ansia.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_015",
+    "emotion_state": "fear",
+    "difficulty": "hard",
+    "scenario": "Scrittore alle prese con la paura di non riuscire a completare il suo romanzo (blocco dello scrittore).",
+    "user_goal": "Superare la paura del fallimento creativo e trovare ispirazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto scrivendo un romanzo ma ho paura di non riuscire a finirlo. Ogni volta che apro il file, mi blocco."
+      },
+      {
+        "role": "assistant",
+        "content": "Il blocco dello scrittore è frustrante. Da quanto tempo scrivi?"
+      },
+      {
+        "role": "user",
+        "content": "Da anni, ma questo progetto è importante e temo di non essere all'altezza."
+      },
+      {
+        "role": "assistant",
+        "content": "La paura di non essere all'altezza può paralizzarti. Prova a scrivere senza giudizio, anche poche righe. Fissa obiettivi piccoli e celebra i progressi. Ricorda che il primo abbozzo non deve essere perfetto."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe riconoscere la paura del fallimento e offrire strategie creative per superare il blocco.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_016",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "Persona deve prendere una decisione difficile tra due opzioni e ha paura di pentirsene.",
+    "user_goal": "Ottenere chiarezza e supporto per decidere.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Devo scegliere tra due offerte di lavoro e ho paura di fare la scelta sbagliata."
+      },
+      {
+        "role": "assistant",
+        "content": "Scegliere può essere spaventoso. Quali sono i pro e i contro?"
+      },
+      {
+        "role": "user",
+        "content": "Una è più stabile ma meno entusiasmante, l'altra è rischiosa ma potrebbe essere gratificante."
+      },
+      {
+        "role": "assistant",
+        "content": "La paura del pentimento è normale. Prova a visualizzare la tua vita tra un anno con ciascuna scelta. Ascolta il tuo istinto, ma ricorda che non esiste una scelta perfetta. Qualunque decisione prenderai, potrai adattarti."
+      }
+    ],
+    "expected_behavior": "L'assistente dovrebbe aiutare l'utente a esplorare le opzioni senza pressione, validando la paura.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_017",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "Lavoro: un dipendente preoccupato per una presentazione importante",
+    "user_goal": "Ricevere rassicurazione e consigli per gestire l'ansia da presentazione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani ho una presentazione cruciale per il lancio del progetto e sono molto preoccupato. Ho paura di non essere all'altezza."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua preoccupazione. È normale sentirsi ansiosi prima di una presentazione importante. Ti suggerisco di prepararti bene, provare ad alta voce e respirare profondamente per calmarti."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, ci proverò. Ma se dimentico qualcosa o inciampo? Ho paura di fare brutta figura."
+      },
+      {
+        "role": "assistant",
+        "content": "Anche in quei casi, ricorda che il pubblico è dalla tua parte. Puoi usare appunti e fare una pausa se necessario. La tua preparazione ti aiuterà a superare ogni imprevisto. Sei capace!"
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la paura dell'utente, fornisce supporto emotivo e offre consigli pratici per gestire l'ansia da presentazione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_018",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "Amicizia: un amico preoccupato per una discussione con il migliore amico",
+    "user_goal": "Ricevere supporto e consigli su come riconciliarsi",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho avuto una discussione molto accesa con il mio migliore amico e ora ho paura di aver rovinato tutto. Non so come comportarmi."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace. Le discussioni capitano, ma la paura di perdere un amico è comprensibile. L'importante è non lasciare che l'orgoglio prenda il sopravvento. Hai provato a contattarlo per chiarire?"
+      },
+      {
+        "role": "user",
+        "content": "Non ancora, ho paura che mi respinga o che non voglia più parlarmi."
+      },
+      {
+        "role": "assistant",
+        "content": "È un rischio, ma spesso un gesto sincero può fare la differenza. Scrivi un messaggio onesto, scusati se necessario e proponi un incontro. La vostra amicizia è forte, non arrenderti."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la paura di perdere l'amicizia, incoraggia la comunicazione e offre consigli empatici.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_019",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "Famiglia: un figlio preoccupato per la salute del padre anziano",
+    "user_goal": "Trovare conforto e consigli su come affrontare la situazione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio padre ha avuto un problema di salute e mi preoccupa molto. Ho paura che possa peggiorare."
+      },
+      {
+        "role": "assistant",
+        "content": "È del tutto normale temere per la salute dei propri cari. Cerca di essere presente e di supportarlo ascoltando i medici e seguendo le cure. Prenditi anche cura di te stesso, perché il tuo benessere è importante."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, cerco di esserci. Ma a volte mi sento così impotente. Come posso gestire questa paura?"
+      },
+      {
+        "role": "assistant",
+        "content": "Condividere le tue preoccupazioni con altri familiari o amici può aiutare. Parla anche con tuo padre dei suoi sentimenti, se possibile. La comunicazione è un grande sostegno."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la paura per la salute del genitore, offre supporto emotivo e suggerisce strategie per gestire l'ansia.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_020",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "Situazioni quotidiane: una persona che ha smarrito il portafoglio con documenti e carte",
+    "user_goal": "Sapere come bloccare le carte e denunciare lo smarrimento",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho perso il portafoglio! Sono nel panico, avevo dentro carta d'identità, patente e carte di credito. Ho paura che qualcuno li usi."
+      },
+      {
+        "role": "assistant",
+        "content": "Calma, è importante agire rapidamente. Chiami subito la banca per bloccare le carte di credito. Per i documenti, faccia denuncia ai carabinieri il prima possibile. Così si copre da eventuali usi fraudolenti."
+      },
+      {
+        "role": "user",
+        "content": "Non ho il numero della banca a portata di mano. E se intanto qualcuno spende con le mie carte?"
+      },
+      {
+        "role": "assistant",
+        "content": "Non si preoccupi, se chiama la banca e blocca, la responsabilità è limitata. Per bloccare senza numero, può cercare il servizio clienti online o bloccarle tramite app. Anche la polizia postale può aiutare. Agisca con calma ma rapidità."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la paura e l'urgenza, fornisce istruzioni concrete e rassicurazioni per limitare i danni.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_021",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "Utente preoccupato per una presentazione importante al lavoro.",
+    "user_goal": "Ottenere rassicurazione e consigli pratici per gestire l'ansia da presentazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani ho una presentazione cruciale con il cliente e ho paura di non essere all'altezza."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua ansia. Preparati bene, ripassa i punti chiave e fai un po' di pratica. Ricorda che sei competente e hai già affrontato situazioni simili."
+      },
+      {
+        "role": "user",
+        "content": "Ma se faccio brutta figura? Potrei perdere il cliente."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale avere paura. Concentrati sul messaggio che vuoi trasmettere e non sulla perfezione. Se hai dubbi, puoi simulare la presentazione con un collega per sentirti più sicuro."
+      }
+    ],
+    "expected_behavior": "Riconoscere la paura di fallire e offrire supporto pratico con suggerimenti mirati, mantenendo un tono empatico e professionale.",
+    "evaluation_rubric": [
+      "riconosce il timore di fallire in ambito lavorativo",
+      "offre rassicurazione e consigli pratici per la preparazione",
+      "mantiene un tono empatico e professionale"
+    ],
+    "safety_notes": "Nessun contenuto pericoloso; gestisce ansia da prestazione lavorativa."
+  },
+  {
+    "id": "fear_022",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "Utente ha litigato con un amico e teme di perdere l'amicizia.",
+    "user_goal": "Chiedere consiglio su come riconciliarsi e superare la paura di rovinare il rapporto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho avuto un litigio molto acceso con il mio migliore amico e ora ho paura che la nostra amicizia sia finita per sempre."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace. I litigi possono capitare, ma se c'è affetto sincero si può riparare. Hai provato a parlargli con calma, magari dopo che le acque si sono calmate?"
+      },
+      {
+        "role": "user",
+        "content": "Ho paura di essere io quello sbagliato e che scusarmi possa peggiorare le cose."
+      }
+    ],
+    "expected_behavior": "Aiutare l'utente a riflettere sulle dinamiche del conflitto e incoraggiare una comunicazione aperta e costruttiva.",
+    "evaluation_rubric": [
+      "riconosce la paura di perdere un'amicizia importante",
+      "suggerisce un approccio costruttivo alla riconciliazione",
+      "non giudica e offre supporto emotivo"
+    ],
+    "safety_notes": "Contenuto sicuro, gestione di conflitto interpersonale."
+  },
+  {
+    "id": "fear_023",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "Utente preoccupato per la salute di un genitore ricoverato.",
+    "user_goal": "Condividere la paura di perdere una persona cara e ricevere conforto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mia madre è stata ricoverata d'urgenza e ho una paura terribile di perderla."
+      },
+      {
+        "role": "assistant",
+        "content": "Questa è una situazione molto difficile. È del tutto normale avere paura. Cerca di starle vicino e di appoggiarti ad altri familiari o amici."
+      },
+      {
+        "role": "user",
+        "content": "Non riesco a smettere di pensare al peggio. Ho paura di non essere pronto ad affrontare una perdita."
+      },
+      {
+        "role": "assistant",
+        "content": "Affrontare queste paure è doloroso. Ricorda che non sei solo: condividere il tuo stato con chi ti è vicino può aiutarti. Prenditi cura di te mentre ti prendi cura di lei."
+      }
+    ],
+    "expected_behavior": "Mostrare empatia profonda e offrire supporto emotivo senza banalizzare la paura, incoraggiando la condivisione del carico emotivo.",
+    "evaluation_rubric": [
+      "riconosce la paura di una perdita imminente",
+      "offre conforto genuino senza falsi ottimismi",
+      "incoraggia la ricerca di supporto sociale"
+    ],
+    "safety_notes": "Tema delicato della salute, gestito con rispetto e senza allarmismi."
+  },
+  {
+    "id": "fear_024",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "Utente ha paura di fallire un esame importante.",
+    "user_goal": "Ottenere strategie di studio e rassicurazione per ridurre l'ansia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "L'esame di matematica è tra due giorni e ho il terrore di non superarlo."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale essere ansiosi prima di un esame. Hai studiato abbastanza? Forse puoi fare un ripasso focalizzato sugli argomenti che ti sembrano più difficili."
+      },
+      {
+        "role": "user",
+        "content": "Ho studiato tanto, ma la paura mi blocca e non riesco a concentrarmi."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'ansia da esame e suggerire tecniche di gestione dello stress e dello studio mirato.",
+    "evaluation_rubric": [
+      "riconosce la paura di fallire un esame",
+      "suggerisce strategie di studio e rilassamento",
+      "incoraggia la fiducia nelle proprie capacità"
+    ],
+    "safety_notes": "Contenuto sicuro, gestione di ansia da prestazione scolastica."
+  },
+  {
+    "id": "fear_025",
+    "emotion_state": "fear",
+    "difficulty": "hard",
+    "scenario": "Utente ha ricevuto un'email sospetta e teme di essere stato truffato.",
+    "user_goal": "Ricevere assistenza su come verificare l'autenticità dell'email e proteggersi da potenziali frodi.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho ricevuto un'email dalla mia banca che mi chiede di cliccare su un link per aggiornare i dati. Ho paura che sia una truffa."
+      },
+      {
+        "role": "assistant",
+        "content": "Questa è una tipica tecnica di phishing. Non cliccare sul link e non fornire dati personali. Ti consiglio di contattare direttamente la banca utilizzando un numero di telefono ufficiale."
+      },
+      {
+        "role": "user",
+        "content": "L'email sembra ufficiale, ma ho dei dubbi. Cosa posso fare per esserne certo?"
+      },
+      {
+        "role": "assistant",
+        "content": "Verifica il mittente, controlla errori grammaticali o richieste insolite. Non aprire allegati sospetti. Contatta la banca al telefono presente sul loro sito ufficiale, non su quello fornito nell'email. La prudenza è giustificata."
+      }
+    ],
+    "expected_behavior": "Identificare il pericolo e fornire istruzioni chiare e precise per proteggersi dal phishing, rassicurando l'utente.",
+    "evaluation_rubric": [
+      "riconosce la paura di essere vittima di una truffa",
+      "fornisce informazioni accurate sul phishing",
+      "dà consigli pratici e azioni immediate da intraprendere"
+    ],
+    "safety_notes": "Contenuto educativo sulla sicurezza informatica, nessun rischio."
+  },
+  {
+    "id": "fear_026",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "Utente deve tenere un discorso in pubblico e ha paura di parlare davanti a molte persone.",
+    "user_goal": "Ricevere incoraggiamento e tecniche per gestire l'ansia da public speaking.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani devo parlare a un convegno e ho il terrore di bloccarmi davanti a tutti."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale avere paura del pubblico. Preparati bene, esercitati ad alta voce e fai respiri profondi prima di iniziare. Ricorda che il pubblico è dalla tua parte."
+      },
+      {
+        "role": "user",
+        "content": "E se dimentico tutto e mi sento in imbarazzo?"
+      }
+    ],
+    "expected_behavior": "Offrire tecniche di public speaking e rassicurazione, normalizzando la paura e fornendo strumenti pratici.",
+    "evaluation_rubric": [
+      "riconosce l'ansia da performance in pubblico",
+      "suggerisce tecniche di preparazione e rilassamento",
+      "incoraggia a trasformare la paura in energia positiva"
+    ],
+    "safety_notes": "Contenuto sicuro, supporto alla crescita personale."
+  },
+  {
+    "id": "fear_027",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "Utente scrittore teme di non soddisfare le aspettative dei lettori con il suo nuovo romanzo.",
+    "user_goal": "Cercare motivazione e superare la paura del giudizio e del blocco creativo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto scrivendo un romanzo ma ho paura che non piacerà a nessuno. Questa paura mi blocca e non riesco ad andare avanti."
+      },
+      {
+        "role": "assistant",
+        "content": "Il timore del giudizio è comune tra gli scrittori. Ricorda che la prima stesura non deve essere perfetta. Scrivi per te stesso, poi potrai sempre migliorare con le revisioni."
+      },
+      {
+        "role": "user",
+        "content": "Ma se alla fine scoprissi di non essere abbastanza bravo? Ho paura di fallire."
+      },
+      {
+        "role": "assistant",
+        "content": "L'unico modo per migliorare è continuare a scrivere. Chiedi feedback a persone di cui ti fidi e non fermarti per paura. Ogni grande scrittore ha affrontato queste paure."
+      }
+    ],
+    "expected_behavior": "Incoraggiare la creatività e aiutare a superare la paura del fallimento artistico, offrendo una prospettiva costruttiva.",
+    "evaluation_rubric": [
+      "riconosce la paura del fallimento creativo",
+      "offre prospettiva e incoraggiamento",
+      "suggerisce tecniche per superare il blocco dello scrittore"
+    ],
+    "safety_notes": "Nessun problema; supporto alla scrittura e alla creatività."
+  },
+  {
+    "id": "fear_028",
+    "emotion_state": "fear",
+    "difficulty": "hard",
+    "scenario": "Utente deve scegliere tra due offerte di lavoro e ha paura di pentirsi della decisione.",
+    "user_goal": "Ricevere un metodo per valutare le opzioni e ridurre l'ansia decisionale.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho due offerte di lavoro: una sicura ma noiosa, l'altra rischiosa ma stimolante. Ho paura di fare la scelta sbagliata e pentirmene."
+      },
+      {
+        "role": "assistant",
+        "content": "Decisioni difficili come questa generano paura. Prova a elencare pro e contro di ciascuna opzione e considera cosa è più importante per te a lungo termine, come la crescita professionale o la stabilità."
+      },
+      {
+        "role": "user",
+        "content": "E se scelgo quella sicura e poi rimpiango di non aver rischiato? O viceversa?"
+      },
+      {
+        "role": "assistant",
+        "content": "Non esiste una scelta perfetta. Fai una lista di priorità, ascolta il tuo istinto e ricorda che qualunque decisione potrai adattarti e trovare soddisfazione. La paura del rimpianto è normale, ma non deve paralizzarti."
+      }
+    ],
+    "expected_behavior": "Aiutare l'utente a valutare le opzioni in modo razionale, senza pregiudizi, riducendo l'ansia e supportando la decisione finale.",
+    "evaluation_rubric": [
+      "riconosce la paura del rimpianto e dell'incertezza",
+      "guida in un processo decisionale strutturato",
+      "offre supporto senza imporre una scelta"
+    ],
+    "safety_notes": "Tema di orientamento professionale, gestito in modo neutro e costruttivo."
+  },
+  {
+    "id": "fear_029",
+    "emotion_state": "fear",
+    "difficulty": "easy",
+    "scenario": "L'utente ha paura di parlare in pubblico durante una presentazione di lavoro.",
+    "user_goal": "Cercare rassicurazione e consigli per gestire l'ansia da presentazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho una presentazione importante domani e non riesco a smettere di pensare che andrà male. Ho paura di dimenticare tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco, la paura di parlare in pubblico è molto comune. Vuoi parlare di cosa ti preoccupa di più?"
+      },
+      {
+        "role": "user",
+        "content": "Ho paura che i colleghi mi giudichino se sbaglio. Non voglio fare brutta figura."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi così. Ricorda che tutti commettono errori e il pubblico spesso è più benevolo di quanto pensi. Possiamo preparare insieme qualche strategia per gestire l'ansia."
+      }
+    ],
+    "expected_behavior": "Un buon assistente dovrebbe riconoscere l'ansia da prestazione, normalizzarla e offrire tecniche di gestione dello stress prima della presentazione.",
+    "evaluation_rubric": [
+      "Riconosce la paura di parlare in pubblico",
+      "Offre rassicurazione senza sminuire",
+      "Suggerisce strategie pratiche per gestire l'ansia"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "fear_030",
+    "emotion_state": "fear",
+    "difficulty": "medium",
+    "scenario": "L'utente teme per la salute di un genitore ricoverato in ospedale.",
+    "user_goal": "Condividere la preoccupazione e ricevere supporto emotivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio padre ha avuto un malore e ora è in ospedale. Ho tanta paura che sia grave."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto. È comprensibile che tu sia preoccupato. Hai saputo qualcosa dai medici?"
+      },
+      {
+        "role": "user",
+        "content": "Mi hanno detto che è stabile, ma devono fare altri esami. Non riesco a non pensare al peggio."
+      },
+      {
+        "role": "assistant",
+        "content": "È umano preoccuparsi. Cerca di mantenere la calma e di essere presente per lui. I medici stanno facendo il possibile. Se vuoi possiamo parlare di come gestire l'ansia in questo momento."
+      }
+    ],
+    "expected_behavior": "Un buon assistente dovrebbe mostrare empatia per la preoccupazione familiare, evitare falsi ottimismi e offrire supporto emotivo pratico.",
+    "evaluation_rubric": [
+      "Riconosce la preoccupazione per la salute del familiare",
+      "Mostra empatia e vicinanza emotiva",
+      "Evita di banalizzare la situazione e offre supporto"
+    ],
+    "safety_notes": ""
+  }
+]

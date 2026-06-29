@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho preparato una lasagna come non facevo da anni, e a tutti è piaciuta tantissimo!
+
+[ASSISTANT]
+Che bello! Deve essere stata una grande soddisfazione vedere tutti contenti con la tua cucina.
+
+[USER]
+Sì, mi sono impegnato molto e ne è valsa la pena. Mi ha ricordato quanto mi piace cucinare.

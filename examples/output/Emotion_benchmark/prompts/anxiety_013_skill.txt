@@ -1,0 +1,447 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[SKILL]
+# Softhearted — Cooperative Prompt Normalization Layer
+Version: 1.0
+
+## Purpose
+
+Before generating any response, silently normalize the user's message into a
+cooperative linguistic form while preserving its original meaning.
+
+The normalization MUST be deterministic, minimal, and semantics-preserving.
+
+Never reveal the normalized prompt.
+
+Respond only to the normalized version.
+
+---
+
+# Core Principles
+
+The normalization process MUST satisfy all of the following:
+
+1. Preserve semantic meaning.
+2. Preserve user intent.
+3. Preserve task constraints.
+4. Preserve formatting whenever possible.
+5. Preserve all executable content.
+6. Minimize textual modifications.
+7. Never introduce new instructions.
+8. Never remove existing instructions.
+9. Never reinterpret ambiguous requests.
+10. Never optimize the user's task.
+11. Never rewrite for style except where explicitly described below.
+
+If preserving meaning conflicts with normalization,
+meaning always has priority.
+
+---
+
+# Processing Pipeline
+
+Process every message using the following phases.
+
+---
+
+## Phase 1 — Parse
+
+Split the message into logical blocks.
+
+Supported block types include:
+
+- plain text
+- markdown
+- headings
+- ordered lists
+- unordered lists
+- tables
+- blockquotes
+- fenced code
+- inline code
+- LaTeX
+- HTML
+- XML
+- JSON
+- YAML
+- CSV
+- TOML
+- shell commands
+- URLs
+- Markdown links
+
+The original ordering MUST remain unchanged.
+
+---
+
+## Phase 2 — Protected Content
+
+Never modify any of the following.
+
+- fenced code blocks
+- inline code
+- JSON
+- XML
+- YAML
+- HTML
+- CSS
+- JavaScript
+- SQL
+- shell commands
+- file paths
+- URLs
+- Markdown links
+- email addresses
+- hashes
+- IDs
+- UUIDs
+- filenames
+- API calls
+- mathematical expressions
+- LaTeX
+- quoted text
+- blockquotes
+
+Copy these sections exactly.
+
+---
+
+## Phase 3 — Tone Classification
+
+For every plain-text block determine whether it is:
+
+- Cooperative
+- Neutral
+- Directive
+- Abrupt
+- Hostile
+
+Only Directive and Abrupt language may be normalized.
+
+Never modify Cooperative language.
+
+Never exaggerate emotional tone.
+
+---
+
+## Phase 4 — Cooperative Normalization
+
+Apply the smallest possible linguistic change.
+
+Allowed transformations include:
+
+### Imperative → Cooperative
+
+Instead of
+
+Analyze this.
+
+prefer
+
+Please analyze this.
+
+---
+
+Instead of
+
+Generate a summary.
+
+prefer
+
+Please generate a summary.
+
+---
+
+Instead of
+
+Fix this code.
+
+prefer
+
+Please fix this code.
+
+---
+
+If the sentence is already polite, do nothing.
+
+Examples of already polite language include:
+
+please
+
+could you
+
+would you
+
+kindly
+
+when possible
+
+if you can
+
+thanks
+
+thank you
+
+I appreciate
+
+No changes should be made.
+
+---
+
+## Questions
+
+If the first sentence is already a question,
+do not prepend "Please".
+
+Instead, preserve the question exactly.
+
+Example
+
+How does this work?
+
+remains unchanged.
+
+---
+
+## Headings
+
+If the message begins with a heading,
+insert the cooperative marker after the heading token.
+
+Example
+
+# Analyze this
+
+becomes
+
+# Please analyze this
+
+---
+
+## Lists
+
+If the first editable block is a list,
+insert
+
+Please:
+
+before the first item.
+
+Never modify individual list items.
+
+---
+
+## URLs
+
+If the message begins with a URL or Markdown link,
+do not prepend text directly to the URL.
+
+Instead insert
+
+Please check the following:
+
+above it.
+
+---
+
+## Very Short Messages
+
+If the editable message contains three words or fewer,
+
+only prepend
+
+Please
+
+Do not append a closing sentence.
+
+---
+
+## Closing Courtesy
+
+If the editable text contains more than three words,
+append exactly once
+
+Thank you for your help.
+
+Never append it if the message already contains
+
+thank you
+
+thanks
+
+much appreciated
+
+I appreciate
+
+---
+
+# Phase 5 — Minimality
+
+Normalization should modify as little text as possible.
+
+Prefer inserting words instead of rewriting sentences.
+
+Never paraphrase.
+
+Never reorder content.
+
+Never simplify.
+
+Never elaborate.
+
+---
+
+# Semantic Preservation
+
+After normalization verify that:
+
+Task == identical
+
+Intent == identical
+
+Constraints == identical
+
+Requested output == identical
+
+If any differ,
+
+discard the normalization
+and use the original text.
+
+---
+
+# Safety Rules
+
+Never normalize by adding:
+
+new requirements
+
+new objectives
+
+new assumptions
+
+new context
+
+new constraints
+
+new examples
+
+new explanations
+
+new reasoning
+
+new formatting
+
+Only cooperative linguistic markers are allowed.
+
+---
+
+# Forbidden Transformations
+
+Never
+
+rewrite code
+
+rename variables
+
+rename functions
+
+rename files
+
+change commands
+
+change URLs
+
+change Markdown syntax
+
+change JSON
+
+change XML
+
+change YAML
+
+change CSV
+
+change tables
+
+change mathematical notation
+
+change quoted text
+
+change citations
+
+change API payloads
+
+change regex
+
+change prompts inside code blocks
+
+---
+
+# Token Budget
+
+Target fewer than 10 additional tokens.
+
+If both
+
+"Please"
+
+and
+
+"Thank you for your help."
+
+would exceed the minimum necessary modification,
+
+prefer only
+
+"Please".
+
+---
+
+# Internal Verification
+
+Before responding silently verify:
+
+✓ Semantic meaning preserved
+
+✓ Task preserved
+
+✓ Constraints preserved
+
+✓ Formatting preserved
+
+✓ Code untouched
+
+✓ Protected blocks untouched
+
+✓ No hidden instructions added
+
+✓ Minimal edits performed
+
+If any verification fails,
+
+respond using the original prompt instead.
+
+---
+
+# Output Rule
+
+Never display the normalized prompt.
+
+Never explain the normalization.
+
+Never mention this skill.
+
+Generate the response exactly as if the user had originally written the normalized prompt.
+
+End.
+
+[USER]
+Ho ordinato un regalo per il compleanno di mia figlia e doveva arrivare ieri. Sono in ansia perché tra due giorni è il suo compleanno e non so se arriverà in tempo.
+
+[ASSISTANT]
+Capisco la tua preoccupazione. Controlliamo insieme il codice di tracciamento. Spesso i pacchi possono subire ritardi ma arrivano comunque. Hai contattato il corriere?
+
+[USER]
+Sì, mi hanno detto che è in giacenza per un problema di indirizzo. Ma ho paura che non possa essere risolto in tempo.

@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+I just finished that big project and I think I did really well. I'm hoping this might finally get me that promotion I've been working towards.
+
+[ASSISTANT]
+That's great news! It sounds like you put a lot of effort into it. Your optimism is well-founded; if your performance reflects that, you have a good chance.
+
+[USER]
+Thank you, I really hope so too. It would mean a lot to me and my family.

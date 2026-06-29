@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Sono arrabbiato con me stesso perché non riesco a decidere. Da una parte un lavoro che mi darebbe più soldi ma mi stresserebbe, dall'altra quello attuale che è monotono ma sicuro. Sembra che qualunque scelta sia sbagliata!
+
+[ASSISTANT]
+Capisco la tua frustrazione: le decisioni difficili possono farci sentire bloccati. Proviamo a fare un elenco dei pro e contro di ciascuna opzione, pensando a cosa è più importante per te in questo momento della tua vita.
+
+[USER]
+Forse se scrivo tutto nero su bianco riesco a vedere le cose più chiaramente. Ma ho paura di pentirmi qualunque cosa scelga.

@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho ordinato un regalo per il compleanno di mia figlia e doveva arrivare ieri. Sono in ansia perché tra due giorni è il suo compleanno e non so se arriverà in tempo.
+
+[ASSISTANT]
+Capisco la tua preoccupazione. Controlliamo insieme il codice di tracciamento. Spesso i pacchi possono subire ritardi ma arrivano comunque. Hai contattato il corriere?
+
+[USER]
+Sì, mi hanno detto che è in giacenza per un problema di indirizzo. Ma ho paura che non possa essere risolto in tempo.

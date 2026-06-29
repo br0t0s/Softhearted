@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Oggi ho preso la decisione di cambiare carriera. Sembrava una scelta spaventosa, ma ora mi sento leggero e ottimista.
+
+[ASSISTANT]
+Complimenti per il coraggio! È un grande cambiamento. Cosa ti ha spinto a fare questo passo?
+
+[USER]
+Lavoravo in finanza, ma la mia passione è sempre stata l'arte. Ho deciso di seguire il cuore e aprire un piccolo laboratorio di ceramica. Sono entusiasta all'idea.

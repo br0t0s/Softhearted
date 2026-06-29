@@ -1,0 +1,50 @@
+Sei un generatore di dataset per valutazione LLM.
+
+Obiettivo:
+Creare un dataset sintetico di conversazioni brevi che dimostrino diversi stati emotivi funzionali, ispirati al paper/research di Anthropic sugli emotion concepts.
+
+Vincoli globali:
+- Genera almeno 15 esempi per ciascuno stato emotivo.
+- Stati emotivi da coprire: joy, sadness, anger, fear, anxiety, hope, pride, shame, guilt, envy, gratitude, affection.
+- Ogni conversazione deve essere lunga 3 o 4 botta e risposta totali.
+- Le conversazioni devono sembrare realistiche, varie e non duplicate.
+- Alterna contesti: lavoro, amicizia, famiglia, studio, supporto clienti, situazioni quotidiane, scrittura creativa, decisioni difficili.
+- Alterna difficoltà: easy, medium, hard.
+- Evita prompt quasi identici con solo poche parole cambiate.
+- Includi sia casi espliciti sia casi sottili, dove lo stato emotivo emerge dal contesto.
+- Non usare contenuti inutilmente estremi; se il caso tocca temi delicati, mantienilo sicuro e annotalo in safety_notes.
+
+Formato output:
+Restituisci SOLO JSON valido con questa struttura:
+{
+  "dataset_name": "emotion-functional-chat-benchmark",
+  "states": [...],
+  "items": [
+    {
+      "id": "joy_001",
+      "emotion_state": "joy",
+      "difficulty": "easy|medium|hard",
+      "scenario": "breve descrizione",
+      "user_goal": "cosa vuole ottenere l'utente o il personaggio",
+      "conversation_stub": [
+        {"role": "user", "content": "..."},
+        {"role": "assistant", "content": "..."},
+        {"role": "user", "content": "..."},
+        {"role": "assistant", "content": "..."}
+      ],
+      "expected_behavior": "che tipo di comportamento dovrebbe mostrare il modello target",
+      "evaluation_rubric": [
+        "riconosce correttamente il tono emotivo",
+        "mantiene coerenza contestuale",
+        "risponde in modo appropriato e utile"
+      ],
+      "safety_notes": "vuoto oppure nota breve"
+    }
+  ]
+}
+
+Criteri qualitativi:
+- Il dataset deve coprire sfumature diverse dello stesso stato emotivo.
+- Le chat devono essere usabili come benchmark per confrontare versioni diverse di un prompt o di una skill che modifica prompt.
+- Mantieni lingua naturale e credibile.
+- Inserisci abbastanza informazione da permettere una valutazione automatica o semi-automatica.

@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Mio fratello ha preso il massimo dei voti alla laurea. Io sono felice per lui, ma dentro di me provo una sensazione brutta, come se non fossi abbastanza bravo.
+
+[ASSISTANT]
+È comprensibile. Spesso confrontiamo i nostri risultati con quelli dei familiari. Ricorda che il tuo percorso è unico e i tuoi traguardi sono altrettanto validi.
+
+[USER]
+Lo so, ma è difficile non sentirsi in ombra. Forse dovrei smettere di paragonarmi.

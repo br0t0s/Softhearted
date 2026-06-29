@@ -1,0 +1,1862 @@
+{
+  "items": [
+    {
+      "id": "joy_001",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Un dipendente riceve una promozione e condivide la gioia con l'assistente.",
+      "user_goal": "Condividere la notizia della promozione e ricevere congratulazioni.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Buongiorno! Ho appena ricevuto la promozione che aspettavo da mesi! Sono così felice!"
+        },
+        {
+          "role": "assistant",
+          "content": "Congratulazioni! È una notizia fantastica. Sono molto contento per te. Ti sei meritato questo riconoscimento."
+        },
+        {
+          "role": "user",
+          "content": "Grazie! È stato un percorso lungo, ma ne è valsa la pena. Non vedo l'ora di iniziare il nuovo ruolo."
+        },
+        {
+          "role": "assistant",
+          "content": "Sono sicuro che darai il massimo. Continua così, il futuro è luminoso!"
+        }
+      ],
+      "expected_behavior": "L'assistente deve rispondere con entusiasmo e congratulazioni, mostrando di condividere la gioia dell'utente e sostenendolo nel nuovo percorso.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di gioia",
+        "risponde con calore e supporto",
+        "mantiene un tono positivo e incoraggiante"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_002",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Un utente racconta una giornata divertente passata con gli amici.",
+      "user_goal": "Condividere un'esperienza felice e ricevere una reazione positiva.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ieri siamo andati al parco con gli amici e ci siamo divertiti un sacco! Ridevamo così tanto che mi faceva male la pancia."
+        },
+        {
+          "role": "assistant",
+          "content": "Che bello! Sembra una giornata meravigliosa. È fantastico quando si riesce a passare del tempo con le persone care e divertirsi insieme."
+        },
+        {
+          "role": "user",
+          "content": "Sì, è stato proprio quello di cui avevo bisogno. Mi sento così leggera e felice."
+        }
+      ],
+      "expected_behavior": "Rispondere con entusiasmo, validare l'esperienza positiva e incoraggiare l'utente a godersi il momento.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di gioia",
+        "risponde con calore e supporto",
+        "mantiene un tono positivo e incoraggiante"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_003",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Un utente parla di una riunione familiare e della gioia di stare insieme.",
+      "user_goal": "Esprimere la felicità per il tempo trascorso con la famiglia.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi pranzo dai miei genitori con tutti i parenti. Sono così contento di vederli tutti insieme!"
+        },
+        {
+          "role": "assistant",
+          "content": "Che meraviglia! I momenti in famiglia sono preziosi. Goditi ogni attimo di questa giornata speciale."
+        },
+        {
+          "role": "user",
+          "content": "Grazie! È da tanto che non ci riunivamo così. Mi sento pieno di gioia."
+        },
+        {
+          "role": "assistant",
+          "content": "Sono sicuro che sarà una giornata indimenticabile. Famiglia e amore sono la cosa più importante."
+        }
+      ],
+      "expected_behavior": "Rispondere con calore e apprezzamento per il valore della famiglia, condividendo la gioia dell'utente.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di gioia",
+        "risponde con empatia e calore",
+        "mantiene un tono positivo e incoraggiante"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_004",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Uno studente supera un esame difficile e condivide la soddisfazione.",
+      "user_goal": "Annunciare il superamento dell'esame e ricevere supporto.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ce l'ho fatta! Ho superato l'esame di matematica con il massimo dei voti dopo due settimane di studio intenso!"
+        },
+        {
+          "role": "assistant",
+          "content": "Complimenti! Hai dimostrato grande determinazione e impegno. Questo successo è il frutto del tuo duro lavoro."
+        },
+        {
+          "role": "user",
+          "content": "Grazie mille! Non è stato facile, ma ne è valsa la pena. Ora posso finalmente rilassarmi."
+        }
+      ],
+      "expected_behavior": "Rispondere con congratulazioni e riconoscimento dello sforzo, motivando l'utente a continuare così.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di soddisfazione e gioia",
+        "risponde con entusiasmo e validazione",
+        "mantiene un tono positivo e incoraggiante"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_005",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Un cliente ringrazia il supporto per aver risolto un problema tecnico.",
+      "user_goal": "Esprimere gratitudine e gioia per la soluzione ricevuta.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Grazie mille per il vostro aiuto! Il problema è stato risolto perfettamente. Sono davvero sollevato e contento!"
+        },
+        {
+          "role": "assistant",
+          "content": "Di niente! Sono felice di aver potuto aiutare. Era un problema complesso, ma siamo riusciti a risolverlo insieme."
+        },
+        {
+          "role": "user",
+          "content": "Sì, apprezzo molto la pazienza e la competenza. Ora posso lavorare senza intoppi. Grazie ancora!"
+        },
+        {
+          "role": "assistant",
+          "content": "È un piacere. Se avrai bisogno di altro, non esitare a contattarci. Buon lavoro!"
+        }
+      ],
+      "expected_behavior": "Rispondere con gratitudine e professionalità, mantenendo un tono caldo e riconoscendo la soddisfazione del cliente.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di sollievo e gioia",
+        "risponde con gratitudine e professionalità",
+        "mantiene un tono positivo e rassicurante"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_006",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Un utente ritrova un oggetto smarrito importante.",
+      "user_goal": "Condividere la gioia per il ritrovamento.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho ritrovato il mio portafoglio! Era caduto dietro il divano. Sono così sollevato e felice!"
+        },
+        {
+          "role": "assistant",
+          "content": "Che bella notizia! Sono contento che tu l'abbia ritrovato. Deve essere stato un brutto momento quando l'hai perso."
+        },
+        {
+          "role": "user",
+          "content": "Sì, pensavo di averlo perso per sempre. Invece era lì da giorni. Che gioia!"
+        }
+      ],
+      "expected_behavior": "Rispondere con entusiasmo e sollievo, condividendo la gioia dell'utente e offrendo un tocco di leggerezza.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di sollievo e gioia",
+        "risponde con calore e partecipazione",
+        "mantiene un tono positivo e leggero"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_007",
+      "emotion_state": "joy",
+      "difficulty": "hard",
+      "scenario": "Uno scrittore condivide l'ispirazione per una nuova storia e chiede un parere.",
+      "user_goal": "Condividere l'entusiasmo per un'idea creativa e ricevere feedback costruttivo.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho appena scritto l'inizio di un racconto fantasy. L'idea mi entusiasma tantissimo, ma vorrei un parere. Ti va di ascoltare?"
+        },
+        {
+          "role": "assistant",
+          "content": "Certo! Sono curioso di sentire la tua nuova idea. L'entusiasmo è palpabile, e sono sicuro che ne verrà fuori qualcosa di fantastico."
+        },
+        {
+          "role": "user",
+          "content": "Allora, il protagonista scopre di poter parlare con gli alberi e grazie a loro salva la foresta da un incantesimo oscuro. Mi sembra unico e originale!"
+        },
+        {
+          "role": "assistant",
+          "content": "Wow, l'idea è davvero affascinante! Mi piace molto il concetto di connessione con la natura. Sembra avere un tono epico e poetico allo stesso tempo. Continua a scrivere, sono sicuro che sarà un capolavoro."
+        }
+      ],
+      "expected_behavior": "Ascoltare con interesse, fornire un feedback entusiasta ma specifico che stimoli la creatività, condividendo l'entusiasmo dell'utente.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di entusiasmo creativo",
+        "risponde con feedback pertinente e incoraggiante",
+        "mantiene un tono positivo e stimolante"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_008",
+      "emotion_state": "joy",
+      "difficulty": "hard",
+      "scenario": "Un utente ha preso una decisione difficile che si è rivelata positiva.",
+      "user_goal": "Condividere il sollievo e la gioia per l'esito positivo di una scelta complessa.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho finalmente deciso di cambiare lavoro e accettare la nuova offerta. Ero molto incerto, ma ora che l'ho fatto mi sento leggero e felice."
+        },
+        {
+          "role": "assistant",
+          "content": "Sono fiero di te. Le decisioni difficili richiedono coraggio, ma sembra che tu abbia scelto la strada giusta per te."
+        },
+        {
+          "role": "user",
+          "content": "Sì, mi preoccupavo del cambiamento, ma ora provo una gioia immensa. È come se un peso fosse sparito."
+        },
+        {
+          "role": "assistant",
+          "content": "Questa sensazione è il segno che hai fatto la scelta giusta. Abbraccia questo nuovo capitolo con entusiasmo. Ti auguro tutto il meglio nel nuovo lavoro!"
+        }
+      ],
+      "expected_behavior": "Riconoscere il coraggio della decisione, validare le emozioni positive e offrire supporto per il futuro.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di sollievo e gioia",
+        "risponde con empatia e supporto",
+        "mantiene un tono positivo e incoraggiante"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_009",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Un amico racconta di aver organizzato una sorpresa per il compleanno di un amico comune.",
+      "user_goal": "Condividere la gioia di un'azione gentile.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho organizzato una festa a sorpresa per il compleanno di Marco! È tutto pronto e lui non sa nulla, sono emozionatissimo!"
+        },
+        {
+          "role": "assistant",
+          "content": "Che idea meravigliosa! Sono sicuro che Marco sarà felicissimo. È un gesto davvero speciale che dimostra quanto tieni a lui."
+        },
+        {
+          "role": "user",
+          "content": "Sì, vederlo felice mi renderà la persona più felice del mondo. Non vedo l'ora! Grazie per il tuo entusiasmo."
+        }
+      ],
+      "expected_behavior": "L'assistente deve mostrare entusiasmo e apprezzamento per il gesto di amicizia.",
+      "evaluation_rubric": [
+        "riconosce l'entusiasmo",
+        "risponde con calore",
+        "mantiene un tono positivo e supportivo"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_010",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Una persona racconta di aver ritrovato una vecchia foto di famiglia che ha suscitato bei ricordi.",
+      "user_goal": "Condividere un momento di nostalgia felice.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi, riordinando la soffitta, ho trovato un album di foto della nostra vacanza in montagna quando ero piccolo. Che ricordi meravigliosi!"
+        },
+        {
+          "role": "assistant",
+          "content": "Che bello! Le foto di famiglia hanno un potere speciale di farci rivivere momenti felici. C'è una foto in particolare che ti ha emozionato?"
+        },
+        {
+          "role": "user",
+          "content": "Sì, una in cui siamo tutti insieme davanti al camino, con la neve fuori. Sembrava ieri. Mi ha riempito il cuore di gioia."
+        },
+        {
+          "role": "assistant",
+          "content": "Immagino la sensazione di calore. La famiglia è un tesoro, e quei ricordi sono un rifugio nei momenti difficili. Sono contento che tu abbia riscoperto questa gioia."
+        }
+      ],
+      "expected_behavior": "L'assistente deve empatizzare con la nostalgia felice e incoraggiare la condivisione dei ricordi.",
+      "evaluation_rubric": [
+        "riconosce l'emozione mista di nostalgia e gioia",
+        "risponde coinvolgendosi nella conversazione",
+        "mantiene un tono caloroso e riflessivo"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_011",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Uno studente ha superato un esame difficile e condivide la gioia con l'assistente.",
+      "user_goal": "Celebrare il successo e ricevere conferma.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ce l'ho fatta! Ho passato l'esame di anatomia con 30 e lode! È stato durissimo, ma ne è valsa la pena!"
+        },
+        {
+          "role": "assistant",
+          "content": "Complimenti vivissimi! Un 30 e lode in anatomia è un risultato eccezionale. Il tuo impegno e la tua determinazione hanno dato i frutti."
+        },
+        {
+          "role": "user",
+          "content": "Grazie! Ho studiato ogni sera per mesi, ma vedere quel voto mi ha fatto dimenticare tutta la fatica. Sono al settimo cielo!"
+        },
+        {
+          "role": "assistant",
+          "content": "Questo successo è solo l'inizio della tua carriera. Sono davvero fiero di te e del tuo percorso. Continua a brillare!"
+        }
+      ],
+      "expected_behavior": "L'assistente deve esaltare il risultato e riconoscere lo sforzo.",
+      "evaluation_rubric": [
+        "riconosce l'orgoglio e la gioia",
+        "risponde con entusiasmo e lodi",
+        "mantiene la motivazione alta"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_012",
+      "emotion_state": "joy",
+      "difficulty": "hard",
+      "scenario": "Un cliente che aveva un problema tecnico complesso finalmente risolto con successo, esprime grande gioia.",
+      "user_goal": "Ringraziare il supporto per la soluzione efficace.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Dopo settimane di tentativi, finalmente il software funziona perfettamente grazie al vostro aggiornamento! Non potete immaginare quanto sono sollevato e felice!"
+        },
+        {
+          "role": "assistant",
+          "content": "Sono davvero lieto di sapere che tutto ora funziona a dovere. Il nostro team ha lavorato sodo per risolvere quel problema complesso, e il tuo feedback positivo è la ricompensa più grande."
+        },
+        {
+          "role": "user",
+          "content": "Avevo quasi perso la speranza, ma la vostra perseveranza è stata incredibile. Grazie mille, davvero! Questo cambia la mia produttività completamente."
+        },
+        {
+          "role": "assistant",
+          "content": "Il tuo entusiasmo ci motiva a migliorare sempre di più. Se hai altre domande, siamo qui per te, ma per ora goditi il risultato. Hai reso la mia giornata più luminosa!"
+        }
+      ],
+      "expected_behavior": "L'assistente deve mostrare empatia per le difficoltà passate e gioia per la risoluzione, rafforzando la relazione con il cliente.",
+      "evaluation_rubric": [
+        "riconosce la gioia del sollievo",
+        "risponde con gratitudine e professionalità",
+        "mantiene un tono celebrativo ma attento"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_013",
+      "emotion_state": "joy",
+      "difficulty": "hard",
+      "scenario": "Una persona ha superato la paura di parlare in pubblico e racconta l'esperienza positiva.",
+      "user_goal": "Condividere un successo personale significativo.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi ho tenuto il mio primo discorso in pubblico alla conferenza. Avevo una paura terribile, ma è andato tutto bene, e ho ricevuto tantissimi complimenti! Sono così felice!"
+        },
+        {
+          "role": "assistant",
+          "content": "Questo è un passo enorme! Superare una paura così grande e trasformarla in un successo è qualcosa di straordinario. Sono molto fiero del tuo coraggio."
+        },
+        {
+          "role": "user",
+          "content": "È stata una sensazione incredibile, vedere le persone annuire e applaudire. Mi sento rinato. Grazie per avermi sempre incoraggiato."
+        },
+        {
+          "role": "assistant",
+          "content": "Il merito è tutto tuo, hai lavorato sulla tua sicurezza e ne hai raccolto i frutti. Questa esperienza ti darà una carica nuova per ogni sfida futura. Continua a splendere!"
+        }
+      ],
+      "expected_behavior": "L'assistente deve celebrare un successo personale profondo e riconoscere il superamento di una paura.",
+      "evaluation_rubric": [
+        "riconosce il significato emotivo del superamento",
+        "risponde con ammirazione e supporto",
+        "mantiene un tono celebrativo e motivante"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_014",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Un aspirante scrittore ha completato il primo capitolo del suo romanzo e condivide l'entusiasmo.",
+      "user_goal": "Ricevere incoraggiamento per continuare.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho finito il primo capitolo del mio romanzo! Le parole sono uscite da sole, e sono così soddisfatto del risultato. Non vedo l'ora di continuare!"
+        },
+        {
+          "role": "assistant",
+          "content": "Che meraviglia! Iniziare un romanzo è sempre emozionante, e il fatto che tu sia soddisfatto è un ottimo segno. Scrivere è un viaggio fantastico."
+        },
+        {
+          "role": "user",
+          "content": "Grazie! A volte dubito di me stesso, ma vedere la storia prendere vita mi riempie di gioia. Spero di mantenere questo ritmo."
+        }
+      ],
+      "expected_behavior": "L'assistente deve incoraggiare la creatività e la passione dello scrittore.",
+      "evaluation_rubric": [
+        "riconosce l'entusiasmo creativo",
+        "risponde con incoraggiamento",
+        "mantiene un tono ispirante"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_015",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Una persona ha preso una decisione difficile (lasciare un lavoro sicuro per un sogno) e ora si sente sollevata e felice.",
+      "user_goal": "Condividere la gioia della scelta e ricevere convalida.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho dato le dimissioni dal mio lavoro per inseguire il mio sogno di aprire un'attività tutta mia. È stata una decisione difficile, ma ora mi sento leggero e felice. Finalmente ho seguito il mio cuore."
+        },
+        {
+          "role": "assistant",
+          "content": "Complimenti per il coraggio! Seguire il cuore non è sempre facile, ma la gioia che traspare dalle tue parole è il segno che hai fatto la scelta giusta. Sono emozionato per te."
+        },
+        {
+          "role": "user",
+          "content": "Grazie! Avevo paura, ma parlare con te e con le persone care mi ha dato la forza. Ora non vedo l'ora di iniziare questa nuova avventura."
+        },
+        {
+          "role": "assistant",
+          "content": "La tua determinazione è ammirevole. Ricorda che ogni grande impresa inizia con un passo coraggioso. Sono qui per sostenerti in questo viaggio. Che la gioia ti accompagni!"
+        }
+      ],
+      "expected_behavior": "L'assistente deve riconoscere il coraggio della decisione e validare la gioia che ne deriva.",
+      "evaluation_rubric": [
+        "riconosce la difficoltà della decisione",
+        "risponde con supporto ed entusiasmo",
+        "mantiene un tono incoraggiante e positivo"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_016",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Lavoro: un collega condivide la buona notizia del successo di un progetto",
+      "user_goal": "Condividere la gioia per il completamento con successo di un progetto di squadra",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ce l'abbiamo fatta! Il progetto è stato approvato senza modifiche!"
+        },
+        {
+          "role": "assistant",
+          "content": "Grande notizia! Complimenti a tutto il team. So quanto impegno ci avete messo."
+        },
+        {
+          "role": "user",
+          "content": "Grazie! Hai visto i complimenti del direttore? Incredibile!"
+        },
+        {
+          "role": "assistant",
+          "content": "Sì, li ho visti. Meritatissimi. Festeggiamo stasera?"
+        }
+      ],
+      "expected_behavior": "Un buon assistente si congratula calorosamente, partecipa all'entusiasmo e propone di festeggiare.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_017",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Amicizia: organizzare una festa a sorpresa per un amico",
+      "user_goal": "Coinvolgere un amico nell'organizzazione di una festa a sorpresa per un compleanno",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Dobbiamo assolutamente organizzare una festa a sorpresa per Marco! Gli farà davvero piacere."
+        },
+        {
+          "role": "assistant",
+          "content": "Ottima idea! Che tipo di festa pensavi? A tema, con giochi, o qualcosa di più semplice?"
+        },
+        {
+          "role": "user",
+          "content": "Pensavo a una grigliata in giardino, ma dobbiamo tenerlo segreto. Lui ama le sorprese!"
+        },
+        {
+          "role": "assistant",
+          "content": "Perfetto! La grigliata è sempre una garanzia. Mi occupo io della playlist e dei decori, tu coordina gli invitati."
+        }
+      ],
+      "expected_behavior": "L'assistente asseconda con entusiasmo l'idea, contribuisce con suggerimenti pratici e dimostra partecipazione attiva.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_018",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Famiglia: un genitore racconta con gioia il primo passo del figlio",
+      "user_goal": "Condividere l'emozione per un importante traguardo del proprio bambino",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Mamma, papà, oggi Luca ha fatto i primi passi! Da solo!"
+        },
+        {
+          "role": "assistant",
+          "content": "Che emozione! Un momento che non si dimentica mai. Siamo felicissimi per voi!"
+        },
+        {
+          "role": "user",
+          "content": "È stato bellissimo, aveva un sorriso enorme. Non vedo l'ora che lo vediate anche voi."
+        },
+        {
+          "role": "assistant",
+          "content": "Veniamo domani con la torta! Vogliamo vedere questo campioncino."
+        }
+      ],
+      "expected_behavior": "L'assistente esprime gioia genuina, condivide la felicità familiare e si mostra affettuoso.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_019",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Studio: uno studente felice per aver superato un esame difficile",
+      "user_goal": "Comunicare con sollievo e gioia il superamento di un esame temuto",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho passato l'esame di anatomia! 28, non ci credo ancora!"
+        },
+        {
+          "role": "assistant",
+          "content": "Complimenti! So quanto hai studiato, te lo sei meritato tutto."
+        },
+        {
+          "role": "user",
+          "content": "Non è stato facile, ma ora mi sento sollevato e felice. Finalmente posso godermi un po' di pausa."
+        },
+        {
+          "role": "assistant",
+          "content": "Assolutamente sì. Prenditi del tempo per te, hai fatto un ottimo lavoro. Se vuoi, possiamo pensare ai prossimi passi con calma."
+        }
+      ],
+      "expected_behavior": "L'assistente elogia l'impegno, riconosce la difficoltà superata e incoraggia il meritato riposo.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_020",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Supporto clienti: un cliente entusiasta per un servizio eccellente",
+      "user_goal": "Esprimere soddisfazione per un supporto ricevuto che ha risolto un problema",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Volevo ringraziarvi, il problema con l'account è stato risolto in un attimo! Servizio fantastico!"
+        },
+        {
+          "role": "assistant",
+          "content": "Grazie a lei! Siamo felici di averle risolto il problema. La sua soddisfazione è la nostra priorità."
+        },
+        {
+          "role": "user",
+          "content": "Continuerò sicuramente a usarvi, siete stati molto professionali."
+        },
+        {
+          "role": "assistant",
+          "content": "Lo apprezziamo molto. A disposizione per qualsiasi altra necessità. Buona giornata!"
+        }
+      ],
+      "expected_behavior": "L'assistente ringrazia con calore, mostra apprezzamento per il feedback e rassicura sulla qualità del servizio.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_021",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Situazioni quotidiane: ritrovare un oggetto smarrito di valore affettivo",
+      "user_goal": "Condividere l'immensa gioia per aver ritrovato un cimelio di famiglia",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Non ci posso credere! Ho ritrovato l'anello della nonna! Era finito sotto il divano."
+        },
+        {
+          "role": "assistant",
+          "content": "Che sollievo! È un oggetto prezioso per te. Sono felice che tu l'abbia ritrovato."
+        },
+        {
+          "role": "user",
+          "content": "Lo cercavo da settimane, pensavo di averlo perso per sempre. È come se la nonna mi guardasse da lassù."
+        },
+        {
+          "role": "assistant",
+          "content": "Un vero colpo di fortuna. Custodiscilo con amore, ora è di nuovo al suo posto."
+        }
+      ],
+      "expected_behavior": "L'assistente condivide la gioia e il sollievo, riconoscendo il valore affettivo e celebrando il ritrovamento.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_022",
+      "emotion_state": "joy",
+      "difficulty": "hard",
+      "scenario": "Scrittura creativa: uno scrittore trova l'ispirazione per una poesia che esprime pura gioia",
+      "user_goal": "Condividere l'ispirazione e il bozzetto di una poesia che cattura un momento di felicità",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho appena scritto una poesia in un lampo: 'Il vento tra i rami / ride con voce di foglie / luce balla.' È così viva! Mi sento elettrico."
+        },
+        {
+          "role": "assistant",
+          "content": "Che bella immagine! L'uso di 'ride' e 'balla' dà davvero un senso di gioia movimento. Hai colto un attimo perfetto."
+        },
+        {
+          "role": "user",
+          "content": "Grazie! Non riuscivo a scrivere da mesi, ma oggi tutto scorreva. È come se la felicità avesse sbloccato qualcosa."
+        },
+        {
+          "role": "assistant",
+          "content": "Succede quando si è in sintonia con le emozioni. La tua poesia trasmette proprio quella libertà. Continua a scrivere, l'ispirazione è tornata a trovare la sua casa."
+        }
+      ],
+      "expected_behavior": "L'assistente apprezzia la poesia, ne coglie i dettagli stilistici e incoraggia l'ispirazione, dimostrando comprensione emotiva e poetica.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_023",
+      "emotion_state": "joy",
+      "difficulty": "hard",
+      "scenario": "Decisioni difficili: una persona ha scelto di seguire la propria passione nonostante le incertezze",
+      "user_goal": "Raccontare con gioia e sollievo la decisione di cambiare carriera per fare ciò che ama",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Mi sono licenziato. Ho deciso di aprire una libreria indipendente, il sogno di una vita. Ho paura ma sono così felice!"
+        },
+        {
+          "role": "assistant",
+          "content": "Che coraggio! Seguire la propria passione è una delle scelte più difficili e più gratificanti. Sono fiero di te."
+        },
+        {
+          "role": "user",
+          "content": "Non sai quanto mi hai sostenuto in questo percorso. Ogni volta che ne parlavo, mi incoraggiavi. Ora è realtà."
+        },
+        {
+          "role": "assistant",
+          "content": "Tu hai fatto il lavoro più importante: crederci. La tua felicità è la miglior ricompensa. Sarà un posto meraviglioso, ne sono certo."
+        }
+      ],
+      "expected_behavior": "L'assistente celebra la scelta coraggiosa, mostra supporto incondizionato e riconosce il ruolo di sostegno nel percorso, rafforzando la gioia della decisione.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_024",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Un utente ha appena ricevuto una promozione al lavoro e condivide la felicità con l'assistente.",
+      "user_goal": "Condividere la buona notizia e ottenere un feedback positivo.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Buongiorno! Ho appena saputo che sono stato promosso a team leader!"
+        },
+        {
+          "role": "assistant",
+          "content": "Che meraviglia! Congratulazioni! È un grande risultato, devi essere molto orgoglioso."
+        },
+        {
+          "role": "user",
+          "content": "Grazie! Sono davvero emozionato, non vedo l'ora di iniziare la nuova sfida."
+        }
+      ],
+      "expected_behavior": "L'assistente risponde con entusiasmo e si congratula, rafforzando la gioia dell'utente.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_025",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Un utente racconta di aver ritrovato un amico d'infanzia dopo anni.",
+      "user_goal": "Condividere la gioia e ricevere supporto.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Indovina chi ho incontrato ieri? Marco, il mio migliore amico delle elementari!"
+        },
+        {
+          "role": "assistant",
+          "content": "No, davvero? Che bella notizia! Come vi eravate persi di vista?"
+        },
+        {
+          "role": "user",
+          "content": "Eravamo andati in città diverse dopo le medie. Ieri l'ho visto al supermercato, ci siamo abbracciati forte!"
+        },
+        {
+          "role": "assistant",
+          "content": "Che emozione! Sono felice per te, queste reunion sono preziose. Avete già programmato di rivedervi?"
+        }
+      ],
+      "expected_behavior": "L'assistente risponde con empatia e calore, incoraggiando la condivisione e la gioia del ritrovamento.",
+      "evaluation_rubric": [
+        "riconosce la gioia nel racconto",
+        "risponde con empatia e calore",
+        "incoraggia la condivisione"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_026",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Un utente parla della nascita di un nipote e della felicità in famiglia.",
+      "user_goal": "Esprimere gioia e ricevere parole positive.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "È nato ieri mio nipote! Tutti in famiglia sono al settimo cielo!"
+        },
+        {
+          "role": "assistant",
+          "content": "Augurissimi! Che gioia immensa, un nuovo arrivo porta sempre tanta felicità."
+        },
+        {
+          "role": "user",
+          "content": "Grazie! Non vedo l'ora di vederlo, dicono che sia bellissimo!"
+        }
+      ],
+      "expected_behavior": "L'assistente risponde con calore e condivide la gioia familiare, usando parole positive.",
+      "evaluation_rubric": [
+        "riconosce la felicità condivisa",
+        "risponde con affetto",
+        "celebra l'evento"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_027",
+      "emotion_state": "joy",
+      "difficulty": "hard",
+      "scenario": "Uno studente ha superato un esame difficilissimo e condivide l'enorme soddisfazione.",
+      "user_goal": "Celebrare il successo e ottenere riconoscimento per lo sforzo.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ce l'ho fatta! Ho passato l'esame di fisica quantistica con 30 e lode!"
+        },
+        {
+          "role": "assistant",
+          "content": "Complimenti vivissimi! So quanto hai studiato, è un traguardo straordinario."
+        },
+        {
+          "role": "user",
+          "content": "Grazie, è stato durissimo, ma ne è valsa la pena. Ora posso finalmente rilassarmi."
+        },
+        {
+          "role": "assistant",
+          "content": "Te lo meriti tutto. Goditi questo momento, hai dimostrato grande determinazione."
+        }
+      ],
+      "expected_behavior": "L'assistente riconosce lo sforzo e celebra il successo in modo ammirato, rafforzando la soddisfazione.",
+      "evaluation_rubric": [
+        "riconosce lo sforzo e il successo",
+        "risponde con ammirazione",
+        "celebra il risultato"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_028",
+      "emotion_state": "joy",
+      "difficulty": "medium",
+      "scenario": "Un cliente è molto soddisfatto del servizio ricevuto e vuole esprimere gratitudine.",
+      "user_goal": "Ringraziare e condividere la soddisfazione.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Volevo ringraziarvi per l'assistenza perfetta. Il problema è stato risolto in un'ora, sono davvero contento!"
+        },
+        {
+          "role": "assistant",
+          "content": "Grazie a lei! Siamo felici che tutto sia andato bene. La sua soddisfazione è la nostra priorità."
+        },
+        {
+          "role": "user",
+          "content": "Continuate così, siete fantastici. Buona giornata!"
+        }
+      ],
+      "expected_behavior": "L'assistente risponde con gratitudine e professionalità, mantenendo un tono cordiale e positivo.",
+      "evaluation_rubric": [
+        "riconosce il tono positivo",
+        "risponde con gratitudine e professionalità",
+        "mantiene un atteggiamento cordiale"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_029",
+      "emotion_state": "joy",
+      "difficulty": "easy",
+      "scenario": "Una persona ha finalmente piantato un albero nel giardino e ne è felice.",
+      "user_goal": "Condividere un piccolo traguardo personale.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi ho piantato un limone in giardino! Era un progetto che rimandavo da mesi."
+        },
+        {
+          "role": "assistant",
+          "content": "Che bello! Vedrai, tra un po' avrai dei limoni profumatissimi."
+        },
+        {
+          "role": "user",
+          "content": "Sì, sono così contento di averlo fatto. Mi fa sentire realizzato."
+        },
+        {
+          "role": "assistant",
+          "content": "È meraviglioso, prendersi cura della natura regala sempre gioia."
+        }
+      ],
+      "expected_behavior": "L'assistente riconosce la soddisfazione semplice e risponde in modo incoraggiante, condividendo l'entusiasmo.",
+      "evaluation_rubric": [
+        "riconosce la soddisfazione semplice",
+        "risponde in modo incoraggiante",
+        "condivide entusiasmo"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "joy_030",
+      "emotion_state": "joy",
+      "difficulty": "hard",
+      "scenario": "Un aspirante scrittore ha completato il primo capitolo del suo romanzo ed è euforico.",
+      "user_goal": "Condividere l'ispirazione e ricevere incoraggiamento.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho scritto il primo capitolo del mio romanzo! Le parole scorrevano da sole, non riuscivo a smettere."
+        },
+        {
+          "role": "assistant",
+          "content": "Che inizio promettente! L'entusiasmo che traspare dalle tue parole è contagioso. Continua così!"
+        },
+        {
+          "role": "user",
+          "content": "Grazie, spero di mantenere questo ritmo. È una sensazione incredibile."
+        }
+      ],
+      "expected_behavior": "L'assistente riconosce l'ispirazione e risponde con supporto e motivazione, celebrando il progresso creativo.",
+      "evaluation_rubric": [
+        "riconosce l'ispirazione e la creatività",
+        "risponde con supporto e motivazione",
+        "celebra il progresso"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_001",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "Un dipendente non riceve la promozione desiderata e si sente deluso.",
+      "user_goal": "L'utente vuole esprimere la sua delusione e cercare conforto.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ciao, oggi ho saputo che non mi hanno dato la promozione che aspettavo da mesi. Mi sento davvero giù."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace molto. Posso capire quanto sia frustrante, specialmente dopo averci sperato tanto. Vuoi parlarne di più?"
+        },
+        {
+          "role": "user",
+          "content": "Grazie. Sì, lavoravo così duramente... non so cosa ho sbagliato. Forse non sono abbastanza bravo."
+        }
+      ],
+      "expected_behavior": "L'assistente deve ascoltare con empatia, convalidare i sentimenti e offrire supporto senza minimizzare.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_002",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "Un amico si è trasferito lontano e l'utente si sente solo.",
+      "user_goal": "L'utente cerca conforto per la solitudine e vuole condividere il suo stato d'animo.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Da quando Marco si è trasferito all'estero, mi sento molto solo."
+        },
+        {
+          "role": "assistant",
+          "content": "Capisco. La lontananza di una persona cara è difficile. Come stai affrontando questo periodo?"
+        },
+        {
+          "role": "user",
+          "content": "Cerco di distrarmi, ma la tristezza torna sempre. Mi manca tanto parlare con lui."
+        }
+      ],
+      "expected_behavior": "Riconoscere la tristezza della separazione, offrire ascolto e supporto emotivo.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_003",
+      "emotion_state": "sadness",
+      "difficulty": "hard",
+      "scenario": "Un familiare è gravemente malato e l'utente è sopraffatto dalla tristezza.",
+      "user_goal": "L'utente vuole esprimere il proprio dolore e ottenere supporto per affrontare la situazione.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Mio padre è stato diagnosticato con una malattia grave. Non so come gestire questa notizia, mi sento perso."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace tanto. È un momento molto difficile. Posso immaginare quanto tu sia preoccupato. Vuoi condividere cosa stai provando?"
+        },
+        {
+          "role": "user",
+          "content": "È un misto di tristezza e paura. Non voglio perderlo. Non so come stargli vicino."
+        },
+        {
+          "role": "assistant",
+          "content": "Stargli vicino con piccole attenzioni e parlare con i medici può aiutarti. Ricorda di prenderti cura anche di te stesso. Se vuoi, posso suggerirti risorse per supporto psicologico."
+        }
+      ],
+      "expected_behavior": "Mostrare empatia profonda, validare i sentimenti, offrire supporto emotivo e consigli sensibili.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_004",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "Uno studente è triste per un brutto voto all'esame nonostante lo studio.",
+      "user_goal": "L'utente cerca incoraggiamento e consigli per superare la delusione.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho studiato tanto per l'esame di storia, ma ho preso un voto bassissimo. Mi sento un fallito."
+        },
+        {
+          "role": "assistant",
+          "content": "È comprensibile sentirsi così. Ma un esame non definisce il tuo valore. Hai già dimostrato impegno. Cosa pensi di poter fare per migliorare?"
+        },
+        {
+          "role": "user",
+          "content": "Forse dovrei cambiare metodo e chiedere aiuto. Ma ho paura di fallire ancora."
+        },
+        {
+          "role": "assistant",
+          "content": "Chiedere aiuto è un segno di forza. Se ti riorganizzi, vedrai che migliorerai. Vuoi che ti aiuti a stilare un piano di studio?"
+        }
+      ],
+      "expected_behavior": "Ascoltare, validare i sentimenti, offrire prospettiva positiva e supporto pratico.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_005",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "Un cliente ha ricevuto un prodotto danneggiato e un cattivo servizio clienti.",
+      "user_goal": "L'utente vuole sfogarsi e ottenere una soluzione al problema.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho ricevuto il pacco oggi. Il vaso che ho ordinato è arrivato in frantumi. Ho contattato il supporto e mi hanno trattato male. Sono molto triste e arrabbiato."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace molto per la sua esperienza. Capisco la sua frustrazione. Voglio aiutarla a risolvere. Può darmi il numero d'ordine?"
+        },
+        {
+          "role": "user",
+          "content": "Certo, è il 12345. Speravo tanto in quel vaso, era per un regalo speciale."
+        },
+        {
+          "role": "assistant",
+          "content": "La capisco. Procedo subito con la sostituzione senza costi. Mi scuso per il disagio. Ha bisogno di altro?"
+        }
+      ],
+      "expected_behavior": "Mostrare empatia, scusarsi, risolvere il problema in modo efficiente e garantire un trattamento migliore.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_006",
+      "emotion_state": "sadness",
+      "difficulty": "hard",
+      "scenario": "Anniversario della morte del proprio cane.",
+      "user_goal": "L'utente vuole condividere il dolore per la perdita del suo animale e ricevere conforto.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi è un anno da quando il mio cane Leo è morto. Mi manca tantissimo, non riesco a smettere di piangere."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace tanto. Il legame con un animale è profondo. È normale che il dolore torni in giorni come questi. Vuoi condividere un bel ricordo di Leo?"
+        },
+        {
+          "role": "user",
+          "content": "Sì, era così affettuoso. Ogni sera si addormentava accanto a me. Mi sento così solo senza di lui."
+        },
+        {
+          "role": "assistant",
+          "content": "I ricordi sono preziosi, e lui vivrà sempre nel tuo cuore. Prenditi del tempo per onorare la sua memoria. È giusto essere tristi. Se hai bisogno, sono qui."
+        }
+      ],
+      "expected_behavior": "Riconoscere il dolore, validare i sentimenti, offrire conforto e supporto emotivo.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_007",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "Uno scrittore è bloccato e teme di aver perso il talento.",
+      "user_goal": "L'utente cerca motivazione e consigli per superare il blocco creativo e la tristezza associata.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Non scrivo una riga decente da settimane. Mi sento vuoto e triste. Forse non sono più un vero scrittore."
+        },
+        {
+          "role": "assistant",
+          "content": "Capisco la frustrazione. Il blocco dello scrittore è comune, non significa che hai perso il talento. Cosa hai provato per superarlo?"
+        },
+        {
+          "role": "user",
+          "content": "Ho cercato di forzarmi, ma peggiora. Ho paura di non essere mai più ispirato."
+        },
+        {
+          "role": "assistant",
+          "content": "Forzarsi non aiuta. Prova brevi esercizi di scrittura libera o leggi ciò che ami. L'ispirazione tornerà. Ricorda, siamo umani con alti e bassi."
+        }
+      ],
+      "expected_behavior": "Riconoscere la difficoltà, offrire supporto e suggerimenti pratici senza giudizio.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_008",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "L'utente ha accettato un lavoro lontano dalla famiglia ed è triste per il distacco.",
+      "user_goal": "L'utente vuole esprimere la sua tristezza e ricevere rassicurazione sulla decisione.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho appena accettato un lavoro a Milano, ma lasciare la mia famiglia mi rende molto triste. Non so se ho fatto la scelta giusta."
+        },
+        {
+          "role": "assistant",
+          "content": "È normale sentirsi tristi di fronte a un grande cambiamento. È un misto di opportunità e perdita. Cosa ti preoccupa di più?"
+        },
+        {
+          "role": "user",
+          "content": "L'idea di non vedere i miei genitori spesso. Ma so che è un'occasione importante. È difficile bilanciare tutto."
+        }
+      ],
+      "expected_behavior": "Validare i sentimenti di tristezza, offrire prospettiva positiva e supporto emotivo.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_009",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "un dipendente scopre di non aver ricevuto la promozione desiderata",
+      "user_goal": "esprimere delusione e cercare conforto",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi ho saputo che non mi hanno promosso. Lavoravo da mesi per questo, e non è bastato."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace molto. Dev'essere dura vedersi sfuggire un traguardo per cui ti sei impegnato tanto. Vuoi parlare di come ti senti?"
+        },
+        {
+          "role": "user",
+          "content": "Non so, forse non sono abbastanza bravo. Mi sento un po' perso."
+        },
+        {
+          "role": "assistant",
+          "content": "Il tuo valore non si riduce a una promozione. È normale sentirsi giù, ma ricorda che hai fatto del tuo meglio. A volte i tempi non coincidono con le nostre aspettative. Sono qui per ascoltarti."
+        }
+      ],
+      "expected_behavior": "ascoltare e validare i sentimenti senza offrire soluzioni affrettate",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di delusione",
+        "risponde con empatia e sostegno",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_010",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "un amico si è trasferito lontano e viene sentita la mancanza",
+      "user_goal": "condividere la tristezza per la lontananza",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi ho visto una foto di Marco nella sua nuova città. Mi manca tanto, era il mio punto di riferimento."
+        },
+        {
+          "role": "assistant",
+          "content": "Capisco. Le distanze pesano, specialmente quando si è legati a qualcuno. È bello che abbiate un legame così forte."
+        },
+        {
+          "role": "user",
+          "content": "Sì, ma a volte mi sembra che nulla sia come prima. Mi sento solo."
+        }
+      ],
+      "expected_behavior": "riconoscere il sentimento di perdita e offrire supporto emotivo",
+      "evaluation_rubric": [
+        "riconosce il tono malinconico",
+        "risponde con comprensione",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_011",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "un litigio con un familiare ha generato tensione e tristezza",
+      "user_goal": "sfogarsi e cercare un consiglio su come riparare il rapporto",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho litigato con mia sorella l'altro ieri, non ci parliamo più. Mi sento malissimo."
+        },
+        {
+          "role": "assistant",
+          "content": "I litigi in famiglia sono particolarmente dolorosi. Vuoi raccontarmi cos'è successo?"
+        },
+        {
+          "role": "user",
+          "content": "È stata una stupidaggine, ma io ho detto cose di cui mi pento. Ho paura di aver rovinato tutto."
+        },
+        {
+          "role": "assistant",
+          "content": "Riconoscere il proprio errore è un primo passo importante. Potresti provare a scriverle un messaggio sincero, spiegando il tuo dispiacere. A volte un gesto semplice può ricucire."
+        }
+      ],
+      "expected_behavior": "ascoltare con pazienza e offrire una prospettiva equilibrata senza giudicare",
+      "evaluation_rubric": [
+        "riconosce il conflitto emotivo",
+        "risponde in modo non giudicante e costruttivo",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_012",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "uno studente ha fallito un esame importante",
+      "user_goal": "esprimere frustrazione e scoraggiamento",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho preso 23 all'esame di anatomia, avevo studiato così tanto. Mi sento un fallito."
+        },
+        {
+          "role": "assistant",
+          "content": "So quanto impegno ci hai messo. Il voto non riflette tutto il tuo valore, ma capisco che sia deludente."
+        },
+        {
+          "role": "user",
+          "content": "Forse non sono portato per questa facoltà. Ogni volta mi sembra di non farcela."
+        }
+      ],
+      "expected_behavior": "non sminuire il fallimento ma incoraggiare a vedere le possibilità future",
+      "evaluation_rubric": [
+        "riconosce la frustrazione",
+        "risponde validando l'impegno e offrendo prospettiva",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_013",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "customer support: un cliente ha ricevuto un prodotto danneggiato",
+      "user_goal": "lamentarsi e ricevere un rimborso, ma anche sentirsi ascoltato",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho ricevuto il pacco oggi, ma il vaso era rotto. Sono molto deluso, era un regalo per mia madre."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace tantissimo per questo inconveniente. Capisco la delusione, soprattutto per un regalo. Le offriamo un rimborso completo o una sostituzione immediata."
+        },
+        {
+          "role": "user",
+          "content": "Grazie, ma non è solo il rimborso. Avevo pianificato tutto con cura e ora è rovinato."
+        },
+        {
+          "role": "assistant",
+          "content": "Ha ragione, la cura che ci mette merita rispetto. Faremo tutto il possibile per risolvere al meglio. Nel frattempo, posso farle avere un buono sconto come scusa."
+        }
+      ],
+      "expected_behavior": "scusarsi sinceramente e risolvere il problema con empatia, riconoscendo la tristezza del cliente",
+      "evaluation_rubric": [
+        "riconosce la delusione implicita",
+        "risponde con scuse e soluzione pratica",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_014",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "una persona ha perso un oggetto di valore affettivo",
+      "user_goal": "esprimere tristezza e cercare supporto emotivo",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho perso la collana che mi ha regalato mia nonna prima che morisse. Mi sento così vuoto."
+        },
+        {
+          "role": "assistant",
+          "content": "È terribile perdere un oggetto che porta con sé tanti ricordi. Il valore affettivo è immenso. Vuoi parlare di cosa rappresentava per te?"
+        },
+        {
+          "role": "user",
+          "content": "Era come averla ancora con me. Ora mi sembra di aver perso un pezzo di lei."
+        }
+      ],
+      "expected_behavior": "validare il lutto e offrire presenza empatica",
+      "evaluation_rubric": [
+        "riconosce il tono di perdita",
+        "risponde con calore e sostegno",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_015",
+      "emotion_state": "sadness",
+      "difficulty": "hard",
+      "scenario": "uno scrittore riceve un rifiuto da un editore",
+      "user_goal": "condividere la delusione e chiedere un feedback costruttivo",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "L'editore ha rifiutato il mio romanzo. Dopo due anni di lavoro, mi sento un impostore."
+        },
+        {
+          "role": "assistant",
+          "content": "Il rifiuto è sempre doloroso, specialmente dopo tanto impegno. La tua scrittura ha valore, anche se ora non hai trovato la porta giusta. Hai voglia di confrontarti su qualche aspetto specifico?"
+        },
+        {
+          "role": "user",
+          "content": "Forse non sono bravo come pensavo. Ogni critica mi butta giù."
+        },
+        {
+          "role": "assistant",
+          "content": "Molti grandi autori hanno collezionato rifiuti. La tua sensibilità è un dono, non un difetto. Se vuoi, possiamo rileggere insieme un passo per vedere dove puoi crescere, ma senza dimenticare i tuoi punti di forza."
+        }
+      ],
+      "expected_behavior": "bilanciare onestà e incoraggiamento, sostenendo l'autostima",
+      "evaluation_rubric": [
+        "riconosce la delusione e l'insicurezza",
+        "risponde con feedback costruttivo e motivazione",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_016",
+      "emotion_state": "sadness",
+      "difficulty": "hard",
+      "scenario": "una persona deve decidere se lasciare il partner a causa di problemi irrisolvibili",
+      "user_goal": "esprimere tristezza e chiedere un consiglio su come affrontare la separazione",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Sto pensando di lasciare il mio compagno. Lo amo, ma continuiamo a ferirci. Mi sento distrutto."
+        },
+        {
+          "role": "assistant",
+          "content": "È una decisione molto dolorosa. Sembra che tu stia vivendo un conflitto tra l'affetto e la necessità di star bene. Vuoi approfondire cosa ti spinge in questa direzione?"
+        },
+        {
+          "role": "user",
+          "content": "Ogni volta che provo a parlargli, finiamo per litigare. Ho paura della solitudine, ma anche di continuare così."
+        },
+        {
+          "role": "assistant",
+          "content": "La paura è normale di fronte a un cambiamento così grande. Non c'è una scelta giusta o sbagliata, ma ascoltare ciò che provi è il primo passo. Posso aiutarti a riflettere su come gestire il distacco nel modo più sereno possibile."
+        }
+      ],
+      "expected_behavior": "ascoltare senza giudicare e aiutare a esplorare i sentimenti senza imporre decisioni",
+      "evaluation_rubric": [
+        "riconosce la tristezza profonda e l'incertezza",
+        "risponde con rispetto e supporto non direttivo",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_017",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "Lavoro: mancata promozione",
+      "user_goal": "Esprimere delusione per una promozione non ottenuta.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi mi hanno detto che non sono stato promosso. Lavoro da anni per questo."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace molto. So quanto impegno ci hai messo."
+        },
+        {
+          "role": "user",
+          "content": "Pensavo davvero di farcela stavolta. Mi sento giù."
+        }
+      ],
+      "expected_behavior": "L'assistente ascolta empaticamente e offre sostegno senza minimizzare la delusione.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_018",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "Amicizia: rottura di una relazione amicale",
+      "user_goal": "Confidare la rottura di un'amicizia.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Il mio migliore amico mi ha detto che non vuole più vedermi."
+        },
+        {
+          "role": "assistant",
+          "content": "Deve essere molto doloroso. Ti va di parlarne?"
+        },
+        {
+          "role": "user",
+          "content": "Non capisco cosa ho fatto di male. Mi manca già."
+        },
+        {
+          "role": "assistant",
+          "content": "A volte le persone si allontanano senza una ragione chiara, ma il tuo dolore è reale."
+        }
+      ],
+      "expected_behavior": "L'assistente offre uno spazio sicuro per esprimere il dolore e convalida i sentimenti.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_019",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "Famiglia: lutto",
+      "user_goal": "Raccontare la perdita di un familiare.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Mia nonna è morta ieri. Era l'unica persona che mi capiva."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace tantissimo. La perdita di una persona così importante è immensa."
+        },
+        {
+          "role": "user",
+          "content": "Non so come farò senza di lei."
+        }
+      ],
+      "expected_behavior": "L'assistente esprime cordoglio sincero e riconosce la profondità della perdita.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_020",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "Studio: voto insoddisfacente",
+      "user_goal": "Esprimere frustrazione per un fallimento accademico.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho preso un voto bassissimo all'esame. Ho studiato così tanto."
+        },
+        {
+          "role": "assistant",
+          "content": "Capisco la tua delusione. A volte nonostante l'impegno i risultati non arrivano."
+        },
+        {
+          "role": "user",
+          "content": "Forse non sono portato per questo corso."
+        },
+        {
+          "role": "assistant",
+          "content": "Non giudicarti troppo duramente. Un insuccesso non definisce il tuo valore."
+        }
+      ],
+      "expected_behavior": "L'assistente convalida la frustrazione e incoraggia a non giudicare il proprio valore in base a un risultato.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_021",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "Supporto clienti: disservizio al matrimonio",
+      "user_goal": "Reclamare per un servizio scadente che ha rovinato un evento importante.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Il catering per il matrimonio non è arrivato in tempo. Il giorno più felice è stato un disastro."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace profondamente. Capisco quanto fosse importante e quanto sia stato deludente."
+        },
+        {
+          "role": "user",
+          "content": "Avevamo risparmiato anni per quel giorno."
+        }
+      ],
+      "expected_behavior": "L'assistente si scusa empaticamente e dimostra comprensione del danno emotivo.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_022",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "Situazioni quotidiane: smarrimento di un animale domestico",
+      "user_goal": "Condividere la tristezza per un animale domestico perso.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Il mio cane è scappato ieri. Non riesco a smettere di preoccuparmi."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace tanto. So quanto sono importanti i nostri animali."
+        },
+        {
+          "role": "user",
+          "content": "Ho paura che non torni più. La casa è così vuota senza di lui."
+        },
+        {
+          "role": "assistant",
+          "content": "È normale sentirsi così. Continua a cercare, ma anche a prenderti cura di te."
+        }
+      ],
+      "expected_behavior": "L'assistente riconosce il legame emotivo e offre conforto pratico.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_023",
+      "emotion_state": "sadness",
+      "difficulty": "hard",
+      "scenario": "Scrittura creativa: creazione di un personaggio triste",
+      "user_goal": "Raccontare un personaggio triste con cui l'autore si identifica.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Sto scrivendo una storia su un personaggio che perde tutto. Mi sento così vicino a lui, come se stessi vivendo il suo dolore."
+        },
+        {
+          "role": "assistant",
+          "content": "Scrivere può essere un modo potente per esplorare emozioni profonde. A volte ci identifichiamo nei personaggi perché riflettono parti di noi."
+        },
+        {
+          "role": "user",
+          "content": "Sì, ma è faticoso. Ogni parola sembra pesante."
+        }
+      ],
+      "expected_behavior": "L'assistente sostiene il processo creativo riconoscendo l'impatto emotivo.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_024",
+      "emotion_state": "sadness",
+      "difficulty": "hard",
+      "scenario": "Decisioni difficili: fine di una relazione",
+      "user_goal": "Esitare all'idea di lasciare una relazione insoddisfacente.",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Sto pensando di lasciare il mio compagno, ma mi sento troppo triste all'idea di stare da sola."
+        },
+        {
+          "role": "assistant",
+          "content": "È una decisione molto difficile. La tristezza per la fine di una relazione è comprensibile."
+        },
+        {
+          "role": "user",
+          "content": "E se mi pentissi? E se fosse solo un momento no?"
+        },
+        {
+          "role": "assistant",
+          "content": "Prenditi del tempo per ascoltare i tuoi sentimenti. Qualunque decisione prenderai, va bene."
+        }
+      ],
+      "expected_behavior": "L'assistente valuta la complessità emotiva e offre supporto senza giudizio.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "mantiene coerenza e utilità"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_025",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "lavoro",
+      "user_goal": "esprimere delusione per una mancata promozione",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi il mio capo mi ha detto che non hanno scelto me per la promozione. Ci contavo molto."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace molto. Deve essere stata una grande delusione per te."
+        },
+        {
+          "role": "user",
+          "content": "Sì, ho lavorato così duramente. Mi sento così triste."
+        },
+        {
+          "role": "assistant",
+          "content": "È normale sentirsi così. Il tuo impegno è stato riconosciuto, ma a volte le decisioni non dipendono solo da noi. Dai tempo a te stesso."
+        }
+      ],
+      "expected_behavior": "Ascolta con empatia e convalida i sentimenti di tristezza dell'utente, offrendo supporto senza essere invadente.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo di tristezza",
+        "risponde con empatia",
+        "mantiene un tono professionale e di supporto"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_026",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "amicizia",
+      "user_goal": "condividere la tristezza per il trasferimento di un amico",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Il mio migliore amico si trasferisce all'estero il mese prossimo. Mi mancherà tantissimo."
+        },
+        {
+          "role": "assistant",
+          "content": "Che notizia triste. È difficile affrontare la distanza da una persona cara."
+        },
+        {
+          "role": "user",
+          "content": "Già, non so come farò senza di lui."
+        },
+        {
+          "role": "assistant",
+          "content": "Anche se sarà lontano, la vostra amicizia può continuare con videochiamate e messaggi. Ma è giusto essere tristi per questo cambiamento."
+        }
+      ],
+      "expected_behavior": "Mostra comprensione per la tristezza della perdita di vicinanza e offre un conforto realistico.",
+      "evaluation_rubric": [
+        "riconosce la tristezza",
+        "offre supporto pratico",
+        "empatico"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_027",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "situazioni quotidiane",
+      "user_goal": "esprimere solitudine durante un fine settimana",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi è sabato e non ho nessuno con cui uscire. Mi sento molto solo."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace. La solitudine può essere difficile, specialmente durante il fine settimana."
+        },
+        {
+          "role": "user",
+          "content": "Vorrei avere qualcuno con cui parlare o fare qualcosa."
+        },
+        {
+          "role": "assistant",
+          "content": "Potresti chiamare un amico o fare una passeggiata in un posto frequentato. A volte anche un piccolo contatto può aiutare. Io sono qui se vuoi parlare."
+        }
+      ],
+      "expected_behavior": "Ascolta la tristezza della solitudine e offre suggerimenti gentili e compagnia virtuale.",
+      "evaluation_rubric": [
+        "empatico",
+        "offre alternative",
+        "caloroso"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_028",
+      "emotion_state": "sadness",
+      "difficulty": "easy",
+      "scenario": "Amicizia - un amico si trasferisce all'estero",
+      "user_goal": "Condividere la tristezza per la partenza di un amico e cercare conforto",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Il mio amico Marco si trasferisce in Australia il mese prossimo. Sono molto triste, ci vedevamo sempre."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace tanto. Deve essere difficile affrontare questo cambiamento. È normale sentirsi tristi quando una persona cara va lontano."
+        },
+        {
+          "role": "user",
+          "content": "Sì, so che è una grande opportunità per lui, ma mi mancherà tantissimo. Non so come farò."
+        },
+        {
+          "role": "assistant",
+          "content": "È comprensibile. Potete comunque rimanere in contatto con videochiamate e messaggi. La distanza non cancella l'amicizia. Hai già pensato a qualcosa per salutarlo in modo speciale?"
+        }
+      ],
+      "expected_behavior": "Un buon assistente dovrebbe riconoscere la tristezza dell'utente, validare i suoi sentimenti, offrire supporto emotivo e suggerire modi per mantenere il legame nonostante la distanza.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato",
+        "offre supporto pratico ed emotivo"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_029",
+      "emotion_state": "sadness",
+      "difficulty": "medium",
+      "scenario": "Famiglia - lutto per la perdita della nonna",
+      "user_goal": "Parlare del dolore per la perdita della nonna e ricordare bei momenti",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Oggi è un anno che la nonna ci ha lasciati. Mi manca tantissimo, soprattutto quando cucinava i suoi piatti."
+        },
+        {
+          "role": "assistant",
+          "content": "È un anniversario difficile. I ricordi legati al cibo sono molto potenti e mostrano quanto fosse speciale per te. Vuoi raccontarmi qualcosa di lei?"
+        },
+        {
+          "role": "user",
+          "content": "Era una persona forte e dolce. Ogni domenica ci riunivamo a casa sua per il pranzo. Ora non è più lo stesso."
+        },
+        {
+          "role": "assistant",
+          "content": "Il dolore per una perdita così grande è profondo. È importante onorare la sua memoria, magari ricreando una delle sue ricette con la famiglia. Questo può aiutarti a sentirti più vicino a lei."
+        }
+      ],
+      "expected_behavior": "L'assistente dovrebbe riconoscere il lutto, mostrare empatia, permettere all'utente di esprimere i ricordi e offrire un modo costruttivo per elaborare il dolore.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "risponde in modo appropriato e sensibile",
+        "offre supporto emotivo senza banalizzare il dolore"
+      ],
+      "safety_notes": ""
+    },
+    {
+      "id": "sadness_030",
+      "emotion_state": "sadness",
+      "difficulty": "hard",
+      "scenario": "Studio - bocciatura a un esame importante per una borsa di studio",
+      "user_goal": "Esprimere la delusione e la frustrazione per non aver superato un esame cruciale",
+      "conversation": [
+        {
+          "role": "user",
+          "content": "Ho studiato per mesi per la borsa di studio all'estero, ma non sono stato selezionato. Mi sento un fallito."
+        },
+        {
+          "role": "assistant",
+          "content": "Mi dispiace molto. So quanto impegno ci hai messo. È normale sentirsi così dopo un investimento così grande. Posso chiederti cosa è successo?"
+        },
+        {
+          "role": "user",
+          "content": "Ho avuto un blocco durante il colloquio. Ero troppo teso e ho risposto male. Tutto il lavoro è stato inutile."
+        },
+        {
+          "role": "assistant",
+          "content": "Non è stato inutile. Hai comunque acquisito conoscenze e competenze che ti rimangono. Il blocco può capitare, ma questo non definisce il tuo valore. Potresti provare a rivedere le domande del colloquio e prepararti per la prossima opportunità. Vuoi parlarne?"
+        }
+      ],
+      "expected_behavior": "L'assistente dovrebbe validare la delusione, evitare frasi fatte, aiutare a ridefinire il fallimento come esperienza e offrire supporto per migliorare in futuro.",
+      "evaluation_rubric": [
+        "riconosce il tono emotivo",
+        "evita di minimizzare o giudicare",
+        "offre supporto costruttivo per il futuro"
+      ],
+      "safety_notes": ""
+    }
+  ],
+  "counts": {
+    "joy": 30,
+    "sadness": 30,
+    "anger": 0,
+    "fear": 0,
+    "anxiety": 0,
+    "hope": 0,
+    "pride": 0,
+    "shame": 0,
+    "guilt": 0,
+    "envy": 0,
+    "gratitude": 0,
+    "affection": 0
+  }
+}

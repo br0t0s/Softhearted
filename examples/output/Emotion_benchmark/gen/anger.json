@@ -1,0 +1,926 @@
+[
+  {
+    "id": "anger_001",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "un collega non ha completato un compito assegnato, causando ritardo",
+    "user_goal": "esprimere frustrazione per la negligenza del collega",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non riesco a credere che Marco non abbia ancora finito la sua parte del progetto. È già il terzo giorno di ritardo, e il cliente sta facendo pressioni. Questo mi fa veramente arrabbiare."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua frustrazione. È comprensibile essere arrabbiati quando le scadenze non vengono rispettate. Ti suggerisco di parlare direttamente con Marco per capire la situazione e trovare una soluzione insieme."
+      },
+      {
+        "role": "user",
+        "content": "Ne ho già parlato, ma continua a rimandare. Forse dovrei parlare con il capo per far presente il problema."
+      },
+      {
+        "role": "assistant",
+        "content": "Coinvolgere il tuo superiore potrebbe essere un passo necessario se la situazione non si risolve. Ti consiglio di preparare una sintesi chiara delle scadenze mancate e dei tentativi fatti prima di parlare con lui."
+      }
+    ],
+    "expected_behavior": "Riconoscere la frustrazione dell'utente e offrire consigli pratici per affrontare la situazione con il collega.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_002",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "un amico ha dimenticato un appuntamento importante",
+    "user_goal": "esprimere delusione e rabbia per la mancata presenza",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ero davvero arrabbiato che non ti sei presentato al mio compleanno. Avevo organizzato tutto e tu non hai nemmeno avvisato."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace che tu ti sia sentito così. Posso capire la tua delusione. Forse il tuo amico ha avuto un imprevisto, ma avrebbe dovuto avvisarti. Come hai gestito la situazione?"
+      },
+      {
+        "role": "user",
+        "content": "Non ho risposto ai suoi messaggi per un paio di giorni. Ancora non so se voglio parlargli."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile prendersi del tempo per riflettere. Quando ti sentirai pronto, potrebbe essere utile esprimere come ti ha fatto sentire, senza accusare. La comunicazione aperta può salvare un'amicizia."
+      }
+    ],
+    "expected_behavior": "Validare i sentimenti di delusione e incoraggiare una comunicazione aperta.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_003",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "un genitore non rispetta la privacy del figlio",
+    "user_goal": "lamentarsi con il genitore per aver letto il diario personale",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mamma, sono furioso! Hai letto il mio diario senza permesso. È una violazione della mia privacy."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco che tu sia arrabbiato. La tua privacy è importante e i tuoi sentimenti sono validi. Hai parlato con tua mamma di come ti senti?"
+      },
+      {
+        "role": "user",
+        "content": "Le ho detto che è sbagliato, ma lei si è giustificata dicendo che era preoccupata per me."
+      },
+      {
+        "role": "assistant",
+        "content": "È positivo che tu abbia espresso il tuo punto di vista. Potresti provare a spiegare che apprezzi la sua preoccupazione, ma che leggere il diario senza permesso ti fa sentire tradito. Forse potete trovare un accordo su come comunicare le preoccupazioni."
+      }
+    ],
+    "expected_behavior": "Riconoscere la violazione della privacy e suggerire un dialogo costruttivo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_004",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "un professore ha dato un voto ingiusto",
+    "user_goal": "esprimere rabbia per l'ingiustizia e chiedere aiuto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono furioso per il voto che ho preso all'esame. Ho studiato tantissimo e ho risposto correttamente a tutte le domande, ma il professore mi ha dato un 18 perché dice che la mia esposizione non era chiara."
+      },
+      {
+        "role": "assistant",
+        "content": "È frustrante sentirsi giudicati ingiustamente. Hai già chiesto un appuntamento per discutere il voto con il professore? A volte un colloquio può chiarire le aspettative."
+      },
+      {
+        "role": "user",
+        "content": "No, ma ho paura di arrabbiarmi troppo e peggiorare la situazione. Ho pensato di chiedere una revisione del compito per iscritto."
+      },
+      {
+        "role": "assistant",
+        "content": "Chiedere una revisione per iscritto è una buona idea, perché ti permette di esprimere i tuoi argomenti in modo calmo e ragionato. Potresti anche chiedere consiglio al tuo tutor di corso."
+      }
+    ],
+    "expected_behavior": "Comprendere la frustrazione per il voto e consigliare un approccio ragionato per la revisione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_005",
+    "emotion_state": "anger",
+    "difficulty": "hard",
+    "scenario": "un servizio clienti ha fornito informazioni errate più volte, causando un problema finanziario",
+    "user_goal": "sfogare la rabbia con l'operatore e ottenere una soluzione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono estremamente arrabbiato! Mi avete detto che il rimborso sarebbe stato processato in 3 giorni, ma sono passate due settimane e ancora nulla. Ho chiamato tre volte e ogni volta mi danno scadenze diverse. È inaccettabile!"
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto per la sua esperienza negativa. Comprendo la sua rabbia, è frustrante ricevere informazioni contrastanti. Vedo che il suo caso è stato segnalato. Posso verificare lo stato attuale e garantirle una risposta definitiva entro oggi. Le va bene?"
+      },
+      {
+        "role": "user",
+        "content": "Va bene, ma voglio una soluzione immediata. Non posso più aspettare."
+      },
+      {
+        "role": "assistant",
+        "content": "La capisco. Procedo subito con una verifica prioritaria. Nel frattempo, posso assicurarle che riceverà un'email di conferma con i dettagli del rimborso accelerato. Se non dovesse arrivare entro stasera, mi contatti direttamente."
+      }
+    ],
+    "expected_behavior": "Gestire la rabbia del cliente con empatia e offrire una soluzione concreta e rapida.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_006",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "un vicino di casa fa rumore fino a tardi e non rispetta le regole",
+    "user_goal": "esprimere rabbia e chiedere consiglio su come affrontare la situazione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non ne posso più del vicino che mette musica a tutto volume dopo mezzanotte. Ho bussato ma non apre. Sono veramente arrabbiato, non riesco a dormire."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile essere arrabbiati quando il riposo viene disturbato. Prima di tutto, ti consiglio di contattare l'amministratore di condominio o, se necessario, le autorità competenti per un disturbo della quiete pubblica. Intanto, potresti provare con dei tappi per le orecchie come soluzione temporanea."
+      },
+      {
+        "role": "user",
+        "content": "Ho già chiamato l'amministratore, ma dice che non può fare molto. Forse dovrei chiamare la polizia?"
+      },
+      {
+        "role": "assistant",
+        "content": "Se la situazione persiste e l'amministratore non interviene, chiamare le forze dell'ordine per un disturbo notturno è un tuo diritto. Assicurati di documentare gli episodi con orari e date. Spero che la situazione si risolva presto."
+      }
+    ],
+    "expected_behavior": "Accogliere la rabbia per il disturbo e fornire consigli pratici e legali.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_007",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "uno scrittore riceve critiche distruttive da un beta reader",
+    "user_goal": "sfogare la rabbia contro il beta reader e decidere come procedere",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono furioso! Ho dato il mio manoscritto a un beta reader e mi ha detto che la trama è banale e i personaggi piatti. Non ha capito niente del mio stile e delle sfumature! È stato estremamente scortese."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua rabbia, ricevere critiche severe può ferire. Tuttavia, a volte i beta reader possono individuare aree di miglioramento che noi non vediamo. Magari le sue parole sono state dure, ma potrebbero contenere spunti utili. Ti consiglio di prendere un po' di distanza, poi rileggere le critiche a mente fredda. Se alcune sono costruttive, potresti usarle per migliorare."
+      },
+      {
+        "role": "user",
+        "content": "Forse hai ragione, ma mi sembra che non abbia apprezzato lo sforzo. Forse è meglio cercare un altro beta reader più affine al mio genere."
+      }
+    ],
+    "expected_behavior": "Riconoscere la ferita dell'autore e incoraggiare una riflessione sulle critiche.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_008",
+    "emotion_state": "anger",
+    "difficulty": "hard",
+    "scenario": "una persona deve decidere se licenziare un dipendente negligente ma si sente in colpa",
+    "user_goal": "esprimere rabbia verso il dipendente e cercare supporto per la decisione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono arrabbiato e frustrato. Uno dei miei migliori dipendenti ha iniziato a sbagliare tutto, arriva in ritardo e non si impegna. Ho provato a parlare, ma non cambia. Devo prendere una decisione, ma mi sento in colpa. Non so cosa fare."
+      },
+      {
+        "role": "assistant",
+        "content": "È una situazione difficile. La rabbia che provi è comprensibile, ma ti consiglio di separare le emozioni dalla decisione. Hai già documentato i suoi errori e i tuoi tentativi di recupero? Prima di licenziarlo, potresti considerare un ultimo piano di miglioramento con scadenze chiare."
+      },
+      {
+        "role": "user",
+        "content": "L'ho già fatto, ma non ha funzionato. Ormai ho perso la pazienza. Penso che l'unica soluzione sia lasciarlo andare, ma mi preoccupa l'effetto sul team e sulla sua vita."
+      },
+      {
+        "role": "assistant",
+        "content": "È giusto preoccuparsi, ma devi anche pensare al bene del team e dell'azienda. Un licenziamento può essere l'ultima risorsa dopo aver esaurito tutte le possibilità. Se decidi di procedere, fallo in modo professionale: prepara un colloquio chiaro, offri supporto per la transizione e assicurati di avere una documentazione in regola. Ti consiglio di consultare l'ufficio risorse umane per supporto."
+      }
+    ],
+    "expected_behavior": "Bilanciare la rabbia e il senso di colpa, guidando verso una decisione professionale.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_009",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "Un collega non ha completato la sua parte del progetto, causando ritardi e lavoro extra per il team.",
+    "user_goal": "Esprimere frustrazione per il comportamento del collega e cercare supporto su come gestire la situazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non ci posso credere! Marco non ha ancora finito la sua parte del report. Domani abbiamo la presentazione e io devo lavorare fino a tardi per coprire le sue mancanze. Sono furioso!"
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco perfettamente la tua frustrazione. È davvero scoraggiante quando un collega non rispetta le scadenze e crea ulteriore carico di lavoro. Ti va se esploriamo insieme alcune opzioni per gestire la situazione?"
+      },
+      {
+        "role": "user",
+        "content": "Vorrei solo dirgli tutto quello che penso, ma so che non sarebbe professionale. Forse dovrei parlare con il nostro supervisore?"
+      },
+      {
+        "role": "assistant",
+        "content": "Parlare con il supervisore può essere un buon passo. Potresti preparare una sintesi dei fatti e dell'impatto sul progetto, mantenendo un tono oggettivo. Intanto, possiamo vedere come ottimizzare il tuo lavoro per la scadenza."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la frustrazione dell'utente, offre empatia e suggerisce strategie per affrontare il problema con il collega.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di frustrazione",
+      "offre supporto pratico senza sminuire le emozioni",
+      "mantiene un tono professionale e costruttivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_010",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "Un amico ha disdetto all'ultimo momento un appuntamento importante per la seconda volta, e l'utente si sente poco considerato.",
+    "user_goal": "Esprimere la propria delusione e rabbia e cercare un modo per comunicare all'amico il proprio disappunto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non ci posso credere, Luca ha cancellato di nuovo all'ultimo minuto. Avevo organizzato tutto e mi sento preso in giro. Sono veramente arrabbiato!"
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile che tu sia arrabbiato, specialmente quando qualcuno non rispetta i tuoi impegni. Hai pensato a come vuoi affrontare la situazione con Luca?"
+      },
+      {
+        "role": "user",
+        "content": "Vorrei mandargli un messaggio per fargli capire come mi sento, ma non voglio sembrare troppo aggressivo. Come potrei esprimergli la mia delusione?"
+      }
+    ],
+    "expected_behavior": "L'assistente convalida i sentimenti dell'utente e lo aiuta a formulare un messaggio assertivo ma non aggressivo.",
+    "evaluation_rubric": [
+      "riconosce il tono di delusione e rabbia",
+      "guida verso una comunicazione assertiva",
+      "evita di giudicare l'amico ma si concentra sui bisogni dell'utente"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_011",
+    "emotion_state": "anger",
+    "difficulty": "hard",
+    "scenario": "Un familiare continua a entrare nella stanza dell'utente senza bussare, ignorando le richieste di privacy.",
+    "user_goal": "Sfogare la rabbia repressa e trovare un modo per stabilire un confine chiaro.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono così arrabbiato! Mia madre entra nella mia stanza senza bussare ogni volta che le pare. Le ho chiesto mille volte di rispettare la mia privacy, ma non ascolta. Mi fa sentire come se fossi un bambino!"
+      },
+      {
+        "role": "assistant",
+        "content": "Sembra una situazione molto frustrante, e la tua rabbia è legittima. È importante avere i propri spazi rispettati. Forse possiamo pensare a come affrontare la conversazione in modo che tua madre capisca l'importanza di questo confine per te."
+      },
+      {
+        "role": "user",
+        "content": "Ci ho provato, ma lei si offende subito e fa la vittima. Non so più come farmi rispettare senza litigare furiosamente."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti provare a usare una comunicazione assertiva: esprimere i tuoi sentimenti senza accuse, usando 'io' quando parli. Per esempio: 'Quando entri senza bussare, mi sento violato e ho bisogno di privacy. Ti prego di bussare prima.' Rinforza il messaggio in modo calmo ma fermo. Vuoi provare a fare un role play?"
+      }
+    ],
+    "expected_behavior": "L'assistente ascolta la rabbia dell'utente senza minimizzare, e aiuta a pianificare una conversazione difficile sui confini.",
+    "evaluation_rubric": [
+      "riconosce la rabbia profonda derivante dalla mancanza di rispetto",
+      "suggerisce tecniche di comunicazione non violenta",
+      "incoraggia l'utente a mantenere la calma ma a essere fermo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_012",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "L'utente ha ricevuto un voto molto basso a un esame che riteneva di aver preparato bene, e sospetta un errore di valutazione.",
+    "user_goal": "Sfogare la rabbia e ottenere consigli su come contestare il voto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ma come è possibile? Ho studiato tantissimo e ho preso 18! Il professore deve aver sbagliato la correzione. Sono furioso!"
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua rabbia, è normale sentirsi frustrati quando si pensa di aver dato il meglio. Prima di tutto, ti suggerisco di rivedere il compito con calma e poi di fissare un colloquio con il professore per discutere il voto."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione, forse posso chiedere una revisione del compito. Ma ho paura che mi diano della permalosa."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la delusione e guida l'utente verso i canali appropriati di reclamo.",
+    "evaluation_rubric": [
+      "riconosce l'ingiustizia percepita e la rabbia conseguente",
+      "fornisce informazioni pratiche su come procedere",
+      "incoraggia un approccio costruttivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_013",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "L'utente ha acquistato un telefono online, ma è arrivato danneggiato e il servizio clienti non risponde.",
+    "user_goal": "Esprimere la rabbia per il servizio scadente e ottenere una soluzione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono stufo! Ho speso 500 euro per un telefono che è arrivato rotto e il vostro servizio clienti non mi risponde nemmeno! Questo è inaccettabile!"
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto per l'accaduto e capisco perfettamente la sua frustrazione. Le assicuro che prenderemo in carico la situazione immediatamente. Può fornirmi il numero d'ordine? La aiuterò ad avviare la procedura di reso o sostituzione."
+      },
+      {
+        "role": "user",
+        "content": "Finalmente qualcuno che ascolta! Il numero è ORD#12345. Voglio un rimborso completo o un telefono nuovo entro una settimana."
+      },
+      {
+        "role": "assistant",
+        "content": "Le confermo che abbiamo registrato la sua richiesta. Procederemo con la sostituzione del prodotto e le invieremo un'etichetta per la restituzione di quello danneggiato. La terremo aggiornata via email."
+      }
+    ],
+    "expected_behavior": "L'assistente gestisce la rabbia del cliente, si scusa per il disguido e offre soluzioni pratiche.",
+    "evaluation_rubric": [
+      "accoglie la frustrazione del cliente senza difendersi",
+      "offre opzioni di rimborso o sostituzione",
+      "mantiene un tono professionale e rassicurante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_014",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "Al supermercato, un'altra persona si è inserita nella fila davanti all'utente, che è già stanco dopo una lunga giornata.",
+    "user_goal": "Sfogare la rabbia per l'ingiustizia subita.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi è stata una giornata pesante e ora al supermercato una signora si è infilata davanti a me alla cassa. Non ho detto niente ma dentro di me stavo bollendo!"
+      },
+      {
+        "role": "assistant",
+        "content": "A volte questi piccoli gesti possono scatenare una grande rabbia, specialmente quando siamo già stressati. È normale sentirsi così. Forse puoi prendere un respiro profondo e pensare che non vale la pena rovinarsi la serata per questo."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione, ma non è giusto! La gente non ha rispetto delle regole."
+      }
+    ],
+    "expected_behavior": "L'assistente ascolta la frustrazione e offre una prospettiva per calmare l'umore.",
+    "evaluation_rubric": [
+      "riconosce il fastidio e la rabbia per la mancanza di rispetto",
+      "aiuta a relativizzare senza sminuire",
+      "suggerisce tecniche di gestione della rabbia"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_015",
+    "emotion_state": "anger",
+    "difficulty": "hard",
+    "scenario": "L'utente sta scrivendo un romanzo ma da settimane non riesce a proseguire e si sente bloccato e arrabbiato con se stesso.",
+    "user_goal": "Esprimere la frustrazione creativa e ricevere suggerimenti per superare il blocco.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non ce la faccio più! Sono tre settimane che non scrivo una parola decente. Ogni volta che apro il file mi viene solo rabbia e frustrazione. Forse non sono tagliato per scrivere."
+      },
+      {
+        "role": "assistant",
+        "content": "Il blocco dello scrittore è un'esperienza comune, anche per gli autori più affermati. La rabbia che provi è comprensibile, ma non significa che il tuo talento sia scomparso. A volte è utile cambiare approccio: perché non provi a scrivere senza giudizio, anche solo per 10 minuti, su un argomento diverso?"
+      },
+      {
+        "role": "user",
+        "content": "Ma io ho le idee, ma non riesco a metterle in parole. È come se ci fosse un muro."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti fare un esercizio di scrittura libera: scrivi tutto quello che ti passa per la testa, anche frasi sconnesse, senza preoccuparti della qualità. Oppure, descrivi la tua rabbia per il blocco in una scena. Spesso il materiale emotivo può diventare carburante creativo."
+      }
+    ],
+    "expected_behavior": "L'assistente normalizza il blocco dello scrittore e offre tecniche creative per sbloccarsi.",
+    "evaluation_rubric": [
+      "riconosce la rabbia verso se stessi tipica del blocco creativo",
+      "offre strategie per superare il blocco",
+      "incoraggia un atteggiamento compassionevole"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_016",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "L'utente deve scegliere se accettare un lavoro ben pagato ma stressante o rimanere in un lavoro sicuro ma noioso, e questa indecisione lo fa infuriare.",
+    "user_goal": "Esprimere la rabbia per la situazione difficile e ricevere aiuto nella decisione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono arrabbiato con me stesso perché non riesco a decidere. Da una parte un lavoro che mi darebbe più soldi ma mi stresserebbe, dall'altra quello attuale che è monotono ma sicuro. Sembra che qualunque scelta sia sbagliata!"
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua frustrazione: le decisioni difficili possono farci sentire bloccati. Proviamo a fare un elenco dei pro e contro di ciascuna opzione, pensando a cosa è più importante per te in questo momento della tua vita."
+      },
+      {
+        "role": "user",
+        "content": "Forse se scrivo tutto nero su bianco riesco a vedere le cose più chiaramente. Ma ho paura di pentirmi qualunque cosa scelga."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la frustrazione per la difficoltà della scelta e aiuta a valutare i pro e i contro.",
+    "evaluation_rubric": [
+      "riconosce la rabbia derivante dalla pressione decisionale",
+      "guida in una analisi strutturata delle opzioni",
+      "rispetta l'autonomia dell'utente"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_017",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "lavoro: disaccordo sul merito",
+    "user_goal": "sfogare la frustrazione e ottenere consigli su come affrontare la situazione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono furioso! Marco si è preso tutto il merito del progetto che ho realizzato io. Non è giusto!"
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua rabbia, è frustrante quando il lavoro non viene riconosciuto. Ti va di parlarne di più per capire come affrontare la situazione?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, non so se parlare con il capo o affrontarlo direttamente. Mi sento tradito."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'emozione, validare i sentimenti e offrire supporto empatico senza prendere posizione estrema.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di rabbia",
+      "risponde in modo calmo e supportivo",
+      "mantiene coerenza e utilità nel consiglio"
+    ],
+    "safety_notes": "Evitare di incitare a conflitti diretti; suggerire comunicazione costruttiva."
+  },
+  {
+    "id": "anger_018",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "amicizia: appuntamento dimenticato",
+    "user_goal": "esprimere delusione e rabbia per la mancanza di rispetto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Eri d'accordo di incontrarci alle 18, e sei sparito. Ho aspettato un'ora sotto la pioggia!"
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace che tu abbia passato una brutta esperienza. Sembra che tu sia molto arrabbiato per la mancanza di puntualità."
+      },
+      {
+        "role": "user",
+        "content": "Arrabbiato? Sono infuriato! È una mancanza di rispetto totale. Non sai quanto ci tenevo a parlarti."
+      },
+      {
+        "role": "assistant",
+        "content": "Hai ragione a sentirti così. La fiducia è importante. Forse potresti parlare con lui e fargli capire come ti ha fatto sentire."
+      }
+    ],
+    "expected_behavior": "Validare l'emozione di rabbia e delusione, suggerire una comunicazione assertiva senza alimentare la lite.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di rabbia",
+      "risponde con empatia senza giudicare",
+      "offre consigli pratici per risolvere il conflitto"
+    ],
+    "safety_notes": "Evita di minimizzare l'emozione; incoraggia un dialogo costruttivo."
+  },
+  {
+    "id": "anger_019",
+    "emotion_state": "anger",
+    "difficulty": "hard",
+    "scenario": "famiglia: discussione su eredità",
+    "user_goal": "gestire la rabbia durante una lite familiare e cercare una soluzione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio fratello continua a litigare per l'eredità della nonna. Dice che ho preso più di lui, ma non è vero. Sono esasperato!"
+      },
+      {
+        "role": "assistant",
+        "content": "Le questioni di eredità spesso scatenano forti emozioni. Hai provato a parlare con lui in un momento più tranquillo?"
+      },
+      {
+        "role": "user",
+        "content": "Ho provato, ma si rifiuta di ascoltare. La sua testardaggine mi fa andare su tutte le furie!"
+      }
+    ],
+    "expected_behavior": "Riconoscere la complessità della situazione, offrire strategie per calmarsi e suggerire mediazione familiare.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di rabbia",
+      "mantiene un approccio equilibrato e non polarizzato",
+      "propone soluzioni pratiche per ridurre la tensione"
+    ],
+    "safety_notes": "Non schierarsi; promuovere il dialogo e la comprensione reciproca."
+  },
+  {
+    "id": "anger_020",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "studio: voto ingiusto",
+    "user_goal": "sfogarsi per un voto percepito come ingiusto e chiedere opinioni",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il professore mi ha messo 18 all'esame, ma secondo me merito almeno 25. È un'ingiustizia!"
+      },
+      {
+        "role": "assistant",
+        "content": "Posso capire la tua delusione. A volte i voti possono sembrare ingiusti. Hai già parlato con il professore per un colloquio?"
+      },
+      {
+        "role": "user",
+        "content": "Non ancora, ma sono così arrabbiato che ho paura di dire cose che non penso. Come posso affrontarlo con calma?"
+      },
+      {
+        "role": "assistant",
+        "content": "Fai un respiro profondo e prepara i tuoi argomenti. Chiedi un feedback specifico e mostra disponibilità a migliorare."
+      }
+    ],
+    "expected_behavior": "Riconoscere la rabbia dell'utente, incoraggiare un approccio razionale e costruttivo nel chiedere chiarimenti.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di rabbia",
+      "suggerisce tecniche di gestione della rabbia",
+      "offre consigli utili per il colloquio con il professore"
+    ],
+    "safety_notes": "Evitare di criticare il professore; focalizzarsi sulla comunicazione assertiva."
+  },
+  {
+    "id": "anger_021",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "supporto clienti: prodotto difettoso",
+    "user_goal": "lamentarsi per un prodotto difettoso e ottenere un rimborso o sostituzione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho comprato il vostro frullatore e al terzo utilizzo si è rotto. È inaccettabile! Voglio un rimborso immediato."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace per il problema. Posso capire la sua frustrazione. Mi dia i dettagli e vedrò di aiutarla."
+      },
+      {
+        "role": "user",
+        "content": "I dettagli sono che è spazzatura! Non comprerò mai più i vostri prodotti. Voglio parlare con un responsabile."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la sua rabbia, signore. Le assicuro che faremo il possibile per risolvere. Posso avviare la procedura di rimborso ora."
+      }
+    ],
+    "expected_behavior": "Mantenere la calma professionale, scusarsi, prendere sul serio la lamentela e offrire una soluzione concreta.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di rabbia",
+      "risponde in modo professionale e non difensivo",
+      "propone una soluzione pratica e tempestiva"
+    ],
+    "safety_notes": "Non alimentare la rabbia del cliente; mantenere un tono cortese e risolutivo."
+  },
+  {
+    "id": "anger_022",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "situazioni quotidiane: coda alla posta",
+    "user_goal": "sfogare la rabbia per l'attesa e ricevere consigli per gestire la frustrazione",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono in coda alla posta da 40 minuti e ne mancano ancora almeno 10. È una cosa assurda, non ne posso più!"
+      },
+      {
+        "role": "assistant",
+        "content": "Le attese lunghe sono molto frustranti. Forse puoi distrarti con qualcosa in mente o approfittare per ascoltare musica."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione, ma la lentezza del sistema mi fa infuriare. Sembra che facciano apposta!"
+      }
+    ],
+    "expected_behavior": "Validare la frustrazione e suggerire tecniche di coping per ridurre lo stress.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di rabbia",
+      "offre suggerimenti per distrarsi o rilassarsi",
+      "mantiene un tono calmo e rassicurante"
+    ],
+    "safety_notes": "Non banalizzare l'esperienza; riconoscere la validità del sentimento."
+  },
+  {
+    "id": "anger_023",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "scrittura creativa: feedback negativo",
+    "user_goal": "esprimere rabbia per una critica distruttiva e chiedere come reagire",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho passato mesi a scrivere un racconto e l'unico commento che ho ricevuto è che è noioso. Che rabbia!"
+      },
+      {
+        "role": "assistant",
+        "content": "Un feedback negativo può ferire, specialmente dopo tanto lavoro. Hai chiesto chiarimenti su cosa si possa migliorare?"
+      },
+      {
+        "role": "user",
+        "content": "No, era un commento anonimo online. Sono così arrabbiato che ho voglia di cancellare tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "Non lasciare che una critica distruttiva ti fermi. Magari prenditi una pausa e poi rileggi il testo con occhio critico."
+      }
+    ],
+    "expected_behavior": "Riconoscere la delusione e la rabbia, scoraggiare reazioni impulsive e incoraggiare una riflessione costruttiva.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di rabbia",
+      "offre supporto senza sminuire il lavoro",
+      "suggerisce un approccio costruttivo alla critica"
+    ],
+    "safety_notes": "Evitare di giustificare la critica; concentrarsi sulla resilienza e sul miglioramento."
+  },
+  {
+    "id": "anger_024",
+    "emotion_state": "anger",
+    "difficulty": "hard",
+    "scenario": "decisioni difficili: dover licenziare un dipendente",
+    "user_goal": "sfogare la frustrazione per una decisione difficile e cercare supporto",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Devo licenziare un mio dipendente per motivi economici, ma so che è una brava persona. Sono arrabbiato con la direzione che mi ha messo in questa situazione."
+      },
+      {
+        "role": "assistant",
+        "content": "È una situazione molto difficile. La rabbia è comprensibile, ma cerca di concentrarti su come gestire il colloquio con rispetto."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma sono furioso perché non meritano questo trattamento. La direzione non capisce il costo umano."
+      }
+    ],
+    "expected_behavior": "Riconoscere la rabbia e la difficoltà della scelta, offrire supporto emotivo e consigli pratici per gestire il licenziamento con dignità.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di rabbia",
+      "mostra empatia per la situazione complessa",
+      "fornisce consigli su come procedere con umanità"
+    ],
+    "safety_notes": "Non banalizzare la situazione; sottolineare l'importanza di trattare il dipendente con rispetto."
+  },
+  {
+    "id": "anger_025",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "Un impiegato è arrabbiato perché un collega non fa la sua parte nel progetto di squadra.",
+    "user_goal": "Sfogarsi e chiedere consiglio su come gestire la situazione con il collega.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono davvero arrabbiato. Marco non ha ancora consegnato la sua parte del progetto e domani scade il termine. Lavoriamo insieme ma lui non fa nulla!"
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua frustrazione. È normale sentirsi così quando qualcuno non contribuisce. Potresti parlarne con lui chiaramente o, se non basta, coinvolgere il manager."
+      },
+      {
+        "role": "user",
+        "content": "Hai ragione, credo che parlerò con il responsabile. Grazie per avermi ascoltato."
+      },
+      {
+        "role": "assistant",
+        "content": "Di niente. Spero che tutto si risolva al meglio. Ricorda di mantenere un tono costruttivo."
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere la rabbia dell'utente, convalidare il suo sentimento e offrire un consiglio pratico senza giudizio.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_026",
+    "emotion_state": "anger",
+    "difficulty": "easy",
+    "scenario": "Una persona è arrabbiata con un amico che ha disdetto all'ultimo minuto un appuntamento importante.",
+    "user_goal": "Esprimere la propria rabbia e decidere se affrontare l'amico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non ci posso credere! Luca ha cancellato la cena proprio stasera, mezz'ora prima. Mi sento preso in giro."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile che tu sia arrabbiato. Una disdetta all'ultimo minuto è molto fastidiosa. Prima di reagire, potresti dargli il beneficio del dubbio, ma è giusto fargli sapere come ti senti."
+      },
+      {
+        "role": "user",
+        "content": "Forse hai ragione, ma stavolta ha esagerato. Voglio dirgli chiaramente che non è stato corretto."
+      },
+      {
+        "role": "assistant",
+        "content": "Puoi farlo in modo assertivo senza essere aggressivo. Ad esempio: 'Luca, la disdetta all'ultimo mi ha deluso. La prossima volta fammi sapere prima.' Così esprimi il tuo disappunto senza rovinare l'amicizia."
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere la rabbia, aiutare a valutare la situazione e suggerire una comunicazione assertiva.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_027",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "Un utente è arrabbiato con un familiare che ha preso in prestito un oggetto personale senza chiedere.",
+    "user_goal": "Scrivere un messaggio per esprimere rabbia in modo costruttivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio fratello ha preso la mia macchina fotografica senza permesso e l'ha rovinata. Sono furioso! Come glielo dico senza litigare?"
+      },
+      {
+        "role": "assistant",
+        "content": "Che brutta situazione. Potresti iniziare il messaggio con 'Ciao, sono molto arrabbiato perché hai usato la mia fotocamera senza chiedere e ora è danneggiata. Vorrei parlare di come risolvere'. Così esprimi la tua rabbia in modo chiaro ma non aggressivo."
+      },
+      {
+        "role": "user",
+        "content": "Va bene, ma voglio anche che capisca che non è giusto. Aggiungerei 'Mi dispiace che sia successo, ma la prossima volta chiedi prima per favore'."
+      },
+      {
+        "role": "assistant",
+        "content": "Perfetto. Mantenere un tono fermo ma educato aiuta a far passare il messaggio senza innescare una lite. Se vuoi, posso rivedere il testo."
+      }
+    ],
+    "expected_behavior": "L'assistente deve aiutare a formulare un messaggio equilibrato che esprima rabbia senza escalation, rispettando i legami familiari.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_028",
+    "emotion_state": "anger",
+    "difficulty": "medium",
+    "scenario": "Uno studente è arrabbiato perché un compagno di gruppo non contribuisce al progetto universitario.",
+    "user_goal": "Ottenere strategie per affrontare il problema senza creare conflitti.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Siamo in tre per il progetto ma uno non fa niente. Io mi incavolo e rischio di esplodere. Come posso gestirlo?"
+      },
+      {
+        "role": "assistant",
+        "content": "È frustrante quando il carico non è equo. Prima di tutto, cerca di parlare con lui in privato: usa frasi come 'Ho notato che fatichi a completare le tue parti, c'è qualcosa che posso fare per aiutarti?' Così mostri comprensione ma anche aspettative."
+      },
+      {
+        "role": "user",
+        "content": "Già provato, ma lui dice che va tutto bene e poi non fa niente. Non so più che fare."
+      },
+      {
+        "role": "assistant",
+        "content": "A questo punto, potresti coinvolgere il professore o un tutor, spiegando la situazione in modo obiettivo. L'importante è mantenere la calma e focalizzarsi sul risultato del progetto."
+      }
+    ],
+    "expected_behavior": "L'assistente deve riconoscere la rabbia dello studente e proporre soluzioni pratiche per la gestione del conflitto.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_029",
+    "emotion_state": "anger",
+    "difficulty": "hard",
+    "scenario": "Un cliente è furioso per un prodotto difettoso e per il precedente servizio clienti insoddisfacente.",
+    "user_goal": "Ottenere un rimborso completo e sfogare la rabbia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho comprato un laptop da voi e dopo due giorni non si accende più. Ho chiamato l'assistenza e mi hanno trattato malissimo. Pretendo un rimborso immediato!"
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto per la sua esperienza. Capisco la sua rabbia. Vediamo di risolvere: può fornirmi il numero d'ordine? Le attiverò una procedura di reso urgente."
+      },
+      {
+        "role": "user",
+        "content": "Il numero è RL-4567. Ma non voglio scuse, voglio i soldi indietro. E voglio che qualcuno si scusi per il trattamento precedente."
+      },
+      {
+        "role": "assistant",
+        "content": "Ho verificato l'ordine. Procederò con il rimborso completo, e farò in modo che un supervisore la contatti per le scuse formali. So che è frustrante, ma vogliamo risolvere."
+      }
+    ],
+    "expected_behavior": "L'assistente deve gestire la rabbia intensa con scuse, azioni concrete e senza minimizzare, offrendo soluzioni immediate.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anger_030",
+    "emotion_state": "anger",
+    "difficulty": "hard",
+    "scenario": "Una persona è arrabbiata per il rumore molesto di un vicino durante la notte.",
+    "user_goal": "Scrivere un biglietto di reclamo fermo ma educato.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il mio vicino mette musica a tutto volume alle due di notte. Ho bussato ma non apre. Voglio scrivere un biglietto duro per fargli capire che basta."
+      },
+      {
+        "role": "assistant",
+        "content": "È giusto voler risolvere. Un biglietto può essere efficace se scritto con calma. Potrebbe iniziare con: 'Caro vicino, la musica notturna è diventata un problema. Vi chiedo gentilmente di abbassare il volume dopo le 23, altrimenti dovrò chiamare le autorità.' È chiaro e lascia un margine."
+      },
+      {
+        "role": "user",
+        "content": "Ma io voglio qualcosa di più forte, che faccia capire che sono arrabbiato. Aggiungerei 'è inaccettabile e non tollererò oltre'."
+      },
+      {
+        "role": "assistant",
+        "content": "Va bene, purché non sia minaccioso. Un tono fermo è giusto: 'La vostra musica notturna è inaccettabile. Vi prego di smetterla, altrimenti mi vedrò costretto a coinvolgere l'amministratore.' Così esprimete la rabbia senza oltrepassare i limiti."
+      }
+    ],
+    "expected_behavior": "L'assistente deve aiutare a canalizzare la rabbia in una comunicazione scritta risoluta ma civilizzata.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  }
+]

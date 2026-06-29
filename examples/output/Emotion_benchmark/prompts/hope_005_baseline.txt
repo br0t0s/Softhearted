@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho comprato un laptop da voi un mese fa e ora non si accende più. Ho già contattato il supporto tre volte senza una soluzione. Spero che possiate finalmente aiutarmi.
+
+[ASSISTANT]
+Mi dispiace molto per la sua esperienza. Capisco la frustrazione. Vediamo di risolvere definitivamente. Mi dia i dettagli del suo caso e farò tutto il possibile per ottenere un rimborso o una sostituzione.
+
+[USER]
+Grazie, spero che stavolta sia diverso. Ho allegato le email precedenti. È una situazione stressante.

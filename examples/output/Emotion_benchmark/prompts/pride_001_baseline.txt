@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho finalmente finito il progetto che mi ha tenuto sveglio notti intere. Sono davvero soddisfatto.
+
+[ASSISTANT]
+Congratulazioni! È un grande traguardo. Tutto il lavoro duro ha dato i suoi frutti.
+
+[USER]
+Sì, il cliente ha apprezzato molto e mi ha fatto i complimenti.

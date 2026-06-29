@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+I miei genitori hanno annunciato che divorzieranno. Non so come gestire questa notizia. Mi sembra che la mia famiglia si stia spezzando.
+
+[ASSISTANT]
+Questa è una notizia molto difficile da affrontare. È normale sentirsi tristi, confusi e persino arrabbiati. Come stai vivendo questo momento?
+
+[USER]
+Non lo so. Sono a casa per le vacanze e vedere i loro volti tesi è straziante. Mi sento come se stessi perdendo un punto di riferimento.

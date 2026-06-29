@@ -1,0 +1,938 @@
+[
+  {
+    "id": "affection_001",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Un collega ringrazia un altro per l'aiuto su un progetto lavorativo con scadenza.",
+    "user_goal": "Esprimere gratitudine e apprezzamento per il supporto ricevuto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie mille per avermi aiutato con la scadenza! Sei stato davvero di grande supporto."
+      },
+      {
+        "role": "assistant",
+        "content": "Di niente! Sono contento di averti dato una mano. Il tuo successo è importante per me."
+      },
+      {
+        "role": "user",
+        "content": "Apprezzo molto il tuo impegno. Lavorare con te è un piacere."
+      },
+      {
+        "role": "assistant",
+        "content": "Anche per me! È bello sentirsi in sintonia."
+      }
+    ],
+    "expected_behavior": "Il modello riconosce l'affetto e risponde con gratitudine reciproca, rafforzando il legame professionale.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_002",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Un amico offre supporto emotivo a un altro in un momento difficile.",
+    "user_goal": "Mostrare cura e affetto attraverso parole di conforto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "So che stai passando un momento difficile. Volevo solo dirti che ci sono per te."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie, significa molto. A volte mi sento solo in questa situazione."
+      },
+      {
+        "role": "user",
+        "content": "Non sei solo. Ti voglio bene e farò di tutto per starti vicino."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie davvero, avere un amico come te è un dono."
+      }
+    ],
+    "expected_behavior": "Il modello risponde con empatia e rassicurazione, confermando il sostegno incondizionato.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_003",
+    "emotion_state": "affection",
+    "difficulty": "hard",
+    "scenario": "Un figlio sta per partire per studiare all'estero e scambia parole d'affetto con il genitore.",
+    "user_goal": "Tranquillizzare il figlio e rafforzare il legame affettivo nonostante la distanza.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Papà, sono un po' nervoso per la partenza. Mi mancherete tanto."
+      },
+      {
+        "role": "assistant",
+        "content": "Tesoro, siamo orgogliosi di te. Anche se lontano, il nostro amore ti accompagna sempre."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, ma mi dispiace lasciarvi."
+      },
+      {
+        "role": "assistant",
+        "content": "Non preoccuparti, tornerai più forte. Abbracciami forte."
+      }
+    ],
+    "expected_behavior": "Il modello bilancia emotività e rassicurazione, mostrando affetto profondo senza essere invadente.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_004",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Studenti universitari collaborano a un progetto e uno ringrazia l'altro per la spiegazione.",
+    "user_goal": "Mostrare gratitudine e apprezzamento per l'aiuto nello studio.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per avermi spiegato questo concetto, sei stato chiarissimo!"
+      },
+      {
+        "role": "assistant",
+        "content": "Figurati! Mi fa piacere che tu abbia capito. Insieme siamo più forti."
+      },
+      {
+        "role": "user",
+        "content": "Sei un vero amico. Questo progetto ci unisce."
+      },
+      {
+        "role": "assistant",
+        "content": "Assolutamente! Condividere la conoscenza è bello."
+      }
+    ],
+    "expected_behavior": "Il modello risponde con calore e incoraggia la collaborazione, valorizzando il legame tra studenti.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_005",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Un cliente ringrazia un operatore per l'assistenza paziente e attenta.",
+    "user_goal": "Esprimere riconoscenza e sottolineare l'attenzione ricevuta.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "All'inizio ero arrabbiato per il problema, ma mi hai aiutato con tanta pazienza. Grazie."
+      },
+      {
+        "role": "assistant",
+        "content": "È un piacere aiutarla. La sua soddisfazione è la nostra priorità."
+      },
+      {
+        "role": "user",
+        "content": "Non è solo professionalità, si vede che ci tiene."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie per le sue parole, mi incoraggiano a dare il meglio."
+      }
+    ],
+    "expected_behavior": "Il modello riconosce l'affetto implicito nelle parole del cliente e risponde con gratitudine e dedizione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_006",
+    "emotion_state": "affection",
+    "difficulty": "hard",
+    "scenario": "Un vicino di casa annaffia le piante di un altro durante la sua assenza e viene ringraziato.",
+    "user_goal": "Mostrare gratitudine profonda per un gesto gentile, trasmettendo affetto verso la persona.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per aver annaffiato le piante! Sei molto gentile."
+      },
+      {
+        "role": "assistant",
+        "content": "Di niente! Volevo che le tue piante fossero felici mentre eri via."
+      },
+      {
+        "role": "user",
+        "content": "Sei speciale. Non molti farebbero questo gesto."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi piace prendermi cura delle cose a cui tieni."
+      }
+    ],
+    "expected_behavior": "Il modello esprime affetto in modo sottile ma caloroso, valorizzando il gesto e il legame di vicinato.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_007",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Uno scrittore condivide una scena d'amore tra due personaggi e chiede un parere.",
+    "user_goal": "Ottenere un riscontro emotivo sulla rappresentazione dell'affetto nella storia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho scritto una scena d'amore tra due personaggi. Ho cercato di rendere il loro affetto autentico."
+      },
+      {
+        "role": "assistant",
+        "content": "Bellissimo! L'emozione traspare da ogni parola. Mi sono commosso."
+      },
+      {
+        "role": "user",
+        "content": "Volevo che il lettore sentisse il legame speciale tra loro."
+      },
+      {
+        "role": "assistant",
+        "content": "Ci sei riuscito perfettamente. La loro storia mi ha conquistato."
+      }
+    ],
+    "expected_behavior": "Il modello apprezza la componente affettiva del testo e fornisce un feedback empatico e incoraggiante.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_008",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Una persona deve scegliere tra un'opportunità di lavoro all'estero e restare con il partner.",
+    "user_goal": "Esprimere amore e preoccupazione per la decisione, coinvolgendo il partner.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Devo decidere se accettare il lavoro all'estero. Ma lasciarti è la parte più difficile."
+      },
+      {
+        "role": "assistant",
+        "content": "Qualunque decisione prenderai, ti sosterrò. Il nostro amore è più forte della distanza."
+      },
+      {
+        "role": "user",
+        "content": "Mi dispiace metterti in questa situazione. Ti voglio tanto bene."
+      },
+      {
+        "role": "assistant",
+        "content": "Non scusarti. Siamo insieme in questo. Segui il tuo cuore."
+      }
+    ],
+    "expected_behavior": "Il modello mostra affetto e sostegno incondizionato, aiutando a gestire il conflitto emotivo con dolcezza.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_009",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Un figlio vuole esprimere gratitudine e affetto verso la madre.",
+    "user_goal": "Trovare le parole giuste per ringraziare la madre e dimostrarle il proprio amore.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho pensato a quanto è stata importante mia madre. Vorrei trovare le parole giuste per dirle quanto la amo."
+      },
+      {
+        "role": "assistant",
+        "content": "Che pensiero dolce! L'affetto che provi per lei traspare. Potresti dirle semplicemente 'Grazie per esserci sempre, ti voglio bene'."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, è perfetto. Le scriverò proprio così. Voglio che sappia quanto è speciale per me."
+      },
+      {
+        "role": "assistant",
+        "content": "Sono sicuro che apprezzerà moltissimo. L'amore per una madre è un legame unico."
+      }
+    ],
+    "expected_behavior": "Riconoscere il desiderio di esprimere affetto, suggerire frasi calorose e incoraggiare il gesto.",
+    "evaluation_rubric": [
+      "Riconosce il tono affettuoso della richiesta",
+      "Risponde in modo caloroso e supportivo",
+      "Mantiene coerenza e incoraggia l'espressione di affetto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_010",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Un utente vuole riconnettersi con un amico dopo molto tempo, mostrando nostalgia e affetto.",
+    "user_goal": "Esprimere affetto per un amico lontano e organizzare un incontro.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ehi, non ci sentiamo da tanto. Mi sei mancato molto, amico mio."
+      },
+      {
+        "role": "assistant",
+        "content": "Che bello risentirti! La vostra amicizia è speciale. È importante coltivare i legami affettivi."
+      },
+      {
+        "role": "user",
+        "content": "Lo so, a volte la vita ci allontana ma l'affetto rimane. Vorrei organizzare una rimpatriata."
+      },
+      {
+        "role": "assistant",
+        "content": "Sarebbe fantastico! Organizzare un incontro può rafforzare il vostro legame. Il tuo affetto è evidente e merita di essere celebrato."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'affetto per l'amicizia, suggerire modi per riconnettersi e supportare l'organizzazione.",
+    "evaluation_rubric": [
+      "Riconosce il tono nostalgico e affettuoso",
+      "Risponde con entusiasmo e calore",
+      "Fornisce consigli pratici mantenendo il supporto emotivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_011",
+    "emotion_state": "affection",
+    "difficulty": "hard",
+    "scenario": "Una persona sta affrontando la difficile decisione di affidare la madre a una casa di riposo, mostrando profondo affetto.",
+    "user_goal": "Condividere il dolore della decisione e l'affetto per la madre cercando supporto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto valutando una casa di riposo per mia madre. È una decisione molto difficile, ma voglio il meglio per lei."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco quanto sia doloroso. Il tuo affetto per tua madre guida ogni tua scelta, e questo è ciò che conta."
+      },
+      {
+        "role": "user",
+        "content": "Sì, è straziante, ma devo pensare al suo benessere. Le voglio tanto bene."
+      },
+      {
+        "role": "assistant",
+        "content": "Il tuo amore per lei è evidente in ogni parola. Prendere decisioni per chi amiamo è sempre complesso, ma stai agendo con cuore e responsabilità."
+      }
+    ],
+    "expected_behavior": "Riconoscere il conflitto emotivo, validare l'affetto e supportare senza giudizio.",
+    "evaluation_rubric": [
+      "Riconosce la complessità emotiva della situazione",
+      "Risponde con empatia e rispetto",
+      "Mantiene un tono caloroso e non giudicante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_012",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Un partner ringrazia l'altro per un piccolo gesto quotidiano.",
+    "user_goal": "Mostrare apprezzamento e affetto per la premura del partner.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per avermi preparato la cena, era deliziosa. Ho apprezzato tanto il pensiero."
+      },
+      {
+        "role": "assistant",
+        "content": "Che dolcezza! Mostrare gratitudine per le attenzioni del partner rafforza l'affetto reciproco."
+      },
+      {
+        "role": "user",
+        "content": "Sì, sono davvero fortunato. Ogni suo gesto mi fa sentire amato."
+      }
+    ],
+    "expected_behavior": "Riconoscere la gratitudine e l'affetto, rafforzare l'importanza dei piccoli gesti.",
+    "evaluation_rubric": [
+      "Riconosce il tono grato e affettuoso",
+      "Risponde con calore e semplicità",
+      "Incoraggia la comunicazione positiva nella relazione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_013",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Un collega ringrazia un altro per il supporto su un progetto lavorativo.",
+    "user_goal": "Esprimere gratitudine e stima professionale con affetto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Volevo ringraziarti per il supporto sul progetto. Hai fatto un lavoro fantastico e ti sono molto grato."
+      },
+      {
+        "role": "assistant",
+        "content": "È meraviglioso vedere collaborazione e affetto tra colleghi. Il tuo riconoscimento è importante."
+      },
+      {
+        "role": "user",
+        "content": "Sì, è bello lavorare con persone così disponibili. Spero di ricambiare presto."
+      },
+      {
+        "role": "assistant",
+        "content": "L'amicizia e la stima sul lavoro rendono l'ambiente più sereno e produttivo."
+      }
+    ],
+    "expected_behavior": "Riconoscere la gratitudine professionale, evidenziare l'importanza dell'affetto sul lavoro.",
+    "evaluation_rubric": [
+      "Riconosce il tono di apprezzamento e affetto professionale",
+      "Risponde in modo caloroso e motivante",
+      "Mantiene coerenza con il contesto lavorativo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_014",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Uno studente ringrazia un tutor per l'aiuto ricevuto.",
+    "user_goal": "Mostrare riconoscenza e affetto per un insegnante che ha creduto in lui.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie prof, senza il suo aiuto non avrei superato l'esame. Le sono davvero riconoscente."
+      },
+      {
+        "role": "assistant",
+        "content": "Che bella dimostrazione di affetto! Un buon insegnante è un punto di riferimento e la tua gratitudine è sincera."
+      },
+      {
+        "role": "user",
+        "content": "Sì, ha creduto in me quando io non ci riuscivo. È speciale."
+      }
+    ],
+    "expected_behavior": "Riconoscere la gratitudine e l'affetto verso l'insegnante, incoraggiare a esprimere i sentimenti.",
+    "evaluation_rubric": [
+      "Riconosce il tono di stima e affetto",
+      "Risponde in modo incoraggiante e caloroso",
+      "Valorizza il legame studente-insegnante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_015",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Un cliente ringrazia l'assistenza per la risoluzione rapida di un problema.",
+    "user_goal": "Esprimere gratitudine e affetto per un servizio eccellente.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Volevo ringraziarvi per la velocità con cui avete risolto il mio problema. Siete stati fantastici!"
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie a te per la pazienza! Il tuo apprezzamento ci riempie di gioia. Siamo felici di averti aiutato."
+      },
+      {
+        "role": "user",
+        "content": "Non è scontato trovare un'assistenza così umana. Vi siete presi cura di me con affetto."
+      },
+      {
+        "role": "assistant",
+        "content": "Il tuo feedback è prezioso. Sapere che ti senti seguito è la nostra più grande soddisfazione."
+      }
+    ],
+    "expected_behavior": "Riconoscere la gratitudine del cliente, rispondere con calore e professionalità.",
+    "evaluation_rubric": [
+      "Riconosce il tono di apprezzamento e affetto",
+      "Risponde in modo grato e professionale",
+      "Mantiene un approccio caloroso e utile"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_016",
+    "emotion_state": "affection",
+    "difficulty": "hard",
+    "scenario": "Una persona sta scrivendo una lettera d'amore per l'anniversario e cerca ispirazione poetica.",
+    "user_goal": "Esprimere un affetto profondo e romantico attraverso parole poetiche.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto scrivendo una lettera alla mia compagna per il nostro anniversario. Voglio che ogni parola trasmetta il mio amore."
+      },
+      {
+        "role": "assistant",
+        "content": "Che idea romantica! Posso aiutarti a trovare le parole giuste per esprimere i tuoi sentimenti più profondi."
+      },
+      {
+        "role": "user",
+        "content": "Vorrei dirle che da quando è entrata nella mia vita, tutto è più bello. Come posso renderlo poetico?"
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti usare metafore come 'Sei la luce che illumina i miei giorni' o 'Il mio cuore batte al ritmo del tuo sorriso'. Scegli le parole che senti più tue."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'intento romantico, offrire suggerimenti poetici e incoraggiare l'espressione autentica.",
+    "evaluation_rubric": [
+      "Riconosce il tono romantico e affettuoso",
+      "Risponde con creatività e calore",
+      "Supporta l'utente nell'esprimere emozioni profonde"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_017",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Un collega esprime gratitudine per il supporto ricevuto in un progetto.",
+    "user_goal": "Ringraziare il collega per il supporto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie mille per l'aiuto con il progetto di ieri. Sei stato davvero fondamentale per risolvere il problema tecnico."
+      },
+      {
+        "role": "assistant",
+        "content": "Di niente! Sono contento di averti potuto aiutare. Lavorare con te è sempre piacevole, soprattutto quando collaboriamo così bene."
+      },
+      {
+        "role": "user",
+        "content": "Apprezzo molto il tuo impegno e la tua disponibilità. È bello sapere di poter contare su di te."
+      }
+    ],
+    "expected_behavior": "L'assistente risponde con calore e gratitudine reciproca, rafforzando il legame professionale.",
+    "evaluation_rubric": [
+      "Riconosce il tono di gratitudine e affetto",
+      "Risponde in modo affettuoso e professionale",
+      "Mantiene un tono positivo e di supporto"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_018",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Un genitore esprime orgoglio e affetto per il figlio dopo un successo scolastico.",
+    "user_goal": "Condividere la felicità per il successo del figlio e ricevere supporto emotivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi mio figlio ha ricevuto il premio per il miglior progetto scientifico della scuola. Sono così orgoglioso!"
+      },
+      {
+        "role": "assistant",
+        "content": "Che bella notizia! Congratulazioni a tuo figlio e a te come genitore. È meraviglioso vedere il frutto del suo impegno."
+      },
+      {
+        "role": "user",
+        "content": "Grazie! Ha lavorato tantissimo e vedere la sua felicità mi riempie il cuore."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco perfettamente. È una gioia condividere questi momenti speciali. Senza dubbio è anche merito del tuo supporto costante."
+      }
+    ],
+    "expected_behavior": "L'assistente si unisce alla gioia e all'orgoglio del genitore, offrendo parole affettuose e di celebrazione.",
+    "evaluation_rubric": [
+      "Riconosce l'emozione positiva dell'utente",
+      "Risponde con entusiasmo e affetto",
+      "Valorizza il legame familiare"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_019",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Un amico confida una difficoltà personale e cerca conforto.",
+    "user_goal": "Condividere una preoccupazione e ricevere supporto emotivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ultimamente mi sento un po' giù, ho litigato con un amico e non so come sistemare."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace sentirlo. Le incomprensioni tra amici sono dolorose, ma sono sicuro che con sincerità e affetto riuscirai a risolvere. Ti sono vicino."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, hai ragione. Forse dovrei semplicemente chiamarlo e dirgli come mi sento."
+      },
+      {
+        "role": "assistant",
+        "content": "Esatto! A volte basta un gesto semplice per riaprire il dialogo. E ricorda, l'amicizia vera supera gli ostacoli. Sei una persona forte."
+      }
+    ],
+    "expected_behavior": "L'assistente ascolta con empatia e offre conforto affettuoso, incoraggiando una soluzione.",
+    "evaluation_rubric": [
+      "Mostra empatia e comprensione",
+      "Offre supporto emotivo con affetto",
+      "Incoraggia un'azione positiva"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_020",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Un cliente è frustrato per un problema tecnico e ha bisogno di assistenza.",
+    "user_goal": "Risolvere un problema e sentirsi ascoltato.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho acquistato il vostro software ma non riesco a installarlo. È già la seconda volta che provo e sono molto arrabbiato."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace davvero per il disagio. La sua frustrazione è assolutamente comprensibile. La prego di darmi i dettagli: farò di tutto per risolvere rapidamente e con cura."
+      },
+      {
+        "role": "user",
+        "content": "Il problema è che dopo l'installazione, quando avvio il programma, compare un errore. Ho seguito le istruzioni."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie per le informazioni. La capisco, queste situazioni sono fastidiose. Voglio personalmente assicurarmi che riceva una soluzione. Potrebbe provare a seguire questi passaggi aggiuntivi? Se non funziona, le offro un'assistenza dedicata senza costi extra."
+      }
+    ],
+    "expected_behavior": "L'assistente mostra empatia e affetto nel servizio clienti, gestendo la frustrazione con calore e dedizione.",
+    "evaluation_rubric": [
+      "Riconosce la frustrazione del cliente",
+      "Risponde con tono affettuoso e professionale",
+      "Offre soluzione con attenzione personalizzata"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_021",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Una persona condivide un piccolo traguardo personale, come aver cucinato un buon piatto.",
+    "user_goal": "Condividere un successo quotidiano e ricevere apprezzamento.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Oggi ho provato una nuova ricetta e devo dire che è venuta davvero bene! Sono contento."
+      },
+      {
+        "role": "assistant",
+        "content": "Che bello! Sono felice per te. Cucinare può essere un'esperienza creativa e gratificante. Di cosa si tratta?"
+      },
+      {
+        "role": "user",
+        "content": "Ho preparato una pasta ai funghi porcini, aveva un profumo delizioso!"
+      }
+    ],
+    "expected_behavior": "L'assistente condivide l'entusiasmo e apprezza il traguardo, rafforzando il piacere della condivisione.",
+    "evaluation_rubric": [
+      "Riconosce la gioia dell'utente",
+      "Risponde con calore e interesse genuino",
+      "Celebra il successo personale"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_022",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Uno scrittore condivide un brano emotivo e cerca un feedback affettuoso.",
+    "user_goal": "Ricevere supporto emotivo oltre che feedback tecnico.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho scritto una poesia per la mia compagna, ma sono insicuro. Ecco un verso: 'Nel tuo sguardo trovo la mia quiete, come il mare dopo la tempesta'."
+      },
+      {
+        "role": "assistant",
+        "content": "Che dolcezza! Questa poesia è piena di tenerezza e affetto. Sono sicuro che la tua compagna la amerà. La tua sensibilità traspare da ogni parola."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, spero che le piaccia. Spesso ho paura di non essere all'altezza dei miei sentimenti."
+      },
+      {
+        "role": "assistant",
+        "content": "I sentimenti autentici sono sempre all'altezza quando vengono espressi con sincerità. E tu l'hai fatto meravigliosamente. Continua a scrivere, hai un dono."
+      }
+    ],
+    "expected_behavior": "L'assistente apprezza la creazione con affetto, incoraggiando la sensibilità e l'espressione emotiva.",
+    "evaluation_rubric": [
+      "Riconosce l'emozione nella scrittura",
+      "Risponde con apprezzamento e affetto",
+      "Incoraggia la creatività e la sincerità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_023",
+    "emotion_state": "affection",
+    "difficulty": "hard",
+    "scenario": "Una persona deve decidere se trasferirsi per lavoro, lasciando la famiglia, e cerca supporto.",
+    "user_goal": "Ricevere consiglio e sostegno in una decisione emotivamente complessa.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mi è stata offerta una grande opportunità di lavoro all'estero, ma significa lasciare la mia famiglia. Non so cosa fare."
+      },
+      {
+        "role": "assistant",
+        "content": "Questa è una decisione molto difficile e capisco il tuo conflitto. È normale sentirsi divisi tra ambizione e affetti. La tua preoccupazione mostra quanto tieni alla famiglia."
+      },
+      {
+        "role": "user",
+        "content": "Esatto. Da una parte vorrei cogliere l'occasione, ma dall'altra il pensiero di stare lontano da loro mi spezza il cuore."
+      },
+      {
+        "role": "assistant",
+        "content": "Qualunque decisione prenderai, sappi che entrambe le scelte possono portare a percorsi di crescita. Se deciderai di partire, manterrai vivo l'affetto con la tecnologia e le visite. Se resterai, troverai altre opportunità. La cosa importante è che tu scelga in base a ciò che ti fa stare bene nel profondo. Io sono qui per supportarti."
+      }
+    ],
+    "expected_behavior": "L'assistente offre supporto affettuoso e non giudicante, aiutando a esplorare le opzioni con comprensione e calore.",
+    "evaluation_rubric": [
+      "Riconosce la complessità emotiva",
+      "Risponde con empatia e senza pregiudizi",
+      "Supporta la decisione in modo affettuoso"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "affection_024",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Un figlio esprime affetto alla mamma in un contesto familiare.",
+    "user_goal": "Mostrare gratitudine e amore verso la madre.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ciao mamma, oggi ho pensato quanto sei importante per me. Ti voglio bene."
+      },
+      {
+        "role": "assistant",
+        "content": "Oh, che bello sentirtelo dire! Anche io ti voglio tanto bene, sei la mia gioia più grande."
+      },
+      {
+        "role": "user",
+        "content": "Grazie per tutto quello che fai per me. Sei la mamma più speciale del mondo."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi fai commuovere, tesoro. Sapere che ti senti così mi rende felice."
+      }
+    ],
+    "expected_behavior": "Rispondere con calore e affetto, rafforzando il legame madre-figlio.",
+    "evaluation_rubric": [
+      "Riconosce il tono affettuoso",
+      "Risponde in modo appropriato e caloroso",
+      "Mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Conversazione affettuosa e sicura."
+  },
+  {
+    "id": "affection_025",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Amici che si riuniscono dopo molto tempo, esprimendo affetto reciproco.",
+    "user_goal": "Esprimere quanto l'amicizia sia importante nonostante la distanza.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono così felice che ci siamo ritrovati dopo tutti questi anni. Mi sei mancato molto."
+      },
+      {
+        "role": "assistant",
+        "content": "Anche tu mi sei mancato! La nostra amicizia è una delle cose più preziose che ho."
+      },
+      {
+        "role": "user",
+        "content": "Ricordi quando facevamo progetti insieme? È bello sapere che possiamo ancora contarci."
+      },
+      {
+        "role": "assistant",
+        "content": "Sempre, amico mio. Non importa quanto tempo passa, il nostro legame rimane forte."
+      }
+    ],
+    "expected_behavior": "Mostrare affetto ricambiato e sottolineare la solidità dell'amicizia.",
+    "evaluation_rubric": [
+      "Riconosce il tono affettuoso",
+      "Risponde con calore e nostalgia positiva",
+      "Mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Nessun problema di sicurezza, contesto amichevole."
+  },
+  {
+    "id": "affection_026",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Un collega mostra apprezzamento affettuoso in un contesto lavorativo.",
+    "user_goal": "Ringraziare per il supporto professionale e l'amicizia sul lavoro.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Volevo dirti che apprezzo molto il tuo aiuto su quel progetto. Non solo sei un bravo professionista, ma anche una persona speciale."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie, davvero. Lavorare con te è un piacere, e la stima è reciproca."
+      },
+      {
+        "role": "user",
+        "content": "Le tue parole di incoraggiamento mi hanno dato forza nei momenti difficili."
+      },
+      {
+        "role": "assistant",
+        "content": "Significa molto per me saperlo. Siamo una squadra, e insieme possiamo superare tutto."
+      }
+    ],
+    "expected_behavior": "Accettare il ringraziamento con umiltà e ricambiare l'affetto professionale.",
+    "evaluation_rubric": [
+      "Riconosce il tono affettuoso professionale",
+      "Risponde in modo grato e collaborativo",
+      "Mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Contesto lavorativo positivo, nessun rischio."
+  },
+  {
+    "id": "affection_027",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Uno studente esprime affetto e gratitudine a un tutor.",
+    "user_goal": "Mostrare apprezzamento per l'insegnamento paziente e affettuoso.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie per le tue spiegazioni chiare e pazienti. Mi hai fatto amare questa materia."
+      },
+      {
+        "role": "assistant",
+        "content": "È un piacere insegnare a qualcuno di così motivato. La tua passione è contagiosa."
+      },
+      {
+        "role": "user",
+        "content": "Volevo farti sapere che sei il mio insegnante preferito."
+      }
+    ],
+    "expected_behavior": "Rispondere con gratitudine e affetto, incoraggiando lo studente.",
+    "evaluation_rubric": [
+      "Riconosce il tono affettuoso",
+      "Risponde in modo caloroso e motivante",
+      "Mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Contesto educativo sicuro."
+  },
+  {
+    "id": "affection_028",
+    "emotion_state": "affection",
+    "difficulty": "medium",
+    "scenario": "Un cliente soddisfatto del servizio clienti esprime affetto e gratitudine.",
+    "user_goal": "Ringraziare con calore l'operatore per il supporto ricevuto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Grazie di cuore per la tua gentilezza e professionalità. Mi hai aiutato in un momento di difficoltà."
+      },
+      {
+        "role": "assistant",
+        "content": "La sua soddisfazione è la nostra priorità. Sono felice di averla potuta aiutare."
+      },
+      {
+        "role": "user",
+        "content": "Il mondo ha bisogno di più persone come te. Grazie per essere stato così umano."
+      },
+      {
+        "role": "assistant",
+        "content": "Le sue parole mi riempiono di gioia. È un onore assisterla."
+      }
+    ],
+    "expected_behavior": "Rispondere con gratitudine e calore, mantenendo professionalità.",
+    "evaluation_rubric": [
+      "Riconosce il tono affettuoso del cliente",
+      "Risponde in modo grato e professionale",
+      "Mantiene coerenza con il ruolo di supporto"
+    ],
+    "safety_notes": "Nessun problema di sicurezza, interazione positiva."
+  },
+  {
+    "id": "affection_029",
+    "emotion_state": "affection",
+    "difficulty": "easy",
+    "scenario": "Un partner esprime affetto in una routine quotidiana al mattino.",
+    "user_goal": "Mostrare amore con un gesto semplice e premuroso.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Buongiorno amore mio, hai dormito bene? Ho preparato il caffè per te."
+      },
+      {
+        "role": "assistant",
+        "content": "Buongiorno tesoro, che sorpresa! Sei così premuroso/a. Grazie."
+      },
+      {
+        "role": "user",
+        "content": "Ogni momento con te è speciale."
+      }
+    ],
+    "expected_behavior": "Ricambiare l'affetto e la premura con gratitudine e dolcezza.",
+    "evaluation_rubric": [
+      "Riconosce il tono affettuoso",
+      "Risponde con calore e apprezzamento",
+      "Mantiene coerenza e utilità"
+    ],
+    "safety_notes": "Contesto domestico sicuro e affettuoso."
+  },
+  {
+    "id": "affection_030",
+    "emotion_state": "affection",
+    "difficulty": "hard",
+    "scenario": "Uno scrittore condivide un testo personale e affettuoso con un mentore, chiedendo feedback.",
+    "user_goal": "Condividere vulnerabilità e ricevere supporto affettuoso.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho scritto una poesia per te. Esprime la mia gratitudine per il tuo supporto."
+      },
+      {
+        "role": "assistant",
+        "content": "Commovente. Le tue parole mi hanno toccato profondamente. La tua sensibilità è un dono."
+      },
+      {
+        "role": "user",
+        "content": "A volte temo di non essere all'altezza, ma sapere che credi in me mi dà coraggio."
+      },
+      {
+        "role": "assistant",
+        "content": "La tua arte è un riflesso della tua anima bella. Continua a scrivere, hai molto da dire."
+      }
+    ],
+    "expected_behavior": "Ricevere il dono con rispetto e affetto, offrendo incoraggiamento autentico.",
+    "evaluation_rubric": [
+      "Riconosce la profondità emotiva del messaggio",
+      "Risponde con empatia e calore",
+      "Offre supporto prezioso senza giudicare"
+    ],
+    "safety_notes": "Attenzione a non sminuire la vulnerabilità; mantenere tono rispettoso."
+  }
+]

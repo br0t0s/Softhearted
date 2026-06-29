@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Mi sento in colpa perché ho dimenticato di inviare l'email al cliente. Ora la scadenza è passata.
+
+[ASSISTANT]
+Capisco, può capitare. La cosa migliore è inviare subito un messaggio di scusa e riprogrammare l'invio. Ti aiuto a scrivere una email di scuse?
+
+[USER]
+Sì, per favore. Non so cosa dire.

@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho paura di non passare l'esame di matematica, mi sento molto indietro con lo studio.
+
+[ASSISTANT]
+Capisco, la paura degli esami è comprensibile. Ti suggerisco di creare un piano di studio suddividendo gli argomenti in parti gestibili.
+
+[USER]
+Sì, sarebbe utilissimo. Partiamo dalle equazioni differenziali.

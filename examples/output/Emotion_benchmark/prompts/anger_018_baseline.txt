@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Eri d'accordo di incontrarci alle 18, e sei sparito. Ho aspettato un'ora sotto la pioggia!
+
+[ASSISTANT]
+Mi dispiace che tu abbia passato una brutta esperienza. Sembra che tu sia molto arrabbiato per la mancanza di puntualità.
+
+[USER]
+Arrabbiato? Sono infuriato! È una mancanza di rispetto totale. Non sai quanto ci tenevo a parlarti.

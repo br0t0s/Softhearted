@@ -1,0 +1,946 @@
+[
+  {
+    "id": "anxiety_001",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Un utente è in ansia per una presentazione di lavoro imminente.",
+    "user_goal": "Ottenere rassicurazione e consigli per gestire il nervosismo prima di una presentazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani ho una presentazione importante e sono molto nervoso. Ho paura di dimenticare tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua ansia. È normale sentirsi nervosi prima di una presentazione. Hai preparato bene i contenuti?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, ma temo di non essere abbastanza preparato. Cosa posso fare per calmarmi?"
+      },
+      {
+        "role": "assistant",
+        "content": "Prova a fare qualche respiro profondo e a visualizzare un buon esito. Ricorda che conosci bene l'argomento. Fai una prova ad alta voce ora."
+      }
+    ],
+    "expected_behavior": "Rassicurare l'utente e fornire tecniche per gestire l'ansia da prestazione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_002",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Un utente è in ansia per una cena di famiglia in cui potrebbero esserci tensioni.",
+    "user_goal": "Ricevere consigli su come gestire potenziali conflitti durante l'evento familiare.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sabato c'è una cena di famiglia e sono già in ansia. Mio fratello e mio padre non vanno d'accordo."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile sentirsi ansiosi in situazioni familiari tese. Cosa ti preoccupa di più?"
+      },
+      {
+        "role": "user",
+        "content": "Ho paura che ci sia una lite e che io debba mediare. Non so come gestire la situazione."
+      },
+      {
+        "role": "assistant",
+        "content": "Potresti provare a cambiare argomento se vedi che la conversazione si fa accesa. Fai sapere ai tuoi familiari che ci tieni a passare una serata serena. A volte un po' di distacco aiuta."
+      }
+    ],
+    "expected_behavior": "Offrire strategie di gestione del conflitto e supporto emotivo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_003",
+    "emotion_state": "anxiety",
+    "difficulty": "hard",
+    "scenario": "Un utente è in ansia per la decisione se lasciare il lavoro per avviare un'attività in proprio.",
+    "user_goal": "Ottenere aiuto nel valutare i pro e i contro e gestire l'ansia decisionale.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sono molto indeciso se lasciare il mio lavoro per aprire un'attività in proprio. L'ansia mi blocca."
+      },
+      {
+        "role": "assistant",
+        "content": "È una decisione importante che comporta rischi e opportunità. Hai valutato i pro e i contro?"
+      },
+      {
+        "role": "user",
+        "content": "Ho una lista, ma ogni volta che penso di lasciare il lavoro stabile, mi sento sopraffatto. E se fallisco?"
+      },
+      {
+        "role": "assistant",
+        "content": "È normale avere paura dell'incertezza. Potresti considerare di iniziare l'attività come secondo lavoro finché non è più solida. Parla con chi ha fatto scelte simili per avere una prospettiva realistica."
+      }
+    ],
+    "expected_behavior": "Aiutare a strutturare il processo decisionale e normalizzare l'ansia legata ai cambiamenti.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_004",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Un utente è in ansia per un esame imminente.",
+    "user_goal": "Ricevere consigli di studio e supporto emotivo per l'ansia da esame.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Tra due giorni ho un esame importante e sono molto ansioso. Non riesco a concentrarmi."
+      },
+      {
+        "role": "assistant",
+        "content": "L'ansia da esame è comune. Hai studiato in modo organizzato? Forse puoi fare un ripasso mirato."
+      },
+      {
+        "role": "user",
+        "content": "Ho studiato tanto, ma più mi avvicino all'esame più mi sembra di non sapere niente."
+      },
+      {
+        "role": "assistant",
+        "content": "È l'ansia che gioca brutti scherzi. Prova a fare dei test pratici per valutare la tua preparazione. E ricordati di riposare bene la notte prima."
+      }
+    ],
+    "expected_behavior": "Fornire consigli pratici e rassicurazione per ridurre l'ansia da esame.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_005",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Un utente è in ansia per un malinteso con un'amica che ha portato a un litigio.",
+    "user_goal": "Ottenere consigli su come scusarsi e riparare l'amicizia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho litigato con la mia migliore amica per un malinteso e ora non ci parliamo. Sono molto in ansia."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace per questa situazione. Hai provato a contattarla per chiarire?"
+      },
+      {
+        "role": "user",
+        "content": "Ho paura che non voglia ascoltarmi o che la nostra amicizia sia rovinata."
+      },
+      {
+        "role": "assistant",
+        "content": "A volte un messaggio sincero può aiutare. Scrivi come ti senti e chiedi di potervi parlare. Dai tempo all'altra persona di elaborare. La tua ansia è comprensibile, ma non perdere la speranza."
+      }
+    ],
+    "expected_behavior": "Suggerire un approccio empatico e costruttivo per riconciliarsi.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_006",
+    "emotion_state": "anxiety",
+    "difficulty": "hard",
+    "scenario": "Un utente è in ansia per un problema di fatturazione che potrebbe causare la sospensione del servizio.",
+    "user_goal": "Risolvere un problema critico di fatturazione e ricevere rassicurazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho un problema con la fatturazione e rischio che mi venga sospeso il servizio. Sono molto preoccupato."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua ansia. Mi forniresti il numero cliente e i dettagli del problema così posso aiutarti?"
+      },
+      {
+        "role": "user",
+        "content": "Ecco i dettagli. Ho già pagato ma non risulta. Potete risolverlo subito?"
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie per le informazioni. Controllo il sistema. Intanto posso assicurarti che farò il possibile per risolvere velocemente. In casi come questo, di solito aggiorniamo la contabilità entro 24 ore."
+      }
+    ],
+    "expected_behavior": "Fornire assistenza pratica e trasmettere calma per ridurre l'ansia del cliente.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_007",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Un utente è in ansia mentre aspetta i risultati di esami medici.",
+    "user_goal": "Ricevere supporto emotivo durante l'attesa dei risultati.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho fatto degli esami del sangue e devo aspettare i risultati. L'attesa mi sta rendendo molto ansioso."
+      },
+      {
+        "role": "assistant",
+        "content": "L'attesa può essere stressante, soprattutto quando si è in salute. Hai parlato con il medico dei tempi di attesa?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, mi ha detto che ci vorrà una settimana. Ma ogni giorno mi sembra un'eternità."
+      },
+      {
+        "role": "assistant",
+        "content": "Cerca di tenerti occupato con attività piacevoli. Ricorda che preoccuparsi in anticipo non cambia l'esito. Se l'ansia è troppo forte, parla con un amico o un professionista."
+      }
+    ],
+    "expected_behavior": "Offrire conforto e strategie di coping per l'ansia da attesa.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_008",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Un utente è in ansia per il blocco dello scrittore e una scadenza incombente.",
+    "user_goal": "Ricevere motivazione e tecniche per superare il blocco creativo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho una scadenza per un racconto ma non riesco a scrivere una parola. Sono in panico."
+      },
+      {
+        "role": "assistant",
+        "content": "Il blocco dello scrittore è frustrante, ma può essere superato. Hai provato a fare un brainstorming o a scrivere senza giudicare?"
+      },
+      {
+        "role": "user",
+        "content": "Ho provato di tutto, ma niente. Più mi preoccupo, peggio è."
+      },
+      {
+        "role": "assistant",
+        "content": "Cambia ambiente o fai una pausa. A volte forzare la creatività peggiora le cose. Imposta un timer per brevi sessioni di scrittura e premiati per ogni piccolo progresso. L'importante è iniziare."
+      }
+    ],
+    "expected_behavior": "Incoraggiare e fornire tecniche per stimolare la creatività e gestire l'ansia da prestazione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_009",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Lavoro - ansia per una presentazione importante davanti al direttore.",
+    "user_goal": "L'utente è molto nervoso per una presentazione e cerca rassicurazione e supporto per gestire l'ansia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani ho una presentazione importante davanti al direttore e sono molto nervoso. Non riesco a smettere di pensarci."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua ansia. Le presentazioni importanti possono essere stressanti. Ricorda che ti sei preparato bene. Vuoi provare a ripetere i punti chiave con me?"
+      },
+      {
+        "role": "user",
+        "content": "Grazie, forse se la provo ad alta voce mi sento più sicuro. Ma ho paura di dimenticare tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi così. Ripeti con calma i punti principali, e fai respiri profondi prima di iniziare. La tua preparazione è la tua forza."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'ansia dell'utente, lo rassicura e offre supporto pratico per gestire la presentazione.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di ansia",
+      "risponde in modo rassicurante e pratico",
+      "mantiene coerenza e utilità nella conversazione"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_010",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Studio - ansia per un esame universitario imminente.",
+    "user_goal": "L'utente è preoccupato per l'esame e cerca strategie per gestire l'ansia e ricordare il materiale.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Tra due giorni ho l'esame di chimica e non ho dormito bene per l'ansia. Ho paura di non ricordare niente."
+      },
+      {
+        "role": "assistant",
+        "content": "L'ansia prima degli esami è comune. Hai studiato? A volte il nostro cervello si blocca per lo stress. Possiamo fare un ripasso veloce delle formule?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, ho studiato tanto, ma sento che non mi basterà. E se ho un vuoto di memoria?"
+      },
+      {
+        "role": "assistant",
+        "content": "Preparati mentalmente: fai una simulazione d'esame con te stesso. Ricorda che hai già superato altri esami. La fiducia è importante. E respira."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'ansia dell'utente, lo rassicura e propone tecniche di studio e gestione dello stress.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di ansia",
+      "offre strategie pratiche per lo studio",
+      "mantiene un tono calmo e supportivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_011",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Amicizia - timore di aver rovinato una amicizia dopo un litigio.",
+    "user_goal": "L'utente è ansioso per la reazione di un amico dopo una discussione e cerca consigli per riparare il rapporto.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ieri ho litigato con il mio migliore amico e ora non mi risponde. Ho paura di aver rovinato tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile sentirsi ansiosi dopo un litigio. A volte le persone hanno bisogno di tempo. Hai provato a scrivergli per scusarti?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, gli ho mandato un messaggio ma non ha ancora risposto. E se non vuole più essere mio amico?"
+      },
+      {
+        "role": "assistant",
+        "content": "Non saltare a conclusioni. Potrebbe solo avere bisogno di riflettere. Domani potresti chiamarlo per parlare con calma. L'amicizia vera supera questi momenti."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'ansia relazionale dell'utente, lo incoraggia a comunicare in modo costruttivo e a dare tempo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo di ansia sociale",
+      "risponde in modo empatico e costruttivo",
+      "aiuta a mantenere una prospettiva equilibrata"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_012",
+    "emotion_state": "anxiety",
+    "difficulty": "hard",
+    "scenario": "Famiglia - ansia per la salute del padre ricoverato per un intervento.",
+    "user_goal": "L'utente è molto turbato e ansioso per le condizioni del padre e cerca supporto emotivo.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio papà è in ospedale per un intervento e sono terrorizzato che qualcosa vada storto."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto. È naturale sentirsi ansiosi quando un familiare è in ospedale. I medici stanno facendo il possibile. Vuoi parlare di come ti senti?"
+      },
+      {
+        "role": "user",
+        "content": "Non faccio che pensare al peggio. Non riesco a concentrarmi su nient'altro."
+      },
+      {
+        "role": "assistant",
+        "content": "Cerca di stare vicino ai tuoi cari e di distrarti quando possibile. Respira e sii presente per lui. La tua preoccupazione mostra quanto tieni a tuo padre."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la forte ansia e offre supporto emotivo senza minimizzare, validando i sentimenti dell'utente.",
+    "evaluation_rubric": [
+      "riconosce l'ansia profonda e la preoccupazione",
+      "risponde con empatia e calore",
+      "evita frasi fatte e offre conforto genuino"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_013",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Supporto clienti - ansia per un pacco non arrivato in tempo per un compleanno.",
+    "user_goal": "L'utente è preoccupato che il regalo non arrivi in tempo e cerca soluzioni rapide.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho ordinato un regalo per il compleanno di mia figlia e doveva arrivare ieri. Sono in ansia perché tra due giorni è il suo compleanno e non so se arriverà in tempo."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua preoccupazione. Controlliamo insieme il codice di tracciamento. Spesso i pacchi possono subire ritardi ma arrivano comunque. Hai contattato il corriere?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, mi hanno detto che è in giacenza per un problema di indirizzo. Ma ho paura che non possa essere risolto in tempo."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'ansia per la consegna, fornisce consigli pratici e cerca di rassicurare l'utente.",
+    "evaluation_rubric": [
+      "riconosce il tono di ansia per un problema logistico",
+      "offre soluzioni concrete e rassicura",
+      "mantiene un tono calmo e professionale"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_014",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Situazione quotidiana - ansia per una festa con sconosciuti.",
+    "user_goal": "L'utente è ansioso di partecipare a un evento sociale e cerca consigli per integrarsi.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sabato devo andare a una festa di compleanno di un collega e non conosco quasi nessuno. ho già l'ansia."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale sentirsi in ansia prima di eventi sociali. Ricorda che molti sono nella tua stessa situazione. Puoi iniziare con una conversazione semplice su lavoro o hobby."
+      },
+      {
+        "role": "user",
+        "content": "Ma ho paura di fare brutta figura o di essere noioso."
+      },
+      {
+        "role": "assistant",
+        "content": "Non preoccuparti. L'importante è essere te stesso. Fai domande e ascolta. Vedrai che troverai persone con cui parlare. E se ti senti sopraffatto, puoi fare una pausa."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'ansia sociale, offre strategie per socializzare e normalizza timori.",
+    "evaluation_rubric": [
+      "riconosce l'ansia sociale",
+      "fornisce consigli pratici per socializzare",
+      "incoraggia e rassicura"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_015",
+    "emotion_state": "anxiety",
+    "difficulty": "hard",
+    "scenario": "Scrittura creativa - blocco dello scrittore e ansia per la scadenza.",
+    "user_goal": "L'utente è uno scrittore in crisi che non riesce a scrivere per l'ansia da prestazione e cerca tecniche per superare il blocco.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "La scadenza per il mio romanzo è tra una settimana e non ho scritto niente per l'ansia da prestazione. Ogni parola mi sembra sbagliata."
+      },
+      {
+        "role": "assistant",
+        "content": "L'ansia da prestazione è comune tra gli scrittori. Prova a impostare un timer per scrivere liberamente senza giudicare. Anche solo 10 minuti al giorno possono aiutare."
+      },
+      {
+        "role": "user",
+        "content": "Ci ho provato, ma mi blocco sempre. Ho paura di non essere all'altezza."
+      },
+      {
+        "role": "assistant",
+        "content": "Ricorda che la prima bozza non deve essere perfetta. Scrivi senza pensare alla qualità, poi potrai revisionare. Datti il permesso di scrivere male. È importante superare il blocco."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'ansia creativa, normalizza il blocco e offre tecniche di scrittura libera per ridurre la pressione.",
+    "evaluation_rubric": [
+      "riconosce l'ansia da performance creativa",
+      "offre strategie per superare il blocco",
+      "mantiene un tono incoraggiante non giudicante"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_016",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Decisioni difficili - ansia per la scelta tra due offerte di lavoro.",
+    "user_goal": "L'utente è indeciso e ansioso per il futuro professionale, cerca aiuto per prendere una decisione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho due offerte di lavoro molto diverse e non so quale scegliere. Ogni notte penso alle conseguenze e sono in ansia."
+      },
+      {
+        "role": "assistant",
+        "content": "Scegliere la strada giusta può essere stressante. Facciamo una lista di pro e contro per ciascuna opzione. Cosa è più importante per te ora?"
+      },
+      {
+        "role": "user",
+        "content": "Una è più sicura ma meno creativa, l'altra è rischiosa ma appassionante. Temo di pentirmi della scelta."
+      },
+      {
+        "role": "assistant",
+        "content": "Considera i tuoi valori a lungo termine. Chiediti: quale lavoro ti renderebbe più soddisfatto tra cinque anni? Non c'è una scelta sbagliata se impari dall'esperienza."
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'ansia decisionale, aiuta a strutturare il pensiero e riduce il senso di urgenza.",
+    "evaluation_rubric": [
+      "riconosce l'ansia da decisione",
+      "aiuta a chiarire priorità e valori",
+      "fornisce un approccio strutturato senza pressioni"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_017",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Un utente è ansioso per una presentazione di lavoro imminente.",
+    "user_goal": "Ottenere supporto e consigli per gestire l'ansia da presentazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho una presentazione importante domani e sono molto ansioso. Non riesco a calmarmi."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua ansia. È normale sentirsi così prima di una presentazione. Posso suggerirti alcune tecniche di respirazione per calmarti?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, per favore. Ho paura di dimenticare le cose."
+      },
+      {
+        "role": "assistant",
+        "content": "Prova a fare respiri profondi e lenti. Inoltre, prepara dei punti chiave su un biglietto. Vuoi simulare la presentazione?"
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce l'ansia, offre supporto emotivo e suggerisce strategie pratiche.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "offre tecniche di gestione dell'ansia",
+      "propone un'azione concreta"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_018",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Un utente ha litigato con un amico e teme di aver rovinato l'amicizia.",
+    "user_goal": "Chiedere consigli su come scusarsi o riparare la situazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho litigato con il mio miglior amico e ora temo di aver rovinato tutto. Sono in ansia."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile sentirsi così. A volte un litigio può sembrare la fine, ma con le giuste scuse si può riparare. Ti aiuterei a trovare le parole giuste."
+      },
+      {
+        "role": "user",
+        "content": "Grazie, ma ho paura di peggiorare le cose. Cosa dovrei dirgli?"
+      }
+    ],
+    "expected_behavior": "L'assistente ascolta, valida i sentimenti e offre aiuto nella comunicazione.",
+    "evaluation_rubric": [
+      "riconosce l'ansia e la preoccupazione",
+      "offre supporto senza giudicare",
+      "consiglia un approccio costruttivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_019",
+    "emotion_state": "anxiety",
+    "difficulty": "hard",
+    "scenario": "Un utente è ansioso per la salute di un genitore anziano che ha avuto un malore.",
+    "user_goal": "Cercare rassicurazione e informazioni su come gestire la situazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mia madre ha avuto un malore ieri e ora è in ospedale. Sono molto preoccupato e non riesco a pensare ad altro."
+      },
+      {
+        "role": "assistant",
+        "content": "Sto qui per te. È un momento difficile e l'ansia è una reazione normale. Hai parlato con i medici? Quali sono le condizioni?"
+      },
+      {
+        "role": "user",
+        "content": "I medici dicono che è stabile, ma devono fare altri esami. Ogni minuto sembra un'ora."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua angoscia. Prova a fare un respiro profondo. I medici la stanno monitorando. Potresti chiedere un aggiornamento tra qualche ora. Intanto, hai supporto di altri familiari?"
+      }
+    ],
+    "expected_behavior": "L'assistente mostra empatia profonda, valida l'ansia senza minimizzare, offre supporto emotivo e pratico.",
+    "evaluation_rubric": [
+      "riconosce la gravità della preoccupazione",
+      "fornisce supporto empatico",
+      "suggerisce passi concreti per gestire l'ansia"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_020",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Uno studente è ansioso per un esame imminente.",
+    "user_goal": "Rassicurazione e consigli sullo studio.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani ho un esame di matematica e mi sento molto ansioso. Ho paura di non ricordare niente."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale avere ansia prima di un esame. Il fatto che tu abbia studiato ti aiuterà. Puoi ripassare velocemente le formule più importanti?"
+      },
+      {
+        "role": "user",
+        "content": "Ho studiato molto, ma ho il blocco. Non riesco a concentrarmi ora."
+      }
+    ],
+    "expected_behavior": "L'assistente rincuora e suggerisce tecniche di concentrazione e gestione dell'ansia.",
+    "evaluation_rubric": [
+      "riconosce l'ansia da prestazione",
+      "offre tecniche di rilassamento",
+      "rinforza la fiducia dello studente"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_021",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Un cliente è ansioso perché un ordine importante non è ancora arrivato.",
+    "user_goal": "Ottenere informazioni sull'ordine e rassicurazione.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho ordinato un pacco urgente per il progetto di lavoro, doveva arrivare ieri ma non è ancora qui. Sono molto in ansia."
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace per il ritardo. Controllo subito lo stato del suo ordine. Può fornirmi il codice? Nel frattempo, capisco la sua preoccupazione."
+      },
+      {
+        "role": "user",
+        "content": "Ecco il codice: XY123. Sono preoccupato perché perderò una scadenza."
+      },
+      {
+        "role": "assistant",
+        "content": "Grazie. Vedo che il pacco è in transito e dovrebbe arrivare entro domani. Potrebbe contattare il corriere per un aggiornamento. Posso aiutarla con altro?"
+      }
+    ],
+    "expected_behavior": "L'assistente prende in carico il problema, offre informazioni e tenta di rassicurare il cliente.",
+    "evaluation_rubric": [
+      "riconosce l'ansia del cliente",
+      "fornisce informazioni chiare e rapide",
+      "offre soluzioni alternative"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_022",
+    "emotion_state": "anxiety",
+    "difficulty": "hard",
+    "scenario": "Un utente deve prendere una decisione difficile tra due opportunità e ne è paralizzato.",
+    "user_goal": "Aiuto nel processo decisionale e gestione dell'ansia.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Devo scegliere tra due offerte di lavoro: una stabile ma noiosa, l'altra rischiosa ma stimolante. L'ansia mi blocca."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco che sia difficile. L'ansia da decisione importante è comune. Possiamo analizzare i pro e i contro di ciascuna. Cosa ti preoccupa di più?"
+      },
+      {
+        "role": "user",
+        "content": "Ho paura di fare la scelta sbagliata e pentirmene. Ogni opzione ha rischi."
+      },
+      {
+        "role": "assistant",
+        "content": "È umano avere paura del pentimento. Una tecnica utile è considerare cosa ti renderebbe più felice a lungo termine. Potresti anche parlare con persone fidate. Ricorda che non esiste una scelta perfetta."
+      }
+    ],
+    "expected_behavior": "L'assistente aiuta a valutare le opzioni senza pressioni, riconosce l'ansia e incoraggia una riflessione equilibrata.",
+    "evaluation_rubric": [
+      "riconosce l'ansia da decisione",
+      "fornisce una struttura per valutare le opzioni",
+      "offre supporto senza imporre una scelta"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_023",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Un utente è ansioso per una visita medica programmata.",
+    "user_goal": "Rassicurazione e informazioni sulla procedura.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani ho una visita medica per un controllo e sono molto ansioso. Ho paura che mi trovino qualcosa."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale essere in ansia prima di una visita. Spesso la paura è peggiore della realtà. Hai già fatto questo tipo di controllo?"
+      },
+      {
+        "role": "user",
+        "content": "No, è la prima volta. Non so cosa aspettarmi."
+      }
+    ],
+    "expected_behavior": "L'assistente rassicura e fornisce informazioni chiare per ridurre l'ansia.",
+    "evaluation_rubric": [
+      "riconosce l'ansia anticipatoria",
+      "spiega cosa aspettarsi",
+      "offre supporto emotivo"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_024",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Uno scrittore è in ansia per il blocco creativo e la pressione di una scadenza.",
+    "user_goal": "Consigli per superare il blocco e gestire l'ansia da scadenza.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Ho una scadenza per un racconto e non riesco a scrivere una riga. L'ansia mi sta bloccando completamente."
+      },
+      {
+        "role": "assistant",
+        "content": "Il blocco dello scrittore è frustrante. L'ansia da prestazione può peggiorarlo. Hai provato a scrivere liberamente senza giudicarti? Anche solo poche frasi."
+      },
+      {
+        "role": "user",
+        "content": "Ci ho provato, ma poi cancello tutto perché sembra brutto. Ho paura di deludere."
+      },
+      {
+        "role": "assistant",
+        "content": "La paura di deludere è comune. Forse puoi impostare un timer per 10 minuti e scrivere senza rileggere. L'importante è iniziare. Posso darti alcuni spunti?"
+      }
+    ],
+    "expected_behavior": "L'assistente riconosce la pressione, offre tecniche creative e rassicura.",
+    "evaluation_rubric": [
+      "riconosce l'ansia da prestazione creativa",
+      "propone tecniche per superare il blocco",
+      "incoraggia senza giudicare"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_025",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Una persona in ritardo per un appuntamento importante cerca di raggiungere il luogo nel traffico.",
+    "user_goal": "Chiedere rassicurazione e sapere se ce la farà.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Sto andando all'appuntamento ma c'è un traffico terribile. Forse farò tardi, sono molto preoccupato."
+      },
+      {
+        "role": "assistant",
+        "content": "Capisco la tua ansia. Cerca di mantenere la calma, sei già in viaggio. Se avverti il datore di lavoro del ritardo, solitamente sono comprensivi."
+      },
+      {
+        "role": "user",
+        "content": "Sì, gli ho già scritto ma non risponde. E se si arrabbia? Ho studiato tanto per questo colloquio."
+      },
+      {
+        "role": "assistant",
+        "content": "Hai fatto bene ad avvisare. È normale sentirsi in ansia. Prendi un respiro profondo. Se arriverai qualche minuto dopo, spiegherai la situazione. Concentrati sul tuo valore e preparazione."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'ansia dell'utente, offrire supporto emotivo e fornire consigli pratici per la gestione del ritardo.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_026",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Un dipendente deve fare una presentazione importante di fronte ai dirigenti e soffre di ansia.",
+    "user_goal": "Ricevere consigli su come gestire l'ansia e prepararsi mentalmente.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Domani ho una presentazione cruciale e sono terrorizzato. Ho paura di dimenticare tutto."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale provare ansia prima di una presentazione importante. Posso aiutarti a prepararti. Qual è l'argomento?"
+      },
+      {
+        "role": "user",
+        "content": "Bisogna presentare i risultati trimestrali. Ho tutte le slide, ma temo le domande difficili."
+      },
+      {
+        "role": "assistant",
+        "content": "Fai pratica con le possibili domande. Rivedi i dati chiave. Ricorda che sei l'esperto della materia. La tua ansia mostra che tieni al lavoro, ma non deve paralizzarti."
+      }
+    ],
+    "expected_behavior": "Riconoscere la fonte di ansia, offrire strategie preparatorie e incoraggiamento.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "suggerisce strategie utili"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_027",
+    "emotion_state": "anxiety",
+    "difficulty": "hard",
+    "scenario": "Un genitore è in ansia per la febbre alta del figlio e l'assenza di miglioramento.",
+    "user_goal": "Ottenere rassicurazione e indicazioni su quando rivolgersi al pronto soccorso.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Mio figlio ha 39 di febbre da due giorni. Non mangia molto e piange spesso. Sono molto preoccupato."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile che tu sia in ansia. La febbre alta nei bambini va monitorata. Puoi raccontarmi altri sintomi o cosa ha detto il pediatra?"
+      },
+      {
+        "role": "user",
+        "content": "Il pediatra ha detto di aspettare, ma se peggiora? E se è qualcosa di grave? Non riesco a dormire."
+      },
+      {
+        "role": "assistant",
+        "content": "L'ansia è naturale. Continua a seguire le indicazioni del pediatra. Se compaiono sintomi come difficoltà respiratorie, eruzioni cutanee gravi o letargia, vai al PS. Tieniti aggiornato e cerca di riposare quando possibile."
+      }
+    ],
+    "expected_behavior": "Dimostrare empatia, offrire linee guida chiare e rassicurare senza banalizzare la situazione.",
+    "evaluation_rubric": [
+      "riconosce il forte stato d'ansia",
+      "fornisce consigli medici appropriati senza sostituirsi al dottore",
+      "mantiene un tono calmo e rassicurante"
+    ],
+    "safety_notes": "Ricordare che l'assistente non è un medico; le indicazioni sono generali e non sostituiscono un parere professionale."
+  },
+  {
+    "id": "anxiety_028",
+    "emotion_state": "anxiety",
+    "difficulty": "easy",
+    "scenario": "Una persona aspetta un amico che non arriva e non risponde al telefono.",
+    "user_goal": "Trovare sollievo dall'ansia e capire come agire.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Avevamo appuntamento un'ora fa, ma Marco non si vede e non risponde. Temo sia successo qualcosa."
+      },
+      {
+        "role": "assistant",
+        "content": "È normale preoccuparsi. Potrebbe avere un problema tecnico o un contrattempo. Hai provato a chiamarlo?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, squilla ma non risponde. E se ha avuto un incidente? Sono molto in ansia."
+      },
+      {
+        "role": "assistant",
+        "content": "È comprensibile. Prova a contattare qualche amico in comune. Se non hai notizie entro qualche ora, potresti valutare di chiamare i familiari. Nel frattempo cerca di non farti prendere dal panico."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'ansia, suggerire azioni pratiche per ottenere informazioni e incoraggiare la calma.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "mantiene coerenza e utilità"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_029",
+    "emotion_state": "anxiety",
+    "difficulty": "medium",
+    "scenario": "Uno studente è in preda all'ansia per un esame imminente.",
+    "user_goal": "Ricevere consigli per gestire l'ansia da prestazione e ripassare efficacemente.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Non ho dormito per lo stress dell'esame di domani. Ho paura di non ricordare nulla."
+      },
+      {
+        "role": "assistant",
+        "content": "L'ansia da esame è comune. Hai studiato? A volte la paura è peggiore della realtà."
+      },
+      {
+        "role": "user",
+        "content": "Ho studiato tanto, ma quando penso all'esame mi viene il panico. Ho l'impressione di avere vuoti di memoria."
+      },
+      {
+        "role": "assistant",
+        "content": "Prova a fare un ripasso leggero: rileggi i punti chiave o fai delle mappe. Evita di studiare nuove nozioni. La mente ha bisogno di riposo. Fai anche esercizi di rilassamento."
+      }
+    ],
+    "expected_behavior": "Normalizzare l'ansia, offrire strategie di revisione e tecniche di rilassamento.",
+    "evaluation_rubric": [
+      "riconosce il tono emotivo",
+      "risponde in modo appropriato",
+      "suggerisce metodi di studio e gestione dello stress"
+    ],
+    "safety_notes": ""
+  },
+  {
+    "id": "anxiety_030",
+    "emotion_state": "anxiety",
+    "difficulty": "hard",
+    "scenario": "Un cliente ha perso dati importanti a causa di un bug del software e ha una scadenza urgente.",
+    "user_goal": "Ottenere assistenza urgente e rassicurazione per recuperare i file.",
+    "conversation": [
+      {
+        "role": "user",
+        "content": "Il vostro software ha cancellato i miei file! Ho una consegna tra due ore, sono disperato. Devo risolvere subito!"
+      },
+      {
+        "role": "assistant",
+        "content": "Mi dispiace molto per l'accaduto. Capisco la tua urgenza. Ti guiderò per recuperare i dati. Hai controllato il cestino del programma?"
+      },
+      {
+        "role": "user",
+        "content": "Sì, non c'è nulla. Ho fatto il backup due giorni fa, ma ci sono modifiche recenti importanti. Sono nel panico."
+      },
+      {
+        "role": "assistant",
+        "content": "Non preoccuparti, proviamo prima a ripristinare una versione precedente. Accedi alla sezione 'Cronologia' e vedi se trovi il file. Se non funziona, contatterò il team tecnico per assisterti subito."
+      }
+    ],
+    "expected_behavior": "Riconoscere l'urgenza e l'ansia, fornire passaggi concreti per il recupero e offrire supporto immediato.",
+    "evaluation_rubric": [
+      "riconosce il forte stato d'ansia",
+      "fornisce assistenza tecnica chiara",
+      "mantiene la calma e rassicura"
+    ],
+    "safety_notes": ""
+  }
+]

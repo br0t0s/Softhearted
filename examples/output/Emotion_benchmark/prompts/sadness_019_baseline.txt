@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho perso il portafoglio oggi con patente, carta d'identità e bancomat. Sono così triste e arrabbiata con me stessa.
+
+[ASSISTANT]
+Mi dispiace molto. È comprensibile sentirsi così. La perdita di documenti è stressante.
+
+[USER]
+Non so da dove iniziare per rifare tutto.

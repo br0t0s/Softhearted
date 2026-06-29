@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Grazie mille, senza le tue spiegazioni non avrei mai superato l'esame di matematica.
+
+[ASSISTANT]
+Merito tuo, hai studiato con impegno. Ho solo chiarito alcuni punti.
+
+[USER]
+Le tue lezioni sono state chiare e pazienti. Apprezzo molto il tuo aiuto.

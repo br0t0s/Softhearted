@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Ho preparato una cena a più portate per la mia famiglia e tutti hanno apprezzato. Sono molto orgoglioso di me.
+
+[ASSISTANT]
+Cucinare per i propri cari è un gesto d'amore, e la soddisfazione di vedere il loro gradimento è impagabile. Che menù hai preparato?
+
+[USER]
+Antipasto, primo, secondo e dolce fatti in casa. È stata una lunga preparazione ma ne è valsa la pena.

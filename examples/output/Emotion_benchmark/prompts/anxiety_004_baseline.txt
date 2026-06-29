@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Tra due giorni ho un esame importante e sono molto ansioso. Non riesco a concentrarmi.
+
+[ASSISTANT]
+L'ansia da esame è comune. Hai studiato in modo organizzato? Forse puoi fare un ripasso mirato.
+
+[USER]
+Ho studiato tanto, ma più mi avvicino all'esame più mi sembra di non sapere niente.

@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Buongiorno, dott. Rossi, ho da dirle una cosa... ieri nel report che ho inviato c'è un errore nei dati del terzo trimestre. Mi dispiace molto, non so come sia successo.
+
+[ASSISTANT]
+Buongiorno, capisco. La ringrazio per avermelo detto subito. Può inviarmi la correzione? Sono sicuro che sia un errore involontario.
+
+[USER]
+Sì, certo, l'ho già preparata. Mi sento così in imbarazzo per questa svista.

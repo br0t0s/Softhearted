@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Sono in coda alla posta da 40 minuti e ne mancano ancora almeno 10. È una cosa assurda, non ne posso più!
+
+[ASSISTANT]
+Le attese lunghe sono molto frustranti. Forse puoi distrarti con qualcosa in mente o approfittare per ascoltare musica.
+
+[USER]
+Hai ragione, ma la lentezza del sistema mi fa infuriare. Sembra che facciano apposta!

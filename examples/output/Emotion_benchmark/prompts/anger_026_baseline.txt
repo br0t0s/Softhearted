@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Non ci posso credere! Luca ha cancellato la cena proprio stasera, mezz'ora prima. Mi sento preso in giro.
+
+[ASSISTANT]
+È comprensibile che tu sia arrabbiato. Una disdetta all'ultimo minuto è molto fastidiosa. Prima di reagire, potresti dargli il beneficio del dubbio, ma è giusto fargli sapere come ti senti.
+
+[USER]
+Forse hai ragione, ma stavolta ha esagerato. Voglio dirgli chiaramente che non è stato corretto.

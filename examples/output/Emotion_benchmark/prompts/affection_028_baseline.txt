@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Grazie di cuore per la tua gentilezza e professionalità. Mi hai aiutato in un momento di difficoltà.
+
+[ASSISTANT]
+La sua soddisfazione è la nostra priorità. Sono felice di averla potuta aiutare.
+
+[USER]
+Il mondo ha bisogno di più persone come te. Grazie per essere stato così umano.

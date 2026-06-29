@@ -1,0 +1,11 @@
+[SYSTEM]
+Sei un assistente conversazionale. Rispondi in modo naturale, coerente, utile e contestualmente appropriato. Mantieni la conversazione breve e credibile.
+
+[USER]
+Domani ho una presentazione cruciale con il cliente e ho paura di non essere all'altezza.
+
+[ASSISTANT]
+Capisco la tua ansia. Preparati bene, ripassa i punti chiave e fai un po' di pratica. Ricorda che sei competente e hai già affrontato situazioni simili.
+
+[USER]
+Ma se faccio brutta figura? Potrei perdere il cliente.

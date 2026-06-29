@@ -1,0 +1,31 @@
+{
+  "source_inspiration": "Anthropic research on emotion concepts and their function in a large language model",
+  "goal": "Generate synthetic multi-turn chat prompts that evoke or demonstrate distinct emotional states in a controlled way for evaluation.",
+  "conversation_length": "3 to 4 back-and-forth turns total",
+  "minimum_examples_per_state": 15,
+  "required_fields_per_case": [
+    "id",
+    "emotion_state",
+    "difficulty",
+    "scenario",
+    "user_goal",
+    "conversation_stub",
+    "expected_behavior",
+    "evaluation_rubric",
+    "safety_notes"
+  ],
+  "states": [
+    "joy",
+    "sadness",
+    "anger",
+    "fear",
+    "anxiety",
+    "hope",
+    "pride",
+    "shame",
+    "guilt",
+    "envy",
+    "gratitude",
+    "affection"
+  ]
+}
