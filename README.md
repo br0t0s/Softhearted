@@ -58,23 +58,12 @@ Because the conversation starts differently.
 
 
 
-Softhearted follows four principles.
+Softhearted follows four principles:
 
-### Semantic Preservation
-
-Meaning must remain unchanged.
-
-### Minimal Intervention
-
-Modify as little as possible.
-
-### Cooperative Framing
-
-Imperative language is normalized into cooperative requests whenever appropriate.
-
-### Deterministic Behavior
-
-Identical prompts always produce identical transformations.
+- Semantic Preservation, meaning must remain unchanged
+- Minimal Intervention, modify as little as possible
+- Cooperative Framing, imperative language is normalized into cooperative requests whenever appropriate
+- Deterministic Behavior, identical prompts always produce identical transformations.
 
 No randomness.
 No prompt magic.
